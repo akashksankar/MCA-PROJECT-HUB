@@ -1,0 +1,6 @@
+{
+  "name": "MCA PROJECT HUB",
+  "description": "Discover Ideas. Build Projects. Shape Your Future. An academic project discovery platform for MCA, BCA, and Computer Science students featuring 120+ curated projects and instant Times New Roman PDF abstracts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

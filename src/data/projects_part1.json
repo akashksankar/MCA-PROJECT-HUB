@@ -1,0 +1,2041 @@
+[
+  {
+    "id": "mca-ai-001",
+    "title": "AI-Powered Academic Guidance System",
+    "shortDescription": "An intelligent academic counseling engine that aligns student course transcripts, skill gaps, and career goals into personalized semester roadmaps.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "FastAPI", "React", "Scikit-learn", "PostgreSQL"],
+    "popularity": 96,
+    "addedAt": "2026-11-18",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "University students frequently struggle to choose electives, specialization tracks, and capstone topics aligned with evolving industry skill requirements and their own academic strengths.",
+    "proposedSolution": "Develop a hybrid rule-based and machine-learning academic advisor that evaluates historical grades, project interests, and labor-market skill graphs to recommend optimal courses and learning milestones.",
+    "objectives": [
+      "Analyze student grade distributions and prerequisite dependencies accurately.",
+      "Build a dynamic competency graph linking academic electives to career roles.",
+      "Provide explainable semester-by-semester roadmap recommendations."
+    ],
+    "coreFeatures": [
+      "Transcript parser and competency profiler",
+      "Elective prerequisite conflict validator",
+      "Explainable career-path alignment score",
+      "Interactive semester planning dashboard"
+    ],
+    "modules": [
+      "Student Profile Ingestion Module",
+      "Knowledge Graph & Ontology Engine",
+      "Recommendation & Ranking Service",
+      "Advisor Analytics Dashboard"
+    ],
+    "methodology": "Uses weighted content-based filtering combined with prerequisite DAG traversal and cosine similarity over curated academic curriculum vectors.",
+    "expectedOutcome": "A functional advisory portal reducing course-selection friction and providing transparent, personalized guidance for MCA and undergraduate students.",
+    "futureEnhancements": [
+      "Integration with university ERP timetable APIs",
+      "Peer mentorship matching based on shared specialization tracks"
+    ]
+  },
+  {
+    "id": "mca-ai-002",
+    "title": "Intelligent Resume Screening Platform",
+    "shortDescription": "Automated candidate-role matching system using structured entity extraction, semantic skill weighting, and bias-aware ranking.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "spaCy", "FastAPI", "React", "PostgreSQL"],
+    "popularity": 94,
+    "addedAt": "2026-11-10",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Placement cells and technical recruiters spend excessive manual hours filtering heterogeneous PDF resumes while often overlooking qualified candidates due to rigid keyword matching.",
+    "proposedSolution": "Build an intelligent parser and semantic ranking engine that extracts skills, project depth, and domain experience while masking demographic identifiers to promote fair evaluation.",
+    "objectives": [
+      "Parse multi-layout PDF and DOCX resumes into structured JSON schemas.",
+      "Compute semantic similarity between candidate profiles and job descriptions.",
+      "Generate transparent skill-gap feedback reports for applicants."
+    ],
+    "coreFeatures": [
+      "Blind screening mode for demographic fairness",
+      "Weighted rubric scoring by recruiter criteria",
+      "Batch resume upload and side-by-side comparison",
+      "Automated candidate feedback export"
+    ],
+    "modules": [
+      "Document Layout & OCR Parser",
+      "Named Entity & Skill Extractor",
+      "Semantic Similarity Scoring Engine",
+      "Recruiter & Placement Cell Console"
+    ],
+    "methodology": "Combines custom spaCy NER pipelines with sentence-transformer embeddings and configurable multi-criteria weighted scoring.",
+    "expectedOutcome": "High-precision candidate shortlisting with explainable skill breakdowns that cut manual screening time by over 70%.",
+    "futureEnhancements": [
+      "GitHub repository verification integration",
+      "Automated technical interview slot scheduling"
+    ]
+  },
+  {
+    "id": "mca-ai-003",
+    "title": "AI-Based Fake News Detection",
+    "shortDescription": "Multi-signal credibility verification tool analyzing linguistic framing, source provenance, and claim consistency across news articles.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "Transformers", "React", "FastAPI"],
+    "popularity": 91,
+    "addedAt": "2026-10-28",
+    "trending": true,
+    "problemStatement": "Rapidly circulating fabricated news articles manipulate public opinion and mislead readers when automated fact-checking tools are unavailable.",
+    "proposedSolution": "Construct an ensemble AI pipeline combining transformer-based linguistic deception classification with domain reputation heuristics and sentence-level evidence highlighting.",
+    "objectives": [
+      "Classify articles with calibrated confidence intervals rather than binary guesses.",
+      "Highlight sensationalist phrasing and unverified claims inline.",
+      "Support URL, headline, and full-text verification workflows."
+    ],
+    "coreFeatures": [
+      "Real-time article credibility analysis",
+      "Linguistic bias and clickbait indicator breakdown",
+      "Claim extraction and source check history",
+      "Browser-ready API endpoint"
+    ],
+    "modules": [
+      "Text Normalization & Scraper Module",
+      "Fine-Tuned Transformer Classifier",
+      "Explainability & Token Attribution Module",
+      "Verification History Dashboard"
+    ],
+    "methodology": "Fine-tunes DistilBERT on labeled fact-checking corpora and applies SHAP token attribution to explain why specific passages trigger credibility warnings.",
+    "expectedOutcome": "An accessible web application delivering calibrated misinformation risk assessments with human-readable textual explanations.",
+    "futureEnhancements": [
+      "Cross-lingual regional news verification",
+      "Reverse image metadata forensics for attached media"
+    ]
+  },
+  {
+    "id": "mca-ai-004",
+    "title": "Context-Aware Personal Learning Assistant",
+    "shortDescription": "Adaptive study companion that adjusts quiz difficulty, pacing, and concept reinforcement schedules using spaced repetition.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "React", "TypeScript", "SQLite", "FastAPI"],
+    "popularity": 88,
+    "addedAt": "2026-10-14",
+    "problemStatement": "Static e-learning platforms deliver identical content pacing to all learners regardless of prior mastery, forgetting curves, or conceptual bottlenecks.",
+    "proposedSolution": "Implement a knowledge-tracing assistant that models per-topic mastery using Bayesian Knowledge Tracing and schedules personalized revision micro-sessions.",
+    "objectives": [
+      "Track mastery probability across granular computer science syllabus topics.",
+      "Dynamically adapt practice question difficulty to learner performance.",
+      "Schedule optimal spaced-repetition intervals before exams."
+    ],
+    "coreFeatures": [
+      "Topic mastery heatmap and forgetting curve alerts",
+      "Adaptive diagnostic quiz engine",
+      "Daily focused study queue",
+      "Progress analytics for self-learners"
+    ],
+    "modules": [
+      "Knowledge Tracing State Engine",
+      "Adaptive Item Selection Module",
+      "Spaced Repetition Scheduler",
+      "Learner Analytics Interface"
+    ],
+    "methodology": "Integrates Bayesian Knowledge Tracing (BKT) with an SM-2 spaced-repetition scheduler to balance new concept acquisition and retention.",
+    "expectedOutcome": "A responsive adaptive learning platform demonstrating measurable retention improvements across simulated multi-week study cycles.",
+    "futureEnhancements": [
+      "Voice-assisted flashcard review mode",
+      "Collaborative study group leaderboards"
+    ]
+  },
+  {
+    "id": "mca-ai-005",
+    "title": "Intelligent Question Generation System",
+    "shortDescription": "Bloom's Taxonomy-aligned assessment generator transforming lecture notes and textbooks into MCQs, short answers, and coding prompts.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "HuggingFace", "FastAPI", "React", "PostgreSQL"],
+    "popularity": 89,
+    "addedAt": "2026-10-05",
+    "featured": true,
+    "problemStatement": "Educators spend substantial time drafting balanced question papers with plausible distractors mapped across cognitive difficulty tiers.",
+    "proposedSolution": "Build an NLP-driven question synthesis pipeline that extracts key concepts from syllabus documents and generates Bloom's-level tagged assessments with semantic distractors.",
+    "objectives": [
+      "Classify generated questions into Recall, Application, and Analysis levels.",
+      "Produce plausible multiple-choice distractors using word-embedding neighbors.",
+      "Export formatted exam papers and answer keys cleanly."
+    ],
+    "coreFeatures": [
+      "Syllabus PDF upload and keyphrase extraction",
+      "Bloom's Taxonomy difficulty distribution slider",
+      "Distractor quality validation and editing",
+      "Printable exam paper and JSON export"
+    ],
+    "modules": [
+      "Document Chunking & Keyphrase Extractor",
+      "T5 Question Generation Pipeline",
+      "Distractor Synthesis & Ranking Engine",
+      "Faculty Review & Export Studio"
+    ],
+    "methodology": "Employs fine-tuned T5 sequence-to-sequence models for question-answer pair generation paired with embedding-based distractor filtering.",
+    "expectedOutcome": "A faculty-ready exam authoring assistant capable of generating structured, curriculum-aligned question banks in seconds.",
+    "futureEnhancements": [
+      "LaTeX equation parsing for mathematics papers",
+      "Automated Moodle XML export support"
+    ]
+  },
+  {
+    "id": "mca-ai-006",
+    "title": "AI-Powered Interview Preparation Platform",
+    "shortDescription": "Interactive technical mock-interview simulator evaluating spoken clarity, algorithmic reasoning, and system design structure.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["React", "TypeScript", "Python", "Whisper", "FastAPI"],
+    "popularity": 95,
+    "addedAt": "2026-11-22",
+    "trending": true,
+    "problemStatement": "Final-year MCA students often lack structured mock interview feedback on technical accuracy, communication pacing, and behavioral STAR framing.",
+    "proposedSolution": "Create a role-specific interview simulator that transcribes candidate responses, evaluates rubric coverage, and offers actionable improvement drills.",
+    "objectives": [
+      "Simulate domain-tailored technical and HR interview rounds.",
+      "Measure speech rate, filler words, and technical concept coverage.",
+      "Track longitudinal readiness scores across practice sessions."
+    ],
+    "coreFeatures": [
+      "Role tracks for Backend, Full Stack, and Data Science",
+      "Real-time speech transcription and pacing metrics",
+      "STAR methodology rubric feedback",
+      "Session playback and targeted drill recommendations"
+    ],
+    "modules": [
+      "Audio Capture & Speech-to-Text Engine",
+      "Rubric & Concept Coverage Evaluator",
+      "Dynamic Follow-Up Question Controller",
+      "Candidate Readiness Dashboard"
+    ],
+    "methodology": "Uses local Whisper transcription combined with semantic rubric matching and acoustic fluency heuristics to score responses objectively.",
+    "expectedOutcome": "A comprehensive mock interview suite enabling students to rehearse technical explanations with quantifiable feedback.",
+    "futureEnhancements": [
+      "Live collaborative whiteboard for system design rounds",
+      "Peer-to-peer mock interview pairing"
+    ]
+  },
+  {
+    "id": "mca-ai-007",
+    "title": "Smart Document Summarization System",
+    "shortDescription": "Hybrid extractive-abstractive summarization workbench for condensing lengthy technical manuals, policies, and academic theses.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "BART", "FastAPI", "React", "Tailwind CSS"],
+    "popularity": 87,
+    "addedAt": "2026-09-20",
+    "problemStatement": "Students and researchers must rapidly triage dense multi-chapter PDFs without missing critical assumptions, datasets, or experimental findings.",
+    "proposedSolution": "Engineer a dual-stage summarizer that uses TextRank for structural salience followed by transformer compression with adjustable length presets.",
+    "objectives": [
+      "Preserve factual figures, equations, and citations during summarization.",
+      "Support executive, bulleted, and section-wise summary formats.",
+      "Link every summary claim back to its source page."
+    ],
+    "coreFeatures": [
+      "Multi-granularity summary length control",
+      "Source sentence provenance highlighting",
+      "Key terminology glossary extraction",
+      "Markdown and PDF digest export"
+    ],
+    "modules": [
+      "PDF Section Segmentation Module",
+      "Extractive Graph Ranking Engine",
+      "Abstractive Refinement Pipeline",
+      "Side-by-Side Reader Workspace"
+    ],
+    "methodology": "Combines LexRank graph centrality to filter salient paragraphs before feeding bounded chunks into a fine-tuned BART summarizer.",
+    "expectedOutcome": "Accurate, grounded document digests that preserve technical nuance and accelerate academic literature review.",
+    "futureEnhancements": [
+      "Comparison summaries across two uploaded papers",
+      "Citation BibTeX auto-extraction"
+    ]
+  },
+  {
+    "id": "mca-ai-008",
+    "title": "AI-Based Career Recommendation Engine",
+    "shortDescription": "Skill-graph intelligence platform mapping coding profiles, academic grades, and project portfolios to emerging tech career roles.",
+    "category": "Artificial Intelligence",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "React", "Node.js", "MongoDB"],
+    "popularity": 85,
+    "addedAt": "2026-09-12",
+    "problemStatement": "Computer science graduates face decision paralysis across dozens of specialized roles such as MLOps, SRE, Data Engineering, and Security Analyst.",
+    "proposedSolution": "Build an interactive assessment and portfolio analyzer that recommends top-fit career trajectories alongside concrete 90-day upskilling plans.",
+    "objectives": [
+      "Correlate technical aptitude and work-style preferences with role benchmarks.",
+      "Visualize skill gaps between current proficiency and target job specs.",
+      "Recommend curated capstone projects to close identified gaps."
+    ],
+    "coreFeatures": [
+      "Multi-dimensional skill & interest assessment",
+      "Role match percentage with gap radar chart",
+      "Curated 90-day learning roadmap generator",
+      "Market demand trend insights per role"
+    ],
+    "modules": [
+      "User Competency Profiler",
+      "Random Forest Career Classifier",
+      "Skill-Gap & Roadmap Generator",
+      "Interactive Exploration UI"
+    ],
+    "methodology": "Trains a calibrated Random Forest and cosine-similarity hybrid matcher over standardized industry role-skill matrices.",
+    "expectedOutcome": "An intuitive career exploration companion empowering students to align final-year projects with target software roles.",
+    "futureEnhancements": [
+      "Live job-market skill frequency scraper",
+      "LinkedIn skill badge import parser"
+    ]
+  },
+  {
+    "id": "mca-ml-001",
+    "title": "Student Performance Prediction",
+    "shortDescription": "Early-warning academic analytics platform identifying at-risk learners from attendance, LMS engagement, and continuous assessment trends.",
+    "category": "Machine Learning",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "XGBoost", "SHAP", "Streamlit", "PostgreSQL"],
+    "popularity": 90,
+    "addedAt": "2026-11-01",
+    "problemStatement": "Academic departments often identify struggling students only after final semester examinations, leaving little time for constructive mentorship.",
+    "proposedSolution": "Deploy an interpretable gradient-boosted prediction model that surfaces early risk indicators and explains contributing behavioral factors to faculty mentors.",
+    "objectives": [
+      "Predict semester outcome tiers by midterm week with high recall.",
+      "Provide per-student SHAP feature explanations for transparent advising.",
+      "Avoid demographic bias through fairness-audited feature selection."
+    ],
+    "coreFeatures": [
+      "Cohort risk distribution dashboard",
+      "Individual student intervention planner",
+      "SHAP factor breakdown per prediction",
+      "CSV batch upload for semester records"
+    ],
+    "modules": [
+      "Academic Data Preprocessing Pipeline",
+      "XGBoost Classification Engine",
+      "Fairness & SHAP Explainability Layer",
+      "Faculty Mentor Portal"
+    ],
+    "methodology": "Applies SMOTE class balancing and 5-fold cross-validated XGBoost classification with TreeSHAP interpretability.",
+    "expectedOutcome": "An ethical early-warning decision support system enabling timely tutoring and academic counseling interventions.",
+    "futureEnhancements": [
+      "Automated Moodle/Canvas webhook ingestion",
+      "What-if grade simulator for students"
+    ]
+  },
+  {
+    "id": "mca-ml-002",
+    "title": "Credit Risk Assessment System",
+    "shortDescription": "Explainable default probability engine using LightGBM, scorecard calibration, and regulatory reason-code generation.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "LightGBM", "FastAPI", "React", "PostgreSQL"],
+    "popularity": 86,
+    "addedAt": "2026-10-18",
+    "problemStatement": "Traditional rule-based credit scoring misses non-linear repayment patterns while black-box neural models fail financial auditability standards.",
+    "proposedSolution": "Design a monotonic-constrained LightGBM credit scoring pipeline that outputs calibrated probability of default alongside human-readable adverse action codes.",
+    "objectives": [
+      "Enforce monotonic domain constraints on debt-to-income and credit utilization.",
+      "Calibrate raw model outputs into industry-standard 300-850 score bands.",
+      "Generate compliant top-3 reason codes for every underwriting decision."
+    ],
+    "coreFeatures": [
+      "Interactive applicant risk simulator",
+      "ROC-AUC, KS-statistic, and calibration curves",
+      "Adverse action reason code explainer",
+      "Portfolio stress-testing threshold slider"
+    ],
+    "modules": [
+      "Weight-of-Evidence Feature Encoder",
+      "Monotonic LightGBM Scoring Core",
+      "Platt Calibration & Scorecard Mapper",
+      "Underwriting Audit Dashboard"
+    ],
+    "methodology": "Uses Weight-of-Evidence (WoE) binning, monotonic LightGBM training, and isotonic calibration evaluated via Gini and KS metrics.",
+    "expectedOutcome": "An auditable credit underwriting prototype balancing predictive accuracy with transparent financial explainability.",
+    "futureEnhancements": [
+      "Alternative cash-flow transaction feature integration",
+      "Population stability index (PSI) drift monitor"
+    ]
+  },
+  {
+    "id": "mca-ml-003",
+    "title": "Customer Churn Prediction",
+    "shortDescription": "Subscription retention intelligence tool forecasting customer attrition and recommending cost-effective retention incentives.",
+    "category": "Machine Learning",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "Pandas", "React", "FastAPI"],
+    "popularity": 84,
+    "addedAt": "2026-09-25",
+    "problemStatement": "SaaS and telecom businesses lose recurring revenue when disengaged accounts cancel without proactive customer success outreach.",
+    "proposedSolution": "Build an RFM and behavioral telemetry churn predictor paired with uplift-oriented retention tier recommendations.",
+    "objectives": [
+      "Engineer recency, frequency, and support-ticket velocity features.",
+      "Rank accounts by churn probability and lifetime value at risk.",
+      "Simulate ROI of targeted retention campaigns."
+    ],
+    "coreFeatures": [
+      "Customer health score leaderboard",
+      "Cohort survival curve visualization",
+      "Retention offer ROI calculator",
+      "Single-account risk driver breakdown"
+    ],
+    "modules": [
+      "Behavioral Feature Engineering Pipeline",
+      "Ensemble Survival & Churn Classifier",
+      "Revenue-at-Risk Valuation Engine",
+      "Customer Success Workbench"
+    ],
+    "methodology": "Combines CatBoost classification with Kaplan-Meier survival analysis to predict both likelihood and timing of subscription cancellation.",
+    "expectedOutcome": "A practical revenue-retention dashboard translating ML probabilities into prioritized customer success actions.",
+    "futureEnhancements": [
+      "CRM webhook alerts for high-risk accounts",
+      "A/B uplift modeling for discount sensitivity"
+    ]
+  },
+  {
+    "id": "mca-ml-004",
+    "title": "Disease Risk Prediction Using ML",
+    "shortDescription": "Multi-condition clinical screening assistant predicting diabetes, cardiovascular, and hepatic risk from routine lab biomarkers.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "SHAP", "React", "FastAPI"],
+    "popularity": 92,
+    "addedAt": "2026-11-04",
+    "trending": true,
+    "problemStatement": "Early preventive screening is hindered when multi-parameter lab reports are interpreted in isolation without holistic risk stratification.",
+    "proposedSolution": "Develop a calibrated multi-disease screening engine using ensemble classifiers and uncertainty intervals to assist preliminary clinical triage.",
+    "objectives": [
+      "Train separate validated models for metabolic, cardiac, and liver risk profiles.",
+      "Display feature contribution charts alongside normal clinical reference ranges.",
+      "Include clear medical disclaimer and uncertainty bounds."
+    ],
+    "coreFeatures": [
+      "Multi-biomarker structured intake form",
+      "Risk probability gauge with confidence bounds",
+      "Biomarker sensitivity simulator",
+      "Printable screening summary report"
+    ],
+    "modules": [
+      "Clinical Feature Imputation & Scaler",
+      "Multi-Disease Ensemble Inference Service",
+      "SHAP Biomarker Attribution Module",
+      "Clinician Triage UI"
+    ],
+    "methodology": "Applies MICE missing-value imputation, Random Forest and Gradient Boosting stacking, and stratified ROC optimization.",
+    "expectedOutcome": "An educational clinical decision-support prototype demonstrating responsible, explainable healthcare ML design.",
+    "futureEnhancements": [
+      "FHIR JSON patient bundle import",
+      "Longitudinal biomarker trend tracking"
+    ]
+  },
+  {
+    "id": "mca-ml-005",
+    "title": "Traffic Density Prediction",
+    "shortDescription": "Spatio-temporal urban congestion forecasting system combining weather, calendar events, and historical loop-detector telemetry.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "LightGBM", "Prophet", "React", "Leaflet"],
+    "popularity": 83,
+    "addedAt": "2026-09-18",
+    "problemStatement": "Reactive traffic signal timers fail to anticipate sudden commuter surges caused by weather shifts, holidays, and corridor bottlenecks.",
+    "proposedSolution": "Train a spatio-temporal regression pipeline forecasting 15-to-60 minute intersection congestion levels across urban road segments.",
+    "objectives": [
+      "Model cyclical rush-hour and weekend traffic patterns accurately.",
+      "Quantify impact of rainfall and public events on corridor throughput.",
+      "Visualize predicted bottleneck corridors on an interactive map."
+    ],
+    "coreFeatures": [
+      "Corridor congestion heat map by hour",
+      "60-minute ahead forecast timeline",
+      "Weather and event stress-test controls",
+      "Alternate route delay comparison"
+    ],
+    "modules": [
+      "Telemetry Time-Series Aggregator",
+      "Lag & Rolling Feature Extractor",
+      "Spatio-Temporal Regression Engine",
+      "Urban Mobility Control View"
+    ],
+    "methodology": "Uses lag-engineered LightGBM regressors alongside Prophet seasonal decomposition to capture multi-scale periodicity.",
+    "expectedOutcome": "Accurate short-horizon congestion forecasts capable of informing smart-city signal timing and commuter route planning.",
+    "futureEnhancements": [
+      "Graph Neural Network road-topology modeling",
+      "Live GTFS transit delay correlation"
+    ]
+  },
+  {
+    "id": "mca-ml-006",
+    "title": "Fake Review Detection",
+    "shortDescription": "E-commerce review authenticity analyzer detecting bot bursts, copy-paste templates, and incentivized rating anomalies.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "NLTK", "React", "FastAPI"],
+    "popularity": 85,
+    "addedAt": "2026-10-08",
+    "problemStatement": "Deceptive product reviews distort consumer trust and unfairly manipulate marketplace search rankings.",
+    "proposedSolution": "Combine linguistic stylometry with temporal burst detection and reviewer behavioral metadata to flag synthetic review clusters.",
+    "objectives": [
+      "Detect duplicate syntactic templates and unnatural sentiment polarity.",
+      "Identify coordinated review bombing or sudden 5-star spikes.",
+      "Compute an adjusted authentic product rating."
+    ],
+    "coreFeatures": [
+      "Review text & metadata authenticity scorer",
+      "Temporal burst anomaly timeline",
+      "Adjusted vs. raw product rating comparison",
+      "Suspicious pattern highlight view"
+    ],
+    "modules": [
+      "Stylometric & TF-IDF Feature Extractor",
+      "Behavioral Burst Anomaly Detector",
+      "Ensemble Authenticity Classifier",
+      "Marketplace Integrity Dashboard"
+    ],
+    "methodology": "Fuses TF-IDF n-gram stylometry, sentiment-rating divergence features, and Isolation Forest burst scoring inside a calibrated ensemble.",
+    "expectedOutcome": "A robust review auditing tool revealing synthetic review campaigns and restoring trustworthy product ratings.",
+    "futureEnhancements": [
+      "Graph-based collusive reviewer ring detection",
+      "Browser extension for live storefront analysis"
+    ]
+  },
+  {
+    "id": "mca-ml-007",
+    "title": "Crop Yield Prediction",
+    "shortDescription": "Precision agronomy ML system forecasting regional harvest yields using soil NPK nutrients, rainfall indices, and temperature anomalies.",
+    "category": "Machine Learning",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Random Forest", "Pandas", "React", "FastAPI"],
+    "popularity": 82,
+    "addedAt": "2026-08-30",
+    "problemStatement": "Smallholder farmers and agricultural planners struggle to anticipate yield volatility under erratic monsoon and soil nutrient conditions.",
+    "proposedSolution": "Build an interpretable agro-climatic yield model recommending optimal crop varieties and fertilizer adjustments per district.",
+    "objectives": [
+      "Model non-linear interactions between soil pH, NPK ratios, and seasonal rainfall.",
+      "Recommend top-3 high-yield crop choices for given field parameters.",
+      "Quantify sensitivity to drought or delayed sowing."
+    ],
+    "coreFeatures": [
+      "Soil and climate parameter estimator",
+      "District-wise historical yield benchmark",
+      "Crop suitability ranking engine",
+      "Fertilizer optimization advisory"
+    ],
+    "modules": [
+      "Agro-Climatic Dataset Normalizer",
+      "Random Forest & Gradient Boosting Regressor",
+      "Crop Suitability Recommender",
+      "Agronomy Insights Portal"
+    ],
+    "methodology": "Evaluates Random Forest, Ridge, and Gradient Boosting regressors across multi-year agricultural census and meteorological records.",
+    "expectedOutcome": "An accessible decision-support interface supporting sustainable crop selection and yield forecasting.",
+    "futureEnhancements": [
+      "Satellite NDVI vegetation index integration",
+      "Multilingual voice support for regional farmers"
+    ]
+  },
+  {
+    "id": "mca-ml-008",
+    "title": "Intelligent Job Recommendation System",
+    "shortDescription": "Hybrid collaborative and semantic job matching platform pairing developer repositories and resumes with curated tech openings.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Sentence-BERT", "FastAPI", "React", "MongoDB"],
+    "popularity": 89,
+    "addedAt": "2026-10-22",
+    "problemStatement": "Entry-level developers waste hours scrolling irrelevant job boards because keyword filters ignore transferable framework experience.",
+    "proposedSolution": "Create a semantic two-tower recommendation engine that matches project descriptions and tech stacks against real-world job requirements.",
+    "objectives": [
+      "Represent candidate skills and job listings in a shared embedding space.",
+      "Explain why each recommended role fits the candidate's stack.",
+      "Surface missing high-leverage skills for stretch roles."
+    ],
+    "coreFeatures": [
+      "Resume & GitHub stack profile builder",
+      "Match score with missing-skill checklist",
+      "Salary band and experience tier filtering",
+      "Saved roles and application tracker"
+    ],
+    "modules": [
+      "Profile & Job Embedding Encoder",
+      "Vector Similarity Retrieval Index",
+      "Skill-Gap Explanation Engine",
+      "Candidate Job Discovery UI"
+    ],
+    "methodology": "Applies Sentence-BERT embeddings indexed with cosine similarity and re-ranked by experience level and location constraints.",
+    "expectedOutcome": "High-relevance role discovery that accelerates internship and entry-level software placement.",
+    "futureEnhancements": [
+      "Cold-start onboarding quiz for freshers",
+      "Automated cover letter bullet tailoring"
+    ]
+  },
+  {
+    "id": "mca-dl-001",
+    "title": "Deep Learning ECG Arrhythmia Classifier",
+    "shortDescription": "1D Convolutional and BiLSTM hybrid network detecting cardiac arrhythmias from single-lead wearable ECG waveforms.",
+    "category": "Deep Learning",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "SciPy", "React", "FastAPI"],
+    "popularity": 91,
+    "addedAt": "2026-11-12",
+    "featured": true,
+    "problemStatement": "Manual analysis of continuous ambulatory ECG recordings is time-consuming and prone to overlooking transient arrhythmic beats.",
+    "proposedSolution": "Train a residual 1D-CNN + BiLSTM sequence model with Grad-CAM waveform saliency to classify beat morphologies with clinical transparency.",
+    "objectives": [
+      "Denoise baseline wander and powerline interference from raw ECG signals.",
+      "Classify normal, atrial, and ventricular beats with high F1 score.",
+      "Highlight exact R-peak waveform intervals responsible for alerts."
+    ],
+    "coreFeatures": [
+      "Interactive ECG waveform viewer",
+      "Beat-by-beat classification timeline",
+      "1D Grad-CAM attention overlay",
+      "MIT-BIH benchmark evaluation report"
+    ],
+    "modules": [
+      "Bandpass Signal Filtering Pipeline",
+      "1D ResNet-BiLSTM Inference Core",
+      "Waveform Saliency Visualizer",
+      "Cardiology Review Interface"
+    ],
+    "methodology": "Applies Butterworth bandpass filtering, Pan-Tompkins R-peak segmentation, and focal-loss training on imbalanced beat classes.",
+    "expectedOutcome": "An interpretable deep learning signal analysis prototype achieving high sensitivity on minority arrhythmia classes.",
+    "futureEnhancements": [
+      "ONNX quantization for smartwatch edge inference",
+      "12-lead multi-channel fusion support"
+    ]
+  },
+  {
+    "id": "mca-dl-002",
+    "title": "Graph Neural Network Fraud Ring Detector",
+    "shortDescription": "Relational GraphSAGE and GAT architecture uncovering coordinated money-laundering and synthetic account rings in transaction networks.",
+    "category": "Deep Learning",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch Geometric", "NetworkX", "React", "FastAPI"],
+    "popularity": 93,
+    "addedAt": "2026-11-19",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Tabular fraud detectors examine transactions in isolation and miss multi-hop mule networks sharing devices, IPs, and beneficiary accounts.",
+    "proposedSolution": "Model accounts, devices, and transfers as a heterogeneous graph and apply Graph Attention Networks to surface anomalous subgraphs.",
+    "objectives": [
+      "Construct multi-hop behavioral transaction graphs at scale.",
+      "Detect collusive fraud rings with attention-weighted neighbor explanations.",
+      "Visualize suspicious ego-networks interactively for investigators."
+    ],
+    "coreFeatures": [
+      "Interactive fraud subgraph explorer",
+      "Node risk score and attention edge weights",
+      "Temporal transaction velocity scrubber",
+      "Case export for compliance analysts"
+    ],
+    "modules": [
+      "Heterogeneous Graph Builder",
+      "PyG Graph Attention Model",
+      "Subgraph Explanation Extractor",
+      "Investigator Graph Console"
+    ],
+    "methodology": "Trains a 2-layer Heterogeneous Graph Attention Network (HAN/GAT) with class-weighted binary cross-entropy and neighborhood sampling.",
+    "expectedOutcome": "Substantially higher recall on organized fraud rings compared to isolated tabular classifiers.",
+    "futureEnhancements": [
+      "Streaming temporal graph updates via Kafka",
+      "Unsupervised anomaly pre-training"
+    ]
+  },
+  {
+    "id": "mca-dl-003",
+    "title": "Multivariate Energy Load Forecasting with Temporal Fusion",
+    "shortDescription": "Attention-based deep forecasting engine predicting smart-grid hourly electricity demand with quantile uncertainty intervals.",
+    "category": "Deep Learning",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch Forecasting", "FastAPI", "React", "PostgreSQL"],
+    "popularity": 84,
+    "addedAt": "2026-10-03",
+    "problemStatement": "Grid operators face costly peak-load imbalance when forecasting models ignore weather covariates and provide only point estimates.",
+    "proposedSolution": "Implement a Temporal Fusion Transformer (TFT) generating P10, P50, and P90 demand forecasts with variable importance attribution.",
+    "objectives": [
+      "Incorporate static grid metadata and dynamic weather forecasts.",
+      "Produce calibrated prediction intervals for reserve planning.",
+      "Visualize attention weights across past peak-demand horizons."
+    ],
+    "coreFeatures": [
+      "Quantile fan-chart demand forecast",
+      "Covariate importance inspector",
+      "Peak-shaving alert threshold configurator",
+      "Multi-substation comparison view"
+    ],
+    "modules": [
+      "Time-Series Covariate Aligner",
+      "Temporal Fusion Transformer Core",
+      "Quantile Calibration Evaluator",
+      "Grid Dispatch Forecast UI"
+    ],
+    "methodology": "Minimizes pinball quantile loss across 24-hour and 7-day horizons using gated residual networks and interpretable multi-head attention.",
+    "expectedOutcome": "Reliable probabilistic load forecasts helping campus and microgrid operators optimize battery dispatch.",
+    "futureEnhancements": [
+      "Solar rooftop generation net-load integration",
+      "Automated retraining trigger on seasonal drift"
+    ]
+  },
+  {
+    "id": "mca-dl-004",
+    "title": "Speech Emotion Recognition via Spectrogram Transformers",
+    "shortDescription": "Audio Spectrogram Transformer classifying vocal affect and stress cues across multilingual customer-support and counseling audio.",
+    "category": "Deep Learning",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "Librosa", "React", "FastAPI"],
+    "popularity": 81,
+    "addedAt": "2026-09-14",
+    "problemStatement": "Text-only sentiment analysis misses vocal tone, pitch tremors, and frustration cues in live audio interactions.",
+    "proposedSolution": "Convert audio clips into log-Mel spectrograms and classify emotional states using a lightweight vision-style patch transformer.",
+    "objectives": [
+      "Extract noise-robust log-Mel and MFCC acoustic representations.",
+      "Classify emotional polarity with calibrated confusion matrix diagnostics.",
+      "Visualize frame-level emotional trajectory over an audio timeline."
+    ],
+    "coreFeatures": [
+      "Live microphone or WAV file upload",
+      "Interactive Mel-spectrogram viewer",
+      "Second-by-second emotion timeline chart",
+      "Model confidence and calibration panel"
+    ],
+    "modules": [
+      "Audio Framing & Spectrogram Extractor",
+      "Patch-Based Audio Transformer",
+      "Timeline Smoothing Aggregator",
+      "Acoustic Analytics Frontend"
+    ],
+    "methodology": "Applies SpecAugment regularization and transfer learning from pre-trained Audio Spectrogram Transformer weights on RAVDESS/CREMA-D.",
+    "expectedOutcome": "A responsive acoustic analytics tool revealing vocal affect dynamics across recorded conversations.",
+    "futureEnhancements": [
+      "Real-time WebRTC call-center coaching widget",
+      "Speaker diarization before emotion scoring"
+    ]
+  },
+  {
+    "id": "mca-dl-005",
+    "title": "Neural Code Vulnerability Detector Using ASTs",
+    "shortDescription": "Deep learning static analyzer converting source code into Abstract Syntax Trees and Control Flow Graphs to flag CWE flaws.",
+    "category": "Deep Learning",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Tree-sitter", "PyTorch", "React", "FastAPI"],
+    "popularity": 90,
+    "addedAt": "2026-11-08",
+    "problemStatement": "Regex-based linters generate excessive false positives and miss complex data-flow vulnerabilities such as tainted buffer copies or SQL sinks.",
+    "proposedSolution": "Parse source functions with Tree-sitter into graph representations and train a CodeBERT + GNN classifier for CWE-level flaw localization.",
+    "objectives": [
+      "Represent syntactic and data-flow dependencies accurately.",
+      "Flag vulnerable function lines and map them to MITRE CWE categories.",
+      "Provide remediated secure code pattern suggestions."
+    ],
+    "coreFeatures": [
+      "Source snippet and repository file scanner",
+      "Line-level vulnerability risk heatmap",
+      "CWE taxonomy mapping and fix guidance",
+      "False-positive suppression workflow"
+    ],
+    "modules": [
+      "Tree-sitter AST & CFG Builder",
+      "CodeBERT + Graph Hybrid Classifier",
+      "Line Attention Localizer",
+      "Security Review Workbench"
+    ],
+    "methodology": "Fuses CodeBERT token embeddings with AST edge message passing trained on curated CVE/CWE benchmark datasets.",
+    "expectedOutcome": "A high-precision deep static analysis prototype aiding developers during pre-commit security reviews.",
+    "futureEnhancements": [
+      "GitHub Pull Request automated review bot",
+      "Support for Rust and Go AST grammars"
+    ]
+  },
+  {
+    "id": "mca-genai-001",
+    "title": "Local PDF-Based RAG Assistant",
+    "shortDescription": "Privacy-preserving retrieval-augmented workspace querying local PDF textbooks and manuals with exact page-level citations.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Ollama", "FAISS", "LangChain", "React"],
+    "popularity": 98,
+    "addedAt": "2026-11-25",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Uploading proprietary research drafts or university exam materials to external cloud LLMs poses privacy risks and incurs recurring token costs.",
+    "proposedSolution": "Build an entirely local RAG pipeline pairing quantized open-weight LLMs with FAISS hybrid retrieval and verifiable page-number citations.",
+    "objectives": [
+      "Chunk PDFs while preserving tables, headings, and page metadata.",
+      "Combine BM25 lexical matching with dense vector retrieval.",
+      "Display clickable inline citations opening the exact PDF snippet."
+    ],
+    "coreFeatures": [
+      "Zero-cloud local vector indexing with FAISS",
+      "Hybrid BM25 + dense embedding re-ranking",
+      "Inline citation chips linking to source pages",
+      "Multi-collection document workspace"
+    ],
+    "modules": [
+      "Layout-Aware PDF Ingestion Service",
+      "Hybrid Vector & Lexical Retriever",
+      "Local LLM Prompt Orchestrator",
+      "Citation-Backed Chat Workspace"
+    ],
+    "methodology": "Uses recursive character chunking with semantic overlap, BGE embeddings, cross-encoder re-ranking, and strict grounded system prompts.",
+    "expectedOutcome": "A fast, air-gapped academic assistant capable of answering complex syllabus questions without external API keys.",
+    "futureEnhancements": [
+      "OCR fallback for scanned handwritten notes",
+      "Export cited Q&A sessions to Markdown"
+    ]
+  },
+  {
+    "id": "mca-genai-002",
+    "title": "AI Academic Research Assistant",
+    "shortDescription": "Literature review orchestrator synthesizing research gaps, methodology matrices, and dataset benchmarks across uploaded papers.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "FastAPI", "Qdrant", "React", "TypeScript"],
+    "popularity": 94,
+    "addedAt": "2026-11-20",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "MCA thesis students spend weeks manually building comparative literature survey tables across dozens of IEEE and arXiv papers.",
+    "proposedSolution": "Automate structured extraction of problem statements, datasets, baseline metrics, and limitations into an interactive research synthesis matrix.",
+    "objectives": [
+      "Extract structured methodology fields from academic PDFs reliably.",
+      "Generate cross-paper comparison matrices highlighting open gaps.",
+      "Assist citation management with BibTeX and IEEE formatting."
+    ],
+    "coreFeatures": [
+      "Automated literature survey comparison table",
+      "Research gap and contradiction detector",
+      "Cross-paper concept graph explorer",
+      "IEEE / APA citation formatter"
+    ],
+    "modules": [
+      "Academic Section & Table Parser",
+      "Structured JSON Extraction Pipeline",
+      "Cross-Paper Synthesis Engine",
+      "Thesis Survey Workspace"
+    ],
+    "methodology": "Applies structured schema extraction over IMRaD paper sections indexed in Qdrant with citation-verified synthesis.",
+    "expectedOutcome": "A structured research productivity platform cutting literature survey preparation time dramatically.",
+    "futureEnhancements": [
+      "arXiv OAI-PMH direct search import",
+      "LaTeX Overleaf table snippet exporter"
+    ]
+  },
+  {
+    "id": "mca-genai-003",
+    "title": "Multi-Document Question Answering System",
+    "shortDescription": "Cross-document reasoning engine resolving conflicting clauses and synthesizing answers across enterprise policy and compliance archives.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "ChromaDB", "FastAPI", "React", "TypeScript"],
+    "popularity": 88,
+    "addedAt": "2026-10-29",
+    "problemStatement": "Single-document chatbots fail when answers depend on cross-referencing amendments, appendices, and superseded regulations across multiple files.",
+    "proposedSolution": "Implement hierarchical document-tree indexing with metadata filtering and multi-hop query decomposition across linked files.",
+    "objectives": [
+      "Decompose complex user questions into sub-queries per document scope.",
+      "Surface version conflicts or policy overrides explicitly.",
+      "Maintain strict grounding with zero unverified extrapolation."
+    ],
+    "coreFeatures": [
+      "Sub-query decomposition trace viewer",
+      "Document version & date precedence filters",
+      "Side-by-side conflicting clause detector",
+      "Audit log of retrieved evidence chunks"
+    ],
+    "modules": [
+      "Hierarchical Metadata Indexer",
+      "Multi-Hop Query Planner",
+      "Conflict-Aware Synthesis Engine",
+      "Compliance Q&A Frontend"
+    ],
+    "methodology": "Uses query rewriting and Reciprocal Rank Fusion (RRF) across metadata-scoped ChromaDB collections.",
+    "expectedOutcome": "Dependable cross-file question answering with transparent provenance and contradiction alerts.",
+    "futureEnhancements": [
+      "Role-based access control per document folder",
+      "Automated diff alerts on new policy uploads"
+    ]
+  },
+  {
+    "id": "mca-genai-004",
+    "title": "AI-Powered Code Explanation Platform",
+    "shortDescription": "Interactive developer learning workbench translating complex functions into step-by-step execution traces and complexity breakdowns.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["React", "TypeScript", "Python", "Tree-sitter", "FastAPI"],
+    "popularity": 90,
+    "addedAt": "2026-11-02",
+    "problemStatement": "Students onboarding to unfamiliar open-source repositories struggle to trace control flow, recursion, and algorithmic complexity.",
+    "proposedSolution": "Combine AST parsing with structured LLM walkthroughs to generate line-by-line explanations, Big-O estimates, and edge-case tests.",
+    "objectives": [
+      "Parse Python, Java, JavaScript, and C++ snippets cleanly.",
+      "Explain time/space complexity alongside visual call-flow diagrams.",
+      "Generate unit-test edge cases to verify understanding."
+    ],
+    "coreFeatures": [
+      "Split-pane code editor and guided breakdown",
+      "Automated Big-O time and space analysis",
+      "Mermaid flowchart generation for control flow",
+      "Edge-case unit test generator"
+    ],
+    "modules": [
+      "Multi-Language AST Analyzer",
+      "Guided Walkthrough Generator",
+      "Flowchart Diagram Builder",
+      "Interactive Code Tutor UI"
+    ],
+    "methodology": "Extracts structural AST skeletons to ground explanation prompts and prevent hallucinated line numbers or variable names.",
+    "expectedOutcome": "An educational code comprehension studio helping students master unfamiliar algorithms and legacy codebases.",
+    "futureEnhancements": [
+      "VS Code sidebar extension integration",
+      "Interactive dry-run variable state stepper"
+    ]
+  },
+  {
+    "id": "mca-genai-005",
+    "title": "Intelligent Study Notes Generator",
+    "shortDescription": "Structured revision kit generator turning raw lecture transcripts and slide decks into Cornell notes, mind maps, and flashcards.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["React", "Python", "FastAPI", "SQLite", "Tailwind CSS"],
+    "popularity": 89,
+    "addedAt": "2026-10-11",
+    "problemStatement": "Unstructured lecture recordings and dense slide PDFs require hours of manual condensation before semester examinations.",
+    "proposedSolution": "Build an automated study pipeline generating Cornell-format summaries, concept hierarchies, and Anki-compatible flashcard decks.",
+    "objectives": [
+      "Segment raw transcripts into logical topic blocks.",
+      "Produce cue questions, concise summaries, and key definitions.",
+      "Export flashcards in CSV/Anki APKG formats."
+    ],
+    "coreFeatures": [
+      "Slide deck and transcript ingestion",
+      "Cornell Notes layout preview and editor",
+      "Interactive flashcard flip deck",
+      "One-click Anki & Markdown export"
+    ],
+    "modules": [
+      "Transcript & Slide Text Cleaner",
+      "Cornell Schema Generator",
+      "Flashcard & Cloze Deletion Builder",
+      "Revision Workspace UI"
+    ],
+    "methodology": "Applies topic boundary segmentation followed by structured prompt templates producing deterministic Markdown and JSON flashcard outputs.",
+    "expectedOutcome": "A practical student study hub converting passive lecture materials into active recall tools.",
+    "futureEnhancements": [
+      "SVG concept mind-map auto-layout",
+      "Collaborative shared subject notebooks"
+    ]
+  },
+  {
+    "id": "mca-genai-006",
+    "title": "Semantic Search Engine",
+    "shortDescription": "Hybrid neural-lexical search engine combining dense vector embeddings, BM25 scoring, and facet clustering for large document corpora.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Qdrant", "FastAPI", "React", "Docker"],
+    "popularity": 87,
+    "addedAt": "2026-10-01",
+    "problemStatement": "Traditional keyword search engines fail when users search with conceptual descriptions or synonyms absent from the target document.",
+    "proposedSolution": "Architect a hybrid search pipeline blending dense bi-encoder retrieval, sparse BM25 matching, and cross-encoder re-ranking.",
+    "objectives": [
+      "Achieve sub-100ms semantic retrieval over tens of thousands of passages.",
+      "Benchmark pure lexical vs. dense vs. hybrid search precision (nDCG@10).",
+      "Highlight semantically matched phrases in search results."
+    ],
+    "coreFeatures": [
+      "Hybrid alpha weight tuning slider",
+      "Real-time search latency and nDCG metrics",
+      "Topic cluster facets and snippet previews",
+      "Bulk JSONL/PDF corpus ingestion CLI"
+    ],
+    "modules": [
+      "Bi-Encoder Embedding Indexer",
+      "BM25 + RRF Hybrid Merger",
+      "Cross-Encoder Re-Ranking Service",
+      "Search Explorer & Benchmark UI"
+    ],
+    "methodology": "Combines HNSW vector indexing in Qdrant with Tantivy/BM25 scores merged via Reciprocal Rank Fusion.",
+    "expectedOutcome": "A production-grade search architecture demonstrating measurable recall gains over keyword-only baselines.",
+    "futureEnhancements": [
+      "Multimodal CLIP image-text search support",
+      "Query autocomplete trained on search logs"
+    ]
+  },
+  {
+    "id": "mca-genai-007",
+    "title": "AI-Based Research Paper Summarizer",
+    "shortDescription": "Domain-aware scientific paper distiller extracting hypothesis, dataset specs, ablation findings, and reproducibility checklists.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyMuPDF", "Transformers", "React", "FastAPI"],
+    "popularity": 86,
+    "addedAt": "2026-09-22",
+    "problemStatement": "Generic summarizers omit critical experimental parameters such as hyperparameters, dataset splits, and statistical baselines in scientific papers.",
+    "proposedSolution": "Design a science-specific summarization pipeline trained on arXiv/PubMed structures to output crisp technical briefs and limitation audits.",
+    "objectives": [
+      "Preserve metric tables, dataset names, and baseline comparisons.",
+      "Flag missing reproducibility details (code links, seed disclosure).",
+      "Allow one-click comparison between paper claims and abstract."
+    ],
+    "coreFeatures": [
+      "IMRaD structured summary cards",
+      "Extracted hyperparameter and dataset badge list",
+      "Reproducibility audit checklist",
+      "Exportable reading note cards"
+    ],
+    "modules": [
+      "PyMuPDF Layout & Column Parser",
+      "Scientific Entity & Metric Extractor",
+      "Section-Conditioned Summarizer",
+      "Research Digest Interface"
+    ],
+    "methodology": "Uses two-column academic PDF ordering via PyMuPDF and section-conditioned transformer inference.",
+    "expectedOutcome": "Concise, technically accurate paper briefs tailored for postgraduate seminars and thesis reviews.",
+    "futureEnhancements": [
+      "Figure and architecture diagram caption linker",
+      "Zotero library sync plugin"
+    ]
+  },
+  {
+    "id": "mca-genai-008",
+    "title": "Multilingual Learning Assistant",
+    "shortDescription": "Code-mixed and regional-language STEM tutor providing concept explanations, terminology glossaries, and bilingual quizzes.",
+    "category": "Generative AI and LLM",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "IndicTrans2", "FastAPI", "React", "TypeScript"],
+    "popularity": 85,
+    "addedAt": "2026-09-16",
+    "problemStatement": "Technical computer science resources exist predominantly in English, creating comprehension barriers for students stronger in regional languages.",
+    "proposedSolution": "Build an interactive bilingual study platform that pairs English technical keywords with accurate native-language explanations and side-by-side glossaries.",
+    "objectives": [
+      "Preserve English programming terminology while translating conceptual prose.",
+      "Support side-by-side bilingual study cards and glossary lookups.",
+      "Provide pronunciation audio and adaptive bilingual quizzes."
+    ],
+    "coreFeatures": [
+      "Side-by-side bilingual concept reader",
+      "Technical term preservation glossary",
+      "Multilingual quiz and flashcard generator",
+      "Language switching with zero context loss"
+    ],
+    "modules": [
+      "Terminology-Preserving Translator",
+      "Bilingual Glossary Alignment Store",
+      "Quiz Generation & Grading Service",
+      "Multilingual Learning Workspace"
+    ],
+    "methodology": "Combines glossary-constrained neural machine translation with domain terminology masking so identifiers and keywords remain intact.",
+    "expectedOutcome": "An inclusive educational assistant improving technical concept mastery across diverse linguistic backgrounds.",
+    "futureEnhancements": [
+      "Offline regional language packs for low-bandwidth regions",
+      "Speech-to-speech tutor conversation mode"
+    ]
+  },
+  {
+    "id": "mca-ds-001",
+    "title": "Social Media Sentiment Analysis",
+    "shortDescription": "Aspect-based opinion mining dashboard tracking public sentiment shifts, topic clusters, and influencer amplification dynamics.",
+    "category": "Data Science",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "VADER", "RoBERTa", "Plotly", "React"],
+    "popularity": 88,
+    "addedAt": "2026-10-15",
+    "problemStatement": "Overall positive/negative polarity scores obscure what specific product features or policy aspects drive public backlash or praise.",
+    "proposedSolution": "Implement an Aspect-Based Sentiment Analysis (ABSA) pipeline pairing topic modeling with temporal sentiment trend charts.",
+    "objectives": [
+      "Identify emerging discussion topics via BERTopic clustering.",
+      "Compute aspect-specific sentiment distributions over time.",
+      "Filter noise, spam, and bot-like repetitive posts."
+    ],
+    "coreFeatures": [
+      "Interactive sentiment timeline and spike annotations",
+      "Aspect breakdown (pricing, UX, reliability)",
+      "Topic cluster keyword explorer",
+      "CSV dataset import and report export"
+    ],
+    "modules": [
+      "Social Text Cleaning & Bot Filter",
+      "BERTopic & Aspect Classifier",
+      "Time-Series Sentiment Aggregator",
+      "Interactive Analytics Dashboard"
+    ],
+    "methodology": "Combines BERTopic clustering with RoBERTa aspect-sentiment classification and rolling moving-average trend smoothing.",
+    "expectedOutcome": "Granular public opinion intelligence explaining both what people feel and why sentiment shifted.",
+    "futureEnhancements": [
+      "Sarcasm and regional slang normalization",
+      "Automated anomaly alert digest"
+    ]
+  },
+  {
+    "id": "mca-ds-002",
+    "title": "Real-Time Data Analytics Dashboard",
+    "shortDescription": "Streaming telemetry analytics workbench ingesting live event streams with sub-second aggregations and anomaly alerts.",
+    "category": "Data Science",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "FastAPI", "WebSockets", "DuckDB"],
+    "popularity": 90,
+    "addedAt": "2026-11-05",
+    "trending": true,
+    "problemStatement": "Batch-updated BI dashboards leave operations teams blind to sudden checkout failures, latency spikes, or inventory drops.",
+    "proposedSolution": "Build an embedded DuckDB + WebSocket streaming analytics workspace supporting live rolling windows and interactive SQL slicing.",
+    "objectives": [
+      "Process thousands of simulated events per second with low browser overhead.",
+      "Support sliding-window KPI aggregations and Z-score anomaly markers.",
+      "Enable ad-hoc filter slicing across dimensions without page reloads."
+    ],
+    "coreFeatures": [
+      "Live streaming metric cards and sparklines",
+      "Sliding window interval selector (1m, 5m, 1h)",
+      "Z-score spike detection alerts",
+      "Interactive SQL query & CSV snapshot export"
+    ],
+    "modules": [
+      "Event Stream Simulator & WebSocket Hub",
+      "DuckDB Analytical Query Engine",
+      "Rolling Anomaly Detector",
+      "Responsive Canvas/SVG Charting UI"
+    ],
+    "methodology": "Uses vectorized OLAP queries in DuckDB over windowed micro-batches streamed via WebSockets to throttled React chart layers.",
+    "expectedOutcome": "A snappy real-time operational intelligence platform showcasing modern analytical database performance.",
+    "futureEnhancements": [
+      "Apache Kafka connector adapter",
+      "Custom alert webhook builder"
+    ]
+  },
+  {
+    "id": "mca-ds-003",
+    "title": "Government Scheme Data Explorer",
+    "shortDescription": "Civic open-data intelligence portal enabling citizens and researchers to filter welfare budgets, utilization rates, and eligibility.",
+    "category": "Data Science",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "D3.js", "Python", "Pandas", "Tailwind CSS"],
+    "popularity": 84,
+    "addedAt": "2026-09-28",
+    "problemStatement": "Public welfare scheme datasets remain scattered across dense PDFs and opaque spreadsheets, limiting civic transparency and citizen awareness.",
+    "proposedSolution": "Normalize multi-year public expenditure and scheme eligibility datasets into an interactive geographic and demographic explorer.",
+    "objectives": [
+      "Visualize state-wise and district-wise fund allocation vs. utilization.",
+      "Provide a plain-language scheme eligibility finder for students and citizens.",
+      "Highlight under-utilized programs through clear comparative charts."
+    ],
+    "coreFeatures": [
+      "Interactive choropleth and bar comparisons",
+      "Citizen eligibility filter wizard",
+      "Year-over-year budget utilization tracker",
+      "Cleaned dataset download in JSON/CSV"
+    ],
+    "modules": [
+      "Open-Data ETL & Cleaning Scripts",
+      "Eligibility Rule Engine",
+      "D3 Visualization Layer",
+      "Civic Transparency Explorer UI"
+    ],
+    "methodology": "Applies Pandas schema standardization, outlier checks, and interactive D3 hierarchical drill-downs.",
+    "expectedOutcome": "An accessible civic data platform bridging open government statistics and everyday citizen discovery.",
+    "futureEnhancements": [
+      "Regional language scheme summaries",
+      "API integration with open.gov data portals"
+    ]
+  },
+  {
+    "id": "mca-ds-004",
+    "title": "Public Transport Data Analysis",
+    "shortDescription": "GTFS transit reliability analyzer identifying bus bunching, route headway gaps, and underserved commuter corridors.",
+    "category": "Data Science",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "GeoPandas", "DuckDB", "React", "Leaflet"],
+    "popularity": 83,
+    "addedAt": "2026-09-19",
+    "problemStatement": "Urban transit agencies lack granular visibility into route-level schedule adherence, transfer wait times, and peak overcrowding corridors.",
+    "proposedSolution": "Analyze GTFS schedules and GPS vehicle pings to compute headway variance, on-time performance, and accessibility isochrones.",
+    "objectives": [
+      "Quantify bus bunching frequency and headway irregularity per route.",
+      "Map transit desert neighborhoods relative to employment hubs.",
+      "Recommend timetable slack adjustments to stabilize headways."
+    ],
+    "coreFeatures": [
+      "Route on-time performance scorecard",
+      "Stop-level headway variance charts",
+      "Interactive city transit coverage map",
+      "Schedule optimization simulator"
+    ],
+    "modules": [
+      "GTFS & GPS Telemetry Parser",
+      "Headway & Bunching Analytics Engine",
+      "Spatial Coverage Isochrone Module",
+      "Transit Planner Dashboard"
+    ],
+    "methodology": "Uses GeoPandas spatial joins and headway coefficient-of-variation statistics over GTFS trip and stop-time tables.",
+    "expectedOutcome": "Actionable transit diagnostics supporting data-driven urban bus and metro scheduling.",
+    "futureEnhancements": [
+      "Live GTFS-RT feed ingestion",
+      "EV bus battery range feasibility overlay"
+    ]
+  },
+  {
+    "id": "mca-ds-005",
+    "title": "Financial Trend Visualization",
+    "shortDescription": "Quantitative equity and macro-indicator workbench featuring rolling correlations, volatility regimes, and portfolio backtesting.",
+    "category": "Data Science",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Python", "Pandas", "NumPy", "React", "Lightweight Charts"],
+    "popularity": 87,
+    "addedAt": "2026-10-10",
+    "problemStatement": "Retail learners and finance students lack transparent, interactive tools to test diversification, drawdown risk, and indicator behavior.",
+    "proposedSolution": "Build an interactive quantitative analysis suite computing Sharpe ratios, Value-at-Risk, rolling beta, and strategy backtests.",
+    "objectives": [
+      "Visualize multi-asset return distributions and drawdown periods clearly.",
+      "Compute rolling correlation heatmaps across market regimes.",
+      "Prevent look-ahead bias in simple moving-average backtests."
+    ],
+    "coreFeatures": [
+      "Interactive candlestick and indicator overlays",
+      "Portfolio allocation & Sharpe optimizer",
+      "Maximum drawdown underwater chart",
+      "Historical crisis stress-test replay"
+    ],
+    "modules": [
+      "Market Time-Series Loader",
+      "Quantitative Risk & Portfolio Engine",
+      "Leakage-Free Backtest Simulator",
+      "Financial Research Workbench"
+    ],
+    "methodology": "Implements vectorized NumPy covariance optimization, historical VaR, and walk-forward strategy evaluation.",
+    "expectedOutcome": "A rigorous educational quantitative finance sandbox grounded in transparent statistical metrics.",
+    "futureEnhancements": [
+      "Monte Carlo retirement projection module",
+      "Earnings sentiment event study overlay"
+    ]
+  },
+  {
+    "id": "mca-ds-006",
+    "title": "Educational Data Mining Platform",
+    "shortDescription": "Curriculum bottleneck analyzer mining LMS clickstreams, quiz attempt logs, and prerequisite failure cascades.",
+    "category": "Data Science",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "NetworkX", "React", "FastAPI"],
+    "popularity": 82,
+    "addedAt": "2026-09-09",
+    "problemStatement": "Academic administrators lack empirical evidence showing which foundational topics cause downstream failure in advanced semesters.",
+    "proposedSolution": "Apply association rule mining and sequence clustering on anonymized course logs to uncover prerequisite bottlenecks and learning patterns.",
+    "objectives": [
+      "Discover frequent concept-failure sequences via Apriori/FP-Growth.",
+      "Cluster student engagement behaviors (binge crammers vs. steady pacing).",
+      "Present actionable syllabus redesign insights to faculty boards."
+    ],
+    "coreFeatures": [
+      "Prerequisite dependency impact graph",
+      "Learner engagement persona clusters",
+      "Question difficulty & discrimination index charts",
+      "Anonymized cohort export reports"
+    ],
+    "modules": [
+      "Anonymized LMS Log Aggregator",
+      "Association Rule & Clustering Engine",
+      "Item Response Theory (IRT) Scorer",
+      "Curriculum Insights Portal"
+    ],
+    "methodology": "Combines FP-Growth frequent pattern mining, K-Means behavioral clustering, and 2-parameter Item Response Theory analysis.",
+    "expectedOutcome": "Data-backed curriculum improvement insights improving pass rates in foundational computer science courses.",
+    "futureEnhancements": [
+      "xAPI standard telemetry compatibility",
+      "Real-time lecture comprehension polling"
+    ]
+  },
+  {
+    "id": "mca-bd-001",
+    "title": "Distributed Log Anomaly Engine with Spark",
+    "shortDescription": "Scalable server log ingestion and clustering platform processing gigabytes of microservice traces to isolate root-cause failures.",
+    "category": "Big Data Analytics",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Apache Spark", "Kafka", "Python", "Elasticsearch", "React"],
+    "popularity": 88,
+    "addedAt": "2026-11-03",
+    "problemStatement": "Modern distributed backends emit millions of unstructured log lines per hour, overwhelming manual grep debugging during production outages.",
+    "proposedSolution": "Use PySpark Streaming and Drain3 log template mining to cluster log signatures and detect sudden error-template frequency anomalies.",
+    "objectives": [
+      "Parse unstructured stack traces into canonical log templates at scale.",
+      "Detect rare or surging error patterns within 30-second micro-batches.",
+      "Correlate spike windows across upstream and downstream services."
+    ],
+    "coreFeatures": [
+      "Log template cluster explorer",
+      "Micro-batch error rate anomaly timeline",
+      "Service dependency failure blast-radius view",
+      "Regex-free Drain3 template search"
+    ],
+    "modules": [
+      "Kafka Log Producer & Buffer",
+      "PySpark Structured Streaming Job",
+      "Drain3 Template Mining Engine",
+      "SRE Observability Frontend"
+    ],
+    "methodology": "Implements Drain3 parse-tree log clustering inside Spark Structured Streaming with EWMA statistical spike detection.",
+    "expectedOutcome": "A high-throughput log intelligence pipeline dramatically reducing mean time to root-cause isolation.",
+    "futureEnhancements": [
+      "OpenTelemetry trace ID auto-linking",
+      "Automated incident postmortem draft generator"
+    ]
+  },
+  {
+    "id": "mca-bd-002",
+    "title": "Clickstream Funnel & Session Lakehouse",
+    "shortDescription": "Medallion-architecture analytics pipeline transforming raw e-commerce clickstreams into real-time conversion and drop-off insights.",
+    "category": "Big Data Analytics",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Apache Spark", "Delta Lake", "Python", "FastAPI", "React"],
+    "popularity": 85,
+    "addedAt": "2026-10-12",
+    "problemStatement": "Unstructured browser telemetry creates schema drift and slow query latency when queried directly without bronze/silver/gold curation.",
+    "proposedSolution": "Implement a Delta Lake medallion pipeline sessionizing user events, enforcing schema evolution, and powering fast funnel analytics.",
+    "objectives": [
+      "Sessionize millions of unordered click events using Spark window functions.",
+      "Maintain ACID time-travel snapshots via Delta Lake tables.",
+      "Visualize multi-step checkout drop-offs by device and referrer."
+    ],
+    "coreFeatures": [
+      "Bronze-Silver-Gold pipeline lineage viewer",
+      "Interactive conversion funnel Sankey diagram",
+      "Delta time-travel version comparator",
+      "Session path exploration table"
+    ],
+    "modules": [
+      "Clickstream Event Simulator",
+      "Spark Medallion Transformation Jobs",
+      "Delta Lake Storage & Query Layer",
+      "Product Funnel Analytics UI"
+    ],
+    "methodology": "Applies Spark session windows with 30-minute inactivity gaps, Z-order clustering on user_id, and pre-aggregated gold marts.",
+    "expectedOutcome": "A textbook big-data lakehouse implementation demonstrating clean batch/streaming convergence.",
+    "futureEnhancements": [
+      "dbt transformation test suite integration",
+      "Real-time cart abandonment trigger hook"
+    ]
+  },
+  {
+    "id": "mca-bd-003",
+    "title": "Smart Grid Telemetry Batch & Stream Aggregator",
+    "shortDescription": "IoT smart-meter lakehouse ingesting millions of household kilowatt readings to detect power theft and transformer overloads.",
+    "category": "Big Data Analytics",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Kafka", "Apache Flink", "ClickHouse", "Python", "React"],
+    "popularity": 84,
+    "addedAt": "2026-09-29",
+    "problemStatement": "High-frequency smart-meter rollouts generate massive time-series volumes that overwhelm relational OLTP databases.",
+    "proposedSolution": "Combine Apache Flink windowed stream aggregation with columnar ClickHouse storage for instant substation load and theft anomaly queries.",
+    "objectives": [
+      "Ingest simulated 100k+ meter events per minute with backpressure resilience.",
+      "Detect sudden zero-consumption tampering or transformer phase imbalance.",
+      "Serve sub-second regional rollups over multi-month histories."
+    ],
+    "coreFeatures": [
+      "Substation feeder load heatmap",
+      "Tampering & non-technical loss alert queue",
+      "Columnar query latency benchmark panel",
+      "Feeder capacity forecasting view"
+    ],
+    "modules": [
+      "Smart Meter Kafka Generator",
+      "Flink Windowed Aggregation Pipeline",
+      "ClickHouse Columnar Warehouse",
+      "Utility Grid Monitoring Console"
+    ],
+    "methodology": "Uses tumbling 15-minute Flink watermarks to handle late IoT packets and ClickHouse MergeTree partitioning by feeder_id.",
+    "expectedOutcome": "High-speed analytical visibility across utility-scale smart meter telemetry.",
+    "futureEnhancements": [
+      "Dynamic time-of-use tariff billing simulator",
+      "Outage clustering polygon alerts"
+    ]
+  },
+  {
+    "id": "mca-bd-004",
+    "title": "Flight Delay & Airspace Congestion Analyzer",
+    "shortDescription": "Historical aviation data warehouse analyzing cascading delay propagation across hub airports and weather corridors.",
+    "category": "Big Data Analytics",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["PySpark", "Parquet", "DuckDB", "React", "D3.js"],
+    "popularity": 81,
+    "addedAt": "2026-09-07",
+    "problemStatement": "Single-airport delays ripple across connected tail-number aircraft itineraries, causing widespread downstream cancellations.",
+    "proposedSolution": "Process multi-year aviation Parquet archives using PySpark to model delay propagation graphs and predict turnaround risk.",
+    "objectives": [
+      "Trace aircraft tail-number delay chains across consecutive flight legs.",
+      "Benchmark carrier and airport seasonal on-time reliability.",
+      "Visualize congested hub corridors interactively."
+    ],
+    "coreFeatures": [
+      "Interactive airport network delay map",
+      "Tail-number delay cascade explorer",
+      "Carrier reliability league table",
+      "Seasonal weather delay breakdown"
+    ],
+    "modules": [
+      "Parquet Aviation Data Partitioner",
+      "PySpark Delay Chain Graph Builder",
+      "DuckDB Analytical API",
+      "Airspace Analytics Frontend"
+    ],
+    "methodology": "Partitions flight logs by origin/year in Parquet and computes consecutive-leg turnaround slack distributions in PySpark.",
+    "expectedOutcome": "Clear visual and statistical insights into systemic aviation bottleneck propagation.",
+    "futureEnhancements": [
+      "Live ADS-B flight status overlay",
+      "Predictive passenger connection risk calculator"
+    ]
+  },
+  {
+    "id": "mca-bd-005",
+    "title": "Open-Source Ecosystem Dependency Graph Miner",
+    "shortDescription": "Large-scale package registry analyzer mapping transitive vulnerabilities, maintainer bus-factor, and license risks across npm/PyPI.",
+    "category": "Big Data Analytics",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Python", "Spark GraphFrames", "Neo4j", "React", "TypeScript"],
+    "popularity": 86,
+    "addedAt": "2026-10-19",
+    "problemStatement": "Software supply-chain attacks exploit deeply nested transitive open-source dependencies whose maintainer health is rarely audited.",
+    "proposedSolution": "Ingest package manifest graphs into Spark GraphFrames and Neo4j to compute PageRank criticality and transitive CVE exposure.",
+    "objectives": [
+      "Compute transitive dependency depth and blast radius for popular packages.",
+      "Identify single-maintainer bottleneck packages (bus factor = 1).",
+      "Flag GPL/AGPL license propagation conflicts automatically."
+    ],
+    "coreFeatures": [
+      "Package.json / requirements.txt blast-radius scanner",
+      "Interactive transitive dependency tree",
+      "Maintainer bus-factor and CVE scorecard",
+      "License compatibility audit export"
+    ],
+    "modules": [
+      "Registry Metadata Scraper & Parser",
+      "GraphFrames Criticality Compute Job",
+      "Neo4j Traversal Query Engine",
+      "Supply Chain Explorer UI"
+    ],
+    "methodology": "Runs distributed PageRank and shortest-path CVE propagation queries across directed acyclic package dependency graphs.",
+    "expectedOutcome": "A developer-focused supply chain intelligence platform highlighting hidden dependency risks.",
+    "futureEnhancements": [
+      "SBOM CycloneDX standard export",
+      "Automated safer alternative package suggestions"
+    ]
+  },
+  {
+    "id": "mca-cv-001",
+    "title": "Face-Based Attendance System",
+    "shortDescription": "Contactless classroom attendance automation using InsightFace embeddings, anti-spoofing liveness detection, and audit exports.",
+    "category": "Computer Vision",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "OpenCV", "InsightFace", "FastAPI", "React"],
+    "popularity": 93,
+    "addedAt": "2026-11-11",
+    "trending": true,
+    "problemStatement": "Manual roll calls waste lecture time and proxy signatures undermine academic attendance integrity.",
+    "proposedSolution": "Implement a real-time facial recognition and blink/depth liveness verification system that logs attendance locally with privacy safeguards.",
+    "objectives": [
+      "Recognize multiple students simultaneously in classroom camera frames.",
+      "Block photo or phone-screen spoofing via liveness heuristics.",
+      "Store encrypted face embeddings rather than raw student photographs."
+    ],
+    "coreFeatures": [
+      "Live multi-face recognition camera feed",
+      "Anti-spoofing liveness verification prompt",
+      "Manual override and late-arrival audit log",
+      "Monthly CSV/PDF attendance register export"
+    ],
+    "modules": [
+      "RetinaFace Detection & Alignment Module",
+      "ArcFace Embedding Matcher",
+      "Liveness Anti-Spoofing Guard",
+      "Faculty Attendance Dashboard"
+    ],
+    "methodology": "Uses RetinaFace detection, ArcFace 512-d cosine matching, and eye-aspect-ratio/texture liveness checks without persisting raw biometric photos.",
+    "expectedOutcome": "Fast, spoof-resistant classroom attendance logging with transparent audit trails.",
+    "futureEnhancements": [
+      "Edge deployment on NVIDIA Jetson Nano",
+      "Automated low-attendance SMS/email alerts"
+    ]
+  },
+  {
+    "id": "mca-cv-002",
+    "title": "Document Image Classification",
+    "shortDescription": "Multimodal vision-layout classifier sorting scanned invoices, academic transcripts, IDs, and receipts into structured workflows.",
+    "category": "Computer Vision",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "Tesseract", "FastAPI", "React"],
+    "popularity": 84,
+    "addedAt": "2026-10-04",
+    "problemStatement": "Administrative offices receive thousands of mixed scanned documents daily that require manual sorting before downstream processing.",
+    "proposedSolution": "Train a dual-stream visual CNN + OCR layout classifier that categorizes skewed or low-DPI scans accurately and extracts key fields.",
+    "objectives": [
+      "Automatically deskew and contrast-enhance noisy smartphone scans.",
+      "Classify 10+ academic and administrative document categories.",
+      "Route low-confidence scans to a human-in-the-loop review queue."
+    ],
+    "coreFeatures": [
+      "Batch scan drag-and-drop classifier",
+      "Auto-deskew and contrast preview",
+      "Confidence threshold routing rules",
+      "Extracted key-value metadata panel"
+    ],
+    "modules": [
+      "OpenCV Perspective & Deskew Preprocessor",
+      "ConvNeXt + OCR Fusion Classifier",
+      "Key-Field Extraction Parser",
+      "Document Intake Queue UI"
+    ],
+    "methodology": "Combines ConvNeXt visual backbone features with TF-IDF OCR text embeddings trained on the RVL-CDIP document taxonomy.",
+    "expectedOutcome": "High-accuracy automated document triage reducing manual administrative sorting effort.",
+    "futureEnhancements": [
+      "Signature and stamp presence verification",
+      "Direct Google Drive / S3 bucket watcher"
+    ]
+  },
+  {
+    "id": "mca-cv-003",
+    "title": "Object Detection and Tracking",
+    "shortDescription": "Real-time multi-object video analytics pipeline pairing YOLOv8 detection with ByteTrack trajectory counting and zone alerts.",
+    "category": "Computer Vision",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "YOLOv8", "OpenCV", "FastAPI", "React"],
+    "popularity": 91,
+    "addedAt": "2026-11-06",
+    "problemStatement": "Raw CCTV feeds require continuous human monitoring to count footfall, vehicle flow, or restricted-zone intrusions.",
+    "proposedSolution": "Combine YOLOv8 object detection with ByteTrack persistent ID tracking and user-drawn polygon tripwires.",
+    "objectives": [
+      "Maintain consistent object IDs across temporary occlusions.",
+      "Compute directional entry/exit counts across virtual tripwire lines.",
+      "Export time-stamped occupancy and dwell-time analytics."
+    ],
+    "coreFeatures": [
+      "Interactive polygon zone and tripwire drawer",
+      "Real-time bounding box and trajectory trails",
+      "Class-wise occupancy timeline chart",
+      "Intrusion clip snapshot archive"
+    ],
+    "modules": [
+      "YOLOv8 Frame Inference Engine",
+      "ByteTrack Multi-Object Tracker",
+      "Polygon & Tripwire Geometry Evaluator",
+      "Video Analytics Control UI"
+    ],
+    "methodology": "Runs ONNX-accelerated YOLOv8 inference linked with Kalman-filter ByteTrack association at 25+ FPS.",
+    "expectedOutcome": "A versatile intelligent video analytics toolkit adaptable to campus safety and retail footfall monitoring.",
+    "futureEnhancements": [
+      "RTSP multi-camera stream multiplexer",
+      "Privacy face-blurring export toggle"
+    ]
+  },
+  {
+    "id": "mca-cv-004",
+    "title": "Image Forgery Detection",
+    "shortDescription": "Digital media forensics toolkit uncovering splicing, copy-move tampering, and AI-synthesized pixels via Error Level Analysis.",
+    "category": "Computer Vision",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "OpenCV", "PyTorch", "React", "FastAPI"],
+    "popularity": 89,
+    "addedAt": "2026-10-27",
+    "featured": true,
+    "problemStatement": "Manipulated certificates, insurance claim photos, and synthetic deepfakes are increasingly indistinguishable to the naked eye.",
+    "proposedSolution": "Fuse Error Level Analysis (ELA), noise-residual filtering, and a spatial U-Net localization head to generate pixel-level tampering masks.",
+    "objectives": [
+      "Detect copy-move and spliced regions across JPEG and PNG imagery.",
+      "Generate visual heatmaps pinpointing altered pixel neighborhoods.",
+      "Inspect EXIF metadata inconsistencies alongside visual forensics."
+    ],
+    "coreFeatures": [
+      "Side-by-side original vs. ELA heatmap slider",
+      "Tampering probability and region mask overlay",
+      "EXIF & quantization table inspector",
+      "Forensic evidence PDF export"
+    ],
+    "modules": [
+      "ELA & SRM Noise Residual Extractor",
+      "Dual-Branch Tampering Segmentation Net",
+      "EXIF Metadata Consistency Auditor",
+      "Digital Forensics Workbench"
+    ],
+    "methodology": "Combines JPEG re-compression Error Level Analysis with Steganalysis Rich Model (SRM) high-pass kernels inside a segmentation CNN.",
+    "expectedOutcome": "A transparent forensic inspection tool assisting verification teams in spotting doctored visual evidence.",
+    "futureEnhancements": [
+      "C2PA content credentials cryptographic verifier",
+      "Video frame temporal consistency checks"
+    ]
+  },
+  {
+    "id": "mca-cv-005",
+    "title": "Traffic Sign Recognition",
+    "shortDescription": "Adverse-weather resilient CNN classifier recognizing road signs under motion blur, night glare, and partial occlusion for ADAS.",
+    "category": "Computer Vision",
+    "difficulty": "Beginner",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "TensorFlow", "OpenCV", "React", "FastAPI"],
+    "popularity": 82,
+    "addedAt": "2026-09-11",
+    "problemStatement": "Autonomous driving and driver-assistance modules degrade significantly when traffic signs are faded, tilted, or obscured by rain.",
+    "proposedSolution": "Train an augmentation-hardened EfficientNet classifier with Spatial Transformer layers to normalize perspective distortion before classification.",
+    "objectives": [
+      "Handle 43+ traffic sign classes with low-latency inference.",
+      "Benchmark accuracy under simulated fog, rain, and motion blur.",
+      "Display live top-3 class probabilities and audio driver alerts."
+    ],
+    "coreFeatures": [
+      "Dashcam frame and batch image tester",
+      "Synthetic weather degradation stress tester",
+      "Grad-CAM attention visualization",
+      "Speed-limit voice alert simulator"
+    ],
+    "modules": [
+      "Synthetic Weather Augmentation Pipeline",
+      "Spatial Transformer + EfficientNet Model",
+      "Real-Time Frame Inference Service",
+      "ADAS Diagnostic Interface"
+    ],
+    "methodology": "Applies Albumentations weather perturbations and Spatial Transformer Network alignment trained on GTSRB.",
+    "expectedOutcome": "A robust, lightweight sign classifier demonstrating high resilience to real-world visual noise.",
+    "futureEnhancements": [
+      "TensorFlow Lite Android dashcam deployment",
+      "Regional multilingual sign dataset expansion"
+    ]
+  },
+  {
+    "id": "mca-cv-006",
+    "title": "Visual Document Similarity Detection",
+    "shortDescription": "Perceptual hashing and Siamese neural engine detecting duplicate invoices, plagiarized diagrams, and near-identical scanned forms.",
+    "category": "Computer Vision",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "FAISS", "OpenCV", "React"],
+    "popularity": 80,
+    "addedAt": "2026-09-05",
+    "problemStatement": "Expense fraud and academic figure plagiarism frequently evade exact file-hash checks via minor crops, rotations, or resolution changes.",
+    "proposedSolution": "Combine multi-scale perceptual hashing (pHash) with a Siamese vision backbone indexed in FAISS for fast visual similarity lookup.",
+    "objectives": [
+      "Retrieve visually similar diagrams even after rotation or compression.",
+      "Rank structural layout similarity separately from color shifts.",
+      "Highlight aligned matching regions between two candidate images."
+    ],
+    "coreFeatures": [
+      "Query image vs. repository similarity search",
+      "ORB keypoint visual match lines overlay",
+      "Duplicate cluster grouping view",
+      "Adjustable similarity threshold slider"
+    ],
+    "modules": [
+      "pHash & Siamese Feature Extractor",
+      "FAISS Nearest-Neighbor Index",
+      "ORB Geometric Alignment Verifier",
+      "Visual Similarity Inspector UI"
+    ],
+    "methodology": "Uses two-stage retrieval: coarse perceptual hashing + ResNet embeddings in FAISS followed by ORB RANSAC homography verification.",
+    "expectedOutcome": "Accurate near-duplicate visual document discovery protecting academic and financial integrity.",
+    "futureEnhancements": [
+      "PDF embedded figure auto-extraction",
+      "Batch plagiarism archive indexing"
+    ]
+  },
+  {
+    "id": "mca-nlp-001",
+    "title": "Legal Clause Risk & Obligation Extractor",
+    "shortDescription": "Domain-tuned NLP analyzer parsing service contracts and NDAs to extract indemnity caps, renewal traps, and party obligations.",
+    "category": "Natural Language Processing",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Legal-BERT", "spaCy", "React", "FastAPI"],
+    "popularity": 91,
+    "addedAt": "2026-11-09",
+    "featured": true,
+    "problemStatement": "Startups and freelancers frequently sign dense commercial contracts without spotting asymmetric liability clauses or auto-renewal lock-ins.",
+    "proposedSolution": "Apply Legal-BERT span classification and custom dependency parsing to surface risky clauses alongside plain-English explanations.",
+    "objectives": [
+      "Segment contracts into 15+ standard legal clause categories.",
+      "Flag missing protective clauses such as mutual confidentiality.",
+      "Generate an executive clause risk checklist."
+    ],
+    "coreFeatures": [
+      "Color-coded annotated contract reader",
+      "Obligation timeline & renewal date extractor",
+      "Missing clause checklist",
+      "Plain-English summary export"
+    ],
+    "modules": [
+      "Contract Clause Segmenter",
+      "Legal-BERT Span Classifier",
+      "Temporal & Party Entity Extractor",
+      "Contract Review Workbench"
+    ],
+    "methodology": "Fine-tunes Legal-BERT on CUAD contract datasets combined with rule-based temporal date normalization.",
+    "expectedOutcome": "A practical contract-comprehension assistant empowering non-lawyers to review agreements systematically.",
+    "futureEnhancements": [
+      "Redline comparison against company playbook",
+      "DOCX track-changes export"
+    ]
+  },
+  {
+    "id": "mca-nlp-002",
+    "title": "Automated Essay & Short-Answer Grading Rubric Engine",
+    "shortDescription": "Explainable NLP evaluation tool grading descriptive student responses against faculty rubrics with sentence-level feedback.",
+    "category": "Natural Language Processing",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Sentence-BERT", "FastAPI", "React", "PostgreSQL"],
+    "popularity": 85,
+    "addedAt": "2026-10-09",
+    "problemStatement": "Grading hundreds of open-ended conceptual answers fairly and consistently across teaching assistants is slow and error-prone.",
+    "proposedSolution": "Decompose faculty model answers into rubric criteria and score student responses using semantic entailment and key-concept coverage.",
+    "objectives": [
+      "Provide per-criterion point breakdowns rather than opaque totals.",
+      "Flag borderline responses for mandatory human moderation.",
+      "Give students constructive hints on missed rubric concepts."
+    ],
+    "coreFeatures": [
+      "Rubric builder with weighted criteria",
+      "Batch student response grader",
+      "Concept coverage highlight view",
+      "Human-in-the-loop score override"
+    ],
+    "modules": [
+      "Rubric Concept Decomposer",
+      "Cross-Encoder Entailment Scorer",
+      "Confidence Calibration Filter",
+      "Faculty Grading Console"
+    ],
+    "methodology": "Uses Natural Language Inference (NLI) cross-encoders to verify whether each rubric requirement is entailed by the student response.",
+    "expectedOutcome": "Consistent, transparent formative grading that cuts assessment turnaround time while keeping educators in control.",
+    "futureEnhancements": [
+      "Handwritten answer sheet OCR pipeline",
+      "Cross-student collusion similarity warning"
+    ]
+  },
+  {
+    "id": "mca-nlp-003",
+    "title": "Clinical Entity Normalization & ICD-10 Coding Assistant",
+    "shortDescription": "Biomedical NLP pipeline mapping unstructured physician discharge notes to standardized SNOMED-CT and ICD-10 diagnostic codes.",
+    "category": "Natural Language Processing",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "scispaCy", "BioBERT", "FastAPI", "React"],
+    "popularity": 86,
+    "addedAt": "2026-10-21",
+    "problemStatement": "Manual medical coding from free-text clinical narratives leads to billing delays, coding errors, and inconsistent epidemiological records.",
+    "proposedSolution": "Extract clinical problems, medications, and negation cues using scispaCy and link entities to ICD-10 hierarchies via BioBERT similarity.",
+    "objectives": [
+      "Detect negated and hypothetical conditions accurately (e.g., 'ruled out').",
+      "Rank top candidate ICD-10 codes with span evidence.",
+      "Visualize structured patient problem lists cleanly."
+    ],
+    "coreFeatures": [
+      "Annotated discharge summary viewer",
+      "Negation & uncertainty scope highlighting",
+      "ICD-10 code browser and confidence ranking",
+      "FHIR JSON condition export"
+    ],
+    "modules": [
+      "Clinical Abbreviation & Negation Parser",
+      "scispaCy Biomedical NER Engine",
+      "BioBERT Ontology Linker",
+      "Medical Coding Review UI"
+    ],
+    "methodology": "Combines ConText negation detection with SapBERT/BioBERT dense linking over standardized ICD-10 description indices.",
+    "expectedOutcome": "An assistive clinical coding demonstrator improving coding consistency and audit traceability.",
+    "futureEnhancements": [
+      "De-identification scrubber for HIPAA-safe sharing",
+      "Dosage and drug-interaction cross-check"
+    ]
+  },
+  {
+    "id": "mca-nlp-004",
+    "title": "Cross-Lingual News Event Clustering & Timeline Builder",
+    "shortDescription": "Multilingual embedding pipeline grouping global news stories about the same real-world event into chronological timelines.",
+    "category": "Natural Language Processing",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "LaBSE", "HDBSCAN", "React", "FastAPI"],
+    "popularity": 80,
+    "addedAt": "2026-09-13",
+    "problemStatement": "Following developing global stories across multiple regional languages requires manually synthesizing fragmented reports.",
+    "proposedSolution": "Embed multilingual articles into a shared LaBSE vector space, cluster events with HDBSCAN, and extract key event milestones chronologically.",
+    "objectives": [
+      "Cluster identical news events across English, Hindi, Spanish, and French.",
+      "Deduplicate syndicated wire reprints automatically.",
+      "Present a clean chronological event evolution view."
+    ],
+    "coreFeatures": [
+      "Interactive multi-source event timeline",
+      "Language coverage breakdown per story",
+      "Named entity timeline filter",
+      "Cluster coherence diagnostics"
+    ],
+    "modules": [
+      "Multilingual Feed Normalizer",
+      "LaBSE Cross-Lingual Embedder",
+      "HDBSCAN Temporal Event Clusterer",
+      "Timeline Reader Frontend"
+    ],
+    "methodology": "Applies Language-Agnostic BERT Sentence Embeddings (LaBSE) constrained by temporal decay weights during HDBSCAN density clustering.",
+    "expectedOutcome": "A unified multilingual news synthesis interface breaking language silos in event tracking.",
+    "futureEnhancements": [
+      "Automated timeline divergence detector",
+      "RSS feed live ingestion scheduler"
+    ]
+  },
+  {
+    "id": "mca-nlp-005",
+    "title": "Conversational SQL Query Translator for Relational DBs",
+    "shortDescription": "Schema-aware natural language to PostgreSQL compiler with dry-run EXPLAIN validation and read-only safety sandboxing.",
+    "category": "Natural Language Processing",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "SQLGlot", "PostgreSQL", "React", "FastAPI"],
+    "popularity": 92,
+    "addedAt": "2026-11-15",
+    "trending": true,
+    "problemStatement": "Non-technical analysts rely heavily on engineering queues for ad-hoc business metrics because writing multi-join SQL is intimidating.",
+    "proposedSolution": "Inject pruned database schema DDL into a semantic parser, validate generated ASTs via SQLGlot, and execute read-only queries with instant charts.",
+    "objectives": [
+      "Block destructive DDL/DML statements strictly at the AST level.",
+      "Disambiguate vague user terms using schema column descriptions.",
+      "Auto-select appropriate bar, line, or table visualizations."
+    ],
+    "coreFeatures": [
+      "Natural language prompt to editable SQL",
+      "AST read-only security validator badge",
+      "Instant tabular and chart result switcher",
+      "Saved query library and CSV export"
+    ],
+    "modules": [
+      "Schema Graph & Column Pruner",
+      "Text-to-SQL Semantic Generator",
+      "SQLGlot Safety & Dialect Validator",
+      "Self-Service Analytics Frontend"
+    ],
+    "methodology": "Pairs foreign-key schema pruning with SQLGlot AST inspection to guarantee safe, syntactically valid PostgreSQL execution.",
+    "expectedOutcome": "Safe, democratized database querying allowing analysts to explore relational records in plain English.",
+    "futureEnhancements": [
+      "Query cost guardrails via EXPLAIN estimates",
+      "Semantic metric dictionary layer"
+    ]
+  },
+  {
+    "id": "mca-res-001",
+    "title": "Federated Learning Framework for Privacy-Preserving Healthcare",
+    "shortDescription": "Decentralized PyTorch Flower simulation training collaborative diagnostic models across hospitals without sharing raw patient records.",
+    "category": "Research and Experimental Projects",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["Python", "Flower (flwr)", "PyTorch", "Opacus", "React"],
+    "popularity": 94,
+    "addedAt": "2026-11-21",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Strict medical privacy regulations prevent hospitals from pooling patient datasets centrally, stalling rare-disease model generalization.",
+    "proposedSolution": "Implement FedAvg and FedProx aggregation rounds using Flower enhanced with Opacus differential privacy guarantees across non-IID client nodes.",
+    "objectives": [
+      "Simulate realistic non-IID label skew across 5+ virtual hospital nodes.",
+      "Quantify privacy-utility trade-offs under varying epsilon DP budgets.",
+      "Visualize round-by-round global convergence vs. local-only baselines."
+    ],
+    "coreFeatures": [
+      "Interactive federation round simulator",
+      "Non-IID client data distribution visualizer",
+      "Differential privacy epsilon budget slider",
+      "Convergence comparison charts (FedAvg vs. FedProx)"
+    ],
+    "modules": [
+      "Non-IID Hospital Partitioner",
+      "Flower Aggregation Server & Clients",
+      "Opacus Differential Privacy Accountant",
+      "Research Telemetry Dashboard"
+    ],
+    "methodology": "Benchmarks FedAvg and proximal-term FedProx updates under Rényi Differential Privacy accounting across heterogeneous local epochs.",
+    "expectedOutcome": "A reproducible experimental testbed demonstrating privacy-preserving multi-institution AI training.",
+    "futureEnhancements": [
+      "Byzantine-robust Krum aggregation defense",
+      "Secure multiparty weight masking"
+    ]
+  },
+  {
+    "id": "mca-res-002",
+    "title": "Quantum Circuit Simulator & Grover Search Visualizer",
+    "shortDescription": "Browser-based statevector quantum computing sandbox visualizing Bloch spheres, entanglement gates, and amplitude amplification.",
+    "category": "Research and Experimental Projects",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["TypeScript", "React", "WebAssembly", "D3.js", "Python"],
+    "popularity": 89,
+    "addedAt": "2026-10-30",
+    "featured": true,
+    "problemStatement": "Students learning quantum algorithms struggle to build intuition for complex phase kickback and superposition collapse from linear algebra equations alone.",
+    "proposedSolution": "Build an interactive drag-and-drop quantum circuit composer executing complex-amplitude statevector math with step-by-step probability visuals.",
+    "objectives": [
+      "Support up to 10 qubits smoothly via optimized matrix tensor products.",
+      "Visualize single-qubit Bloch spheres and multi-qubit measurement histograms.",
+      "Include guided step-throughs for Bell States, Deutsch-Jozsa, and Grover's Search."
+    ],
+    "coreFeatures": [
+      "Drag-and-drop quantum gate grid",
+      "Live Bloch sphere and phase wheel visuals",
+      "Step-by-step Grover amplitude amplification mode",
+      "QASM circuit import and export"
+    ],
+    "modules": [
+      "Complex Linear Algebra Statevector Engine",
+      "Interactive Circuit Composer Grid",
+      "Bloch Sphere & Probability Visualizer",
+      "Preset Quantum Algorithm Labs"
+    ],
+    "methodology": "Executes sparse unitary gate tensor contractions over complex statevectors with deterministic seeded measurement sampling.",
+    "expectedOutcome": "An intuitive educational quantum computing workbench bridging theoretical mechanics and hands-on experimentation.",
+    "futureEnhancements": [
+      "Simulated depolarizing noise channel toggle",
+      "Shor's period-finding interactive lab"
+    ]
+  },
+  {
+    "id": "mca-res-003",
+    "title": "Post-Quantum Lattice Cryptography Benchmark Suite",
+    "shortDescription": "Empirical performance study comparing NIST-standardized ML-KEM (Kyber) and ML-DSA (Dilithium) against classical RSA and ECDSA.",
+    "category": "Research and Experimental Projects",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["Python", "liboqs", "C++", "React", "FastAPI"],
+    "popularity": 88,
+    "addedAt": "2026-11-14",
+    "problemStatement": "Harvest-now-decrypt-later quantum threats require migrating TLS and authentication infrastructure, yet teams lack concrete latency and payload benchmarks.",
+    "proposedSolution": "Build an automated benchmarking harness measuring keygen, encapsulation, signing throughput, and handshake packet sizes across security levels.",
+    "objectives": [
+      "Benchmark ML-KEM-512/768/1024 and ML-DSA against RSA-2048/4096 and Ed25519.",
+      "Simulate TLS handshake overhead across constrained IoT bandwidth profiles.",
+      "Generate publication-ready comparative latency percentile charts."
+    ],
+    "coreFeatures": [
+      "Algorithm suite micro-benchmark runner",
+      "Key size vs. signature size trade-off charts",
+      "Simulated network MTU fragmentation analyzer",
+      "Hybrid X25519 + ML-KEM demo handshake"
+    ],
+    "modules": [
+      "liboqs Native Benchmark Runner",
+      "Network Overhead Simulator",
+      "Statistical Percentile Aggregator",
+      "Cryptography Research Explorer"
+    ],
+    "methodology": "Executes 10,000-iteration warm-cache microbenchmarks recording p50/p95/p99 cycle timings and wire byte overhead.",
+    "expectedOutcome": "Quantitative migration guidance helping architects plan post-quantum cryptographic transitions.",
+    "futureEnhancements": [
+      "WebAssembly browser-side ML-KEM key exchange demo",
+      "ARM Cortex-M power profile simulation"
+    ]
+  },
+  {
+    "id": "mca-res-004",
+    "title": "Spiking Neural Network Neuromorphic Gesture Classifier",
+    "shortDescription": "Event-driven Spiking Neural Network (SNN) processing asynchronous neuromorphic DVS gesture streams with ultra-low spike energy.",
+    "category": "Research and Experimental Projects",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["Python", "snnTorch", "PyTorch", "React", "FastAPI"],
+    "popularity": 83,
+    "addedAt": "2026-10-06",
+    "problemStatement": "Conventional frame-based CNNs consume excessive power processing redundant static pixels in always-on edge gesture interfaces.",
+    "proposedSolution": "Train a Leaky Integrate-and-Fire (LIF) Spiking Neural Network with surrogate gradients to classify sparse event-camera spike trains.",
+    "objectives": [
+      "Model biological membrane potential dynamics using snnTorch.",
+      "Compare synaptic operation counts and theoretical energy against standard CNNs.",
+      "Visualize neuron spike raster plots across temporal simulation steps."
+    ],
+    "coreFeatures": [
+      "Interactive spike-train raster plot viewer",
+      "Membrane potential threshold inspector",
+      "Energy-vs-accuracy Pareto comparison",
+      "Preset DVS gesture sample playback"
+    ],
+    "modules": [
+      "Event Stream Voxel Encoder",
+      "snnTorch LIF Surrogate-Gradient Network",
+      "Synaptic Operation Energy Estimator",
+      "Neuromorphic Research Studio"
+    ],
+    "methodology": "Uses arctangent surrogate-gradient backpropagation through time (BPTT) over leaky integrate-and-fire neuron layers.",
+    "expectedOutcome": "An experimental neuromorphic computing benchmark demonstrating sparse event-driven efficiency.",
+    "futureEnhancements": [
+      "Spike-Timing-Dependent Plasticity (STDP) unsupervised layer",
+      "Export weights for Lava Loihi simulator"
+    ]
+  },
+  {
+    "id": "mca-res-005",
+    "title": "Differential Privacy Synthetic Tabular Data Generator",
+    "shortDescription": "Privacy-audited synthetic dataset generator using DP-CTGAN to publish statistically faithful research tables without re-identification risk.",
+    "category": "Research and Experimental Projects",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["Python", "PyTorch", "SDV", "React", "FastAPI"],
+    "popularity": 85,
+    "addedAt": "2026-10-25",
+    "problemStatement": "Simple column anonymization fails against linkage attacks, blocking universities from sharing student or clinical datasets publicly.",
+    "proposedSolution": "Train differentially private conditional GANs and evaluate both downstream ML utility and membership-inference attack resistance.",
+    "objectives": [
+      "Preserve marginal distributions and pairwise correlations faithfully.",
+      "Measure Distance to Closest Record (DCR) and membership-inference vulnerability.",
+      "Allow researchers to tune privacy budget epsilon interactively."
+    ],
+    "coreFeatures": [
+      "Real vs. synthetic correlation matrix diff",
+      "Privacy attack resistance scorecard",
+      "Downstream ML utility benchmark",
+      "Safe synthetic CSV exporter"
+    ],
+    "modules": [
+      "Continuous & Categorical Mode Encoder",
+      "DP-CTGAN Training Engine",
+      "Privacy & Fidelity Auditor",
+      "Synthetic Data Lab UI"
+    ],
+    "methodology": "Applies per-sample gradient clipping and Gaussian noise addition during conditional GAN critic updates while auditing DCR distributions.",
+    "expectedOutcome": "A verifiable research tool enabling safe open-science dataset publication with mathematical privacy guarantees.",
+    "futureEnhancements": [
+      "DP-diffusion tabular generator comparison",
+      "Automated k-anonymity baseline report"
+    ]
+  }
+]

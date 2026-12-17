@@ -1,0 +1,194 @@
+[
+  {
+    "id": "cat-01",
+    "name": "Artificial Intelligence",
+    "slug": "artificial-intelligence",
+    "description": "Autonomous reasoning agents, academic advisors, knowledge graphs, and intelligent decision engines.",
+    "icon": "Brain",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-02",
+    "name": "Machine Learning",
+    "slug": "machine-learning",
+    "description": "Predictive modeling, anomaly detection, ensemble classifiers, and domain risk scoring pipelines.",
+    "icon": "Cpu",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-03",
+    "name": "Deep Learning",
+    "slug": "deep-learning",
+    "description": "Multi-layer neural architectures, transformers, time-series forecasting, and representation learning.",
+    "icon": "Network",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-04",
+    "name": "Generative AI and LLM",
+    "slug": "generative-ai-and-llm",
+    "description": "Retrieval-augmented generation, local LLM orchestration, multi-document QA, and semantic synthesis.",
+    "icon": "Bot",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-05",
+    "name": "Web Development",
+    "slug": "web-development",
+    "description": "Modern campus portals, assessment engines, accessible web apps, and collaborative academic platforms.",
+    "icon": "Globe",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-06",
+    "name": "Full Stack Development",
+    "slug": "full-stack-development",
+    "description": "End-to-end multi-tier web systems with REST/GraphQL APIs, real-time sockets, and transactional databases.",
+    "icon": "Layers",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-07",
+    "name": "Cybersecurity",
+    "slug": "cybersecurity",
+    "description": "Phishing defense, intrusion detection, vulnerability scanners, digital forensics, and zero-trust tooling.",
+    "icon": "ShieldAlert",
+    "domain": "Security & Systems"
+  },
+  {
+    "id": "cat-08",
+    "name": "Cryptography",
+    "slug": "cryptography",
+    "description": "Asymmetric key systems, hybrid file encryption, digital signatures, and post-quantum protocols.",
+    "icon": "KeyRound",
+    "domain": "Security & Systems"
+  },
+  {
+    "id": "cat-09",
+    "name": "Internet of Things",
+    "slug": "internet-of-things",
+    "description": "Sensor telemetry networks, smart campus automation, edge gateways, and real-time environmental monitoring.",
+    "icon": "Radio",
+    "domain": "Emerging Tech"
+  },
+  {
+    "id": "cat-10",
+    "name": "Cloud Computing",
+    "slug": "cloud-computing",
+    "description": "Serverless orchestration, container autoscaling, multi-cloud cost telemetry, and distributed storage.",
+    "icon": "Cloud",
+    "domain": "Security & Systems"
+  },
+  {
+    "id": "cat-11",
+    "name": "Data Science",
+    "slug": "data-science",
+    "description": "Exploratory analytics, sentiment intelligence, civic data explorers, and statistical decision dashboards.",
+    "icon": "BarChart3",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-12",
+    "name": "Big Data Analytics",
+    "slug": "big-data-analytics",
+    "description": "Distributed stream processing, Spark pipelines, real-time log ingestion, and petabyte-scale aggregations.",
+    "icon": "DatabaseZap",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-13",
+    "name": "Computer Vision",
+    "slug": "computer-vision",
+    "description": "Facial biometrics, object tracking, medical imaging analysis, forgery detection, and OCR pipelines.",
+    "icon": "Eye",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-14",
+    "name": "Natural Language Processing",
+    "slug": "natural-language-processing",
+    "description": "Named entity extraction, multilingual translation, legal/academic parsing, and discourse analysis.",
+    "icon": "Languages",
+    "domain": "AI & Data"
+  },
+  {
+    "id": "cat-15",
+    "name": "Blockchain",
+    "slug": "blockchain",
+    "description": "Verifiable academic credentials, smart-contract supply chains, decentralized identity, and audit ledgers.",
+    "icon": "Blocks",
+    "domain": "Emerging Tech"
+  },
+  {
+    "id": "cat-16",
+    "name": "Mobile Application Development",
+    "slug": "mobile-application-development",
+    "description": "Cross-platform Flutter and React Native apps with offline-first sync and device sensor integration.",
+    "icon": "Smartphone",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-17",
+    "name": "Software Engineering",
+    "slug": "software-engineering",
+    "description": "Bug tracking platforms, static code analyzers, automated QA suites, and developer workflow telemetry.",
+    "icon": "GitBranch",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-18",
+    "name": "Networking",
+    "slug": "networking",
+    "description": "SDN traffic controllers, packet inspection visualizers, DNS security monitors, and mesh routing simulators.",
+    "icon": "Router",
+    "domain": "Security & Systems"
+  },
+  {
+    "id": "cat-19",
+    "name": "Database Management",
+    "slug": "database-management",
+    "description": "Query plan visualizers, schema migration auditors, distributed key-value engines, and indexing benchmarks.",
+    "icon": "Database",
+    "domain": "Security & Systems"
+  },
+  {
+    "id": "cat-20",
+    "name": "Python-Based Projects",
+    "slug": "python-based-projects",
+    "description": "High-performance FastAPI microservices, CLI developer tools, automation engines, and scientific computing.",
+    "icon": "Terminal",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-21",
+    "name": "Java-Based Projects",
+    "slug": "java-based-projects",
+    "description": "Enterprise Spring Boot backends, distributed banking ledgers, concurrent schedulers, and microservice meshes.",
+    "icon": "Coffee",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-22",
+    "name": "MERN Stack Projects",
+    "slug": "mern-stack-projects",
+    "description": "MongoDB, Express, React, and Node.js applications for real-time collaboration, SaaS, and marketplaces.",
+    "icon": "Code2",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-23",
+    "name": "React.js Projects",
+    "slug": "reactjs-projects",
+    "description": "Interactive data studios, visual workflow builders, accessible UI toolkits, and state-rich SPAs.",
+    "icon": "Atom",
+    "domain": "Web & Software"
+  },
+  {
+    "id": "cat-24",
+    "name": "Research and Experimental Projects",
+    "slug": "research-and-experimental-projects",
+    "description": "Federated learning, differential privacy, quantum circuit simulators, and neuromorphic computing studies.",
+    "icon": "FlaskConical",
+    "domain": "Emerging Tech"
+  }
+]

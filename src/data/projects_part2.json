@@ -1,0 +1,3149 @@
+[
+  {
+    "id": "mca-web-001",
+    "title": "College Management Portal",
+    "shortDescription": "Unified campus ERP platform managing student admissions, semester timetables, internal marks, fee receipts, and faculty workflows.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 93,
+    "addedAt": "2026-11-16",
+    "trending": true,
+    "problemStatement": "Colleges often rely on disconnected spreadsheets and paper notices for attendance, internal marks, and departmental circulars.",
+    "proposedSolution": "Build a role-based institutional portal connecting administrators, faculty, and students with automated grade computation and digital notices.",
+    "objectives": [
+      "Enforce strict role-based dashboards for Admin, Faculty, and Students.",
+      "Automate internal assessment aggregation and CGPA calculation.",
+      "Generate downloadable semester grade cards and fee receipts."
+    ],
+    "coreFeatures": [
+      "Department & batch timetable scheduler",
+      "Faculty internal mark entry and moderation",
+      "Student attendance threshold alerts",
+      "Circular announcements and notice board"
+    ],
+    "modules": [
+      "Authentication & RBAC Module",
+      "Academic Timetable & Attendance Engine",
+      "Examination & Gradebook Module",
+      "Campus Notices & Fee Ledger"
+    ],
+    "methodology": "Implements normalized relational PostgreSQL schemas with transactional mark-lock workflows and responsive role-tailored views.",
+    "expectedOutcome": "A complete campus administration web application streamlining academic record-keeping and transparency.",
+    "futureEnhancements": [
+      "Parent portal read-only progress digest",
+      "QR-based classroom check-in integration"
+    ]
+  },
+  {
+    "id": "mca-web-002",
+    "title": "Online Examination Platform",
+    "shortDescription": "Resilient browser assessment engine featuring randomized question pools, auto-save timers, coding sandboxes, and instant analytics.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Redis"],
+    "popularity": 92,
+    "addedAt": "2026-11-12",
+    "featured": true,
+    "problemStatement": "Conventional quiz tools fail under network drops, lack randomized question shuffling, and struggle with mixed MCQ and descriptive exams.",
+    "proposedSolution": "Design a state-resilient exam portal with periodic server answer syncing, fullscreen tab-switch auditing, and automated objective grading.",
+    "objectives": [
+      "Preserve candidate answers across accidental refreshes or brief disconnects.",
+      "Randomize question order and option permutations per student.",
+      "Provide item-level difficulty and score distribution analytics."
+    ],
+    "coreFeatures": [
+      "Countdown timer with state recovery",
+      "Question navigator palette (Answered / Marked)",
+      "Tab-switch and focus-loss audit log",
+      "Instant result scorecard and topic breakdown"
+    ],
+    "modules": [
+      "Question Bank & Randomizer Service",
+      "Resilient Exam Session Engine",
+      "Integrity Telemetry Logger",
+      "Result Analytics & Export Module"
+    ],
+    "methodology": "Uses server-authoritative exam deadlines backed by Redis session state and optimistic client autosave queues.",
+    "expectedOutcome": "A dependable academic assessment portal suitable for university midterms, aptitude tests, and coding quizzes.",
+    "futureEnhancements": [
+      "Integrated WebAssembly code execution runner",
+      "Accommodated extra-time profiles for accessibility"
+    ]
+  },
+  {
+    "id": "mca-web-003",
+    "title": "Smart Library Management System",
+    "shortDescription": "Automated library cataloging and circulation platform with ISBN metadata lookup, barcode reservations, and overdue fine tracking.",
+    "category": "Web Development",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "Express", "MongoDB", "Tailwind CSS", "Node.js"],
+    "popularity": 86,
+    "addedAt": "2026-10-02",
+    "problemStatement": "Manual ledger library tracking leads to lost shelf availability visibility, long issue queues, and missed reservation notifications.",
+    "proposedSolution": "Create a searchable digital catalog with live copy availability, student self-reservation queues, and automated due-date reminders.",
+    "objectives": [
+      "Index books by ISBN, author, syllabus subject, and shelf rack.",
+      "Prevent double-booking through atomic issue/return transactions.",
+      "Surface most-borrowed reference books per academic semester."
+    ],
+    "coreFeatures": [
+      "Instant catalog search with subject filters",
+      "One-click book hold & waitlist queue",
+      "Barcode/ISBN rapid check-in/out mode",
+      "Automated overdue fine calculator"
+    ],
+    "modules": [
+      "Catalog & ISBN Metadata Service",
+      "Circulation & Waitlist Engine",
+      "Fine & Clearance Ledger",
+      "Librarian & Student Portals"
+    ],
+    "methodology": "Applies indexed text search and atomic inventory locking to manage physical copies and digital e-book links cleanly.",
+    "expectedOutcome": "Modernized campus library operations reducing wait times and improving textbook utilization.",
+    "futureEnhancements": [
+      "Digital thesis & past-paper repository tab",
+      "OpenLibrary API cover & synopsis auto-fetch"
+    ]
+  },
+  {
+    "id": "mca-web-004",
+    "title": "Job and Internship Portal",
+    "shortDescription": "Campus placement and internship ecosystem matching verified student profiles with recruiter drives, eligibility filters, and interview schedules.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
+    "popularity": 91,
+    "addedAt": "2026-11-07",
+    "problemStatement": "Campus placement drives often rely on chaotic email chains and Google Forms, causing missed deadlines and eligibility mismatches.",
+    "proposedSolution": "Build an organized placement portal enforcing CGPA/backlog eligibility rules automatically while tracking multi-round interview pipelines.",
+    "objectives": [
+      "Automate student eligibility filtering against company criteria.",
+      "Track application stages from Shortlisted to Offer Accepted.",
+      "Provide placement officers with real-time branch-wise placement stats."
+    ],
+    "coreFeatures": [
+      "One-click eligible drive application",
+      "Multi-stage placement pipeline tracker",
+      "Student portfolio & resume PDF preview",
+      "Placement cell analytics and export"
+    ],
+    "modules": [
+      "Student Profile & Resume Vault",
+      "Drive Eligibility Rule Engine",
+      "Interview Slot & Stage Tracker",
+      "Placement Analytics Console"
+    ],
+    "methodology": "Implements strict server-side eligibility predicates and relational stage-transition logs for auditable placement tracking.",
+    "expectedOutcome": "A structured campus recruitment platform eliminating coordination errors for students and placement cells.",
+    "futureEnhancements": [
+      "Alumni referral board integration",
+      "Automated calendar ICS invite generator"
+    ]
+  },
+  {
+    "id": "mca-web-005",
+    "title": "Student Collaboration Platform",
+    "shortDescription": "Academic peer workspace uniting project team formation, Kanban sprint boards, shared notes, and hackathon partner matching.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Socket.io", "Node.js", "MongoDB", "Tailwind CSS"],
+    "popularity": 87,
+    "addedAt": "2026-10-16",
+    "problemStatement": "Students working on semester capstones and hackathons struggle to find teammates with complementary skills and coordinate deliverables.",
+    "proposedSolution": "Create a campus collaboration hub featuring skill-tagged teammate discovery, real-time task boards, and milestone reviews.",
+    "objectives": [
+      "Match students looking for frontend, backend, or ML teammates.",
+      "Synchronize Kanban tasks and shared resource links in real time.",
+      "Support mentor check-in comments on milestone deliverables."
+    ],
+    "coreFeatures": [
+      "Skill-based teammate finder directory",
+      "Live collaborative Kanban task board",
+      "Project resource & repository link hub",
+      "Team activity digest and milestone tracker"
+    ],
+    "modules": [
+      "Skill Matching & Team Directory",
+      "Real-Time Socket Collaboration Engine",
+      "Kanban & Milestone Tracker",
+      "Mentor Feedback Thread Module"
+    ],
+    "methodology": "Uses WebSocket room synchronization via Socket.io paired with optimistic UI updates for smooth team coordination.",
+    "expectedOutcome": "Higher project completion quality and stronger interdisciplinary collaboration across student cohorts.",
+    "futureEnhancements": [
+      "GitHub commit webhook feed per team",
+      "Shared Markdown lab report editor"
+    ]
+  },
+  {
+    "id": "mca-web-006",
+    "title": "Event Management System",
+    "shortDescription": "Campus tech-fest and symposium organizer managing event registrations, QR ticket check-ins, judge scoring, and digital certificates.",
+    "category": "Web Development",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 85,
+    "addedAt": "2026-09-24",
+    "problemStatement": "University symposiums face registration bottlenecks, manual attendance sheets, and delayed certificate distribution.",
+    "proposedSolution": "Develop an end-to-end event platform issuing unique QR passes upon registration and auto-generating verified participation certificates.",
+    "objectives": [
+      "Prevent overbooking with atomic seat-capacity counters.",
+      "Enable instant mobile QR scanning at auditorium entrances.",
+      "Publish live schedules, venue maps, and competition leaderboards."
+    ],
+    "coreFeatures": [
+      "Event catalog with track & date filters",
+      "Instant QR pass generation and check-in",
+      "Judge scoring portal for hackathons",
+      "One-click PDF certificate issuer"
+    ],
+    "modules": [
+      "Event & Capacity Registry",
+      "QR Pass & Check-In Scanner",
+      "Jury Scoring & Leaderboard Engine",
+      "Certificate Generation Service"
+    ],
+    "methodology": "Uses transactional seat reservations and signed QR tokens to guarantee fast, duplicate-free venue check-ins.",
+    "expectedOutcome": "Seamless campus event execution from registration through post-event certification.",
+    "futureEnhancements": [
+      "Team registration split-payment tracking",
+      "Live audience Q&A upvote board"
+    ]
+  },
+  {
+    "id": "mca-web-007",
+    "title": "Online Learning Management System",
+    "shortDescription": "Structured course platform supporting modular video lessons, Markdown lab sheets, assignment submissions, and progress certificates.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 90,
+    "addedAt": "2026-10-24",
+    "problemStatement": "Instructors need lightweight, distraction-free course portals where lecture notes, labs, and assessments stay coherently organized.",
+    "proposedSolution": "Architect a modular LMS with sequential lesson unlocking, inline quiz checkpoints, and instructor grading queues.",
+    "objectives": [
+      "Deliver clean chapter-by-chapter curriculum navigation.",
+      "Track per-student completion percentages accurately.",
+      "Support instructor feedback and rubric scoring on assignments."
+    ],
+    "coreFeatures": [
+      "Curriculum tree with completion tracking",
+      "Interactive Markdown & code-snippet lessons",
+      "Assignment submission & rubric grader",
+      "Student progress summary & certificate"
+    ],
+    "modules": [
+      "Course Authoring & Curriculum Builder",
+      "Learner Progress Tracking Engine",
+      "Assignment & Quiz Evaluation Module",
+      "Instructor Cohort Analytics"
+    ],
+    "methodology": "Models hierarchical Course-Module-Lesson entities with idempotent completion checkpoints and clean accessible UI navigation.",
+    "expectedOutcome": "A crisp, self-hosted LMS suited for university departments, bootcamps, and coding clubs.",
+    "futureEnhancements": [
+      "SCORM / LTI institutional integration",
+      "Discussion Q&A anchored to lesson timestamps"
+    ]
+  },
+  {
+    "id": "mca-web-008",
+    "title": "Digital Portfolio Builder",
+    "shortDescription": "Developer-focused portfolio studio allowing students to assemble case studies, tech stacks, and exportable static sites effortlessly.",
+    "category": "Web Development",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Tailwind CSS", "Vite", "Framer Motion"],
+    "popularity": 88,
+    "addedAt": "2026-10-07",
+    "problemStatement": "Many MCA students lack polished online portfolios to showcase their software engineering projects to technical recruiters.",
+    "proposedSolution": "Provide a live-preview portfolio editor with curated editorial themes, project case-study templates, and one-click HTML/JSON export.",
+    "objectives": [
+      "Offer accessible, high-contrast layout presets tailored for developers.",
+      "Preview desktop and mobile layouts live while editing.",
+      "Export clean static portfolio bundles ready for GitHub Pages."
+    ],
+    "coreFeatures": [
+      "Live split-pane theme & content editor",
+      "Structured project case-study cards",
+      "Responsive device preview switcher",
+      "One-click static bundle & resume export"
+    ],
+    "modules": [
+      "Schema-Driven Portfolio Editor",
+      "Theme Token & Typography Customizer",
+      "Live Responsive Preview Frame",
+      "Static HTML/CSS Bundle Exporter"
+    ],
+    "methodology": "Drives all template rendering from a portable JSON portfolio schema serialized to localStorage and exportable static assets.",
+    "expectedOutcome": "Empowers students to ship credible, recruiter-ready developer portfolios in under an hour.",
+    "futureEnhancements": [
+      "Direct GitHub repository metadata import",
+      "Custom domain deployment guide generator"
+    ]
+  },
+  {
+    "id": "mca-web-009",
+    "title": "Project Idea Sharing Platform",
+    "shortDescription": "Community-curated academic showcase where students publish project blueprints, peer-review architectures, and fork starter specs.",
+    "category": "Web Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
+    "popularity": 86,
+    "addedAt": "2026-09-27",
+    "problemStatement": "Valuable student capstone concepts vanish after graduation instead of inspiring future cohorts to build stronger iterations.",
+    "proposedSolution": "Build an open academic project repository featuring structured architecture specs, upvote curation, and mentor endorsements.",
+    "objectives": [
+      "Standardize project submissions with problem, stack, and module fields.",
+      "Enable domain filtering and peer architectural feedback.",
+      "Highlight trending and mentor-endorsed ideas."
+    ],
+    "coreFeatures": [
+      "Structured project submission wizard",
+      "Domain & stack tag search",
+      "Peer review comments and bookmarks",
+      "Starter architecture spec download"
+    ],
+    "modules": [
+      "Idea Submission & Validation Service",
+      "Curation & Upvote Ranking Engine",
+      "Discussion & Review Thread Module",
+      "Discovery Feed Interface"
+    ],
+    "methodology": "Combines weighted recency-popularity ranking with moderated peer-review tags to surface high-quality ideas.",
+    "expectedOutcome": "A living institutional knowledge base accelerating innovation across successive academic batches.",
+    "futureEnhancements": [
+      "Team adoption status ('In Progress' / 'Completed')",
+      "Faculty mentor endorsement badges"
+    ]
+  },
+  {
+    "id": "mca-web-010",
+    "title": "Online Complaint Management System",
+    "shortDescription": "Transparent campus grievance redressal portal featuring SLA escalation timers, anonymous reporting, and resolution audit logs.",
+    "category": "Web Development",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "PostgreSQL", "Tailwind CSS", "Express"],
+    "popularity": 83,
+    "addedAt": "2026-09-15",
+    "problemStatement": "Physical suggestion boxes and unmonitored emails leave hostel, lab, and academic grievances unresolved without accountability.",
+    "proposedSolution": "Implement a ticketed grievance portal that routes issues by department, tracks SLA response timers, and maintains immutable status histories.",
+    "objectives": [
+      "Support optional privacy-preserving ticket tracking codes.",
+      "Auto-escalate unresolved tickets past configured SLA thresholds.",
+      "Provide transparent resolution statistics across campus facilities."
+    ],
+    "coreFeatures": [
+      "Categorized ticket submission with attachments",
+      "Unique tracking token status lookup",
+      "SLA countdown and auto-escalation rules",
+      "Resolution satisfaction feedback survey"
+    ],
+    "modules": [
+      "Ticket Intake & Routing Engine",
+      "SLA Escalation Monitor",
+      "Officer Resolution Workbench",
+      "Transparency Metrics Dashboard"
+    ],
+    "methodology": "Implements finite state-machine ticket transitions with timestamped audit logs and automated department routing rules.",
+    "expectedOutcome": "Accountable, measurable campus grievance resolution building student trust.",
+    "futureEnhancements": [
+      "Email and SMS status digest alerts",
+      "Recurring issue hotspot heatmap"
+    ]
+  },
+  {
+    "id": "mca-fs-001",
+    "title": "Multi-Tenant SaaS Subscription & Billing Engine",
+    "shortDescription": "Full-stack B2B SaaS starter architecture featuring tenant isolation, usage metering, webhook idempotency, and invoice PDFs.",
+    "category": "Full Stack Development",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Redis"],
+    "popularity": 92,
+    "addedAt": "2026-11-17",
+    "featured": true,
+    "problemStatement": "Building multi-tenant SaaS products requires solving tenant data isolation, plan quota enforcement, and idempotent billing state transitions.",
+    "proposedSolution": "Design a clean row-level tenant architecture with RBAC workspaces, metered API quota tracking, and auditable invoice generation.",
+    "objectives": [
+      "Enforce strict tenant isolation at the database query layer.",
+      "Track real-time seat and API usage against tiered subscription limits.",
+      "Demonstrate idempotent webhook event processing."
+    ],
+    "coreFeatures": [
+      "Organization switcher and role invitations",
+      "Plan upgrade/downgrade proration simulator",
+      "Usage metering bar and quota alerts",
+      "Downloadable GST/VAT invoice PDFs"
+    ],
+    "modules": [
+      "Tenant Context & RBAC Middleware",
+      "Subscription Plan & Proration Engine",
+      "Redis Usage Metering Counter",
+      "Billing & Team Settings Console"
+    ],
+    "methodology": "Uses PostgreSQL tenant-scoped indexes, Redis sliding-window quota counters, and idempotency keys on billing mutations.",
+    "expectedOutcome": "A production-patterned SaaS foundation demonstrating senior full-stack engineering mastery.",
+    "futureEnhancements": [
+      "SSO SAML/OIDC enterprise login flow",
+      "Automated dunning email scheduler"
+    ]
+  },
+  {
+    "id": "mca-fs-002",
+    "title": "Real-Time Collaborative Markdown & Diagram Studio",
+    "shortDescription": "Conflict-free collaborative technical writing platform using CRDTs (Yjs) for simultaneous multi-cursor editing and Mermaid previews.",
+    "category": "Full Stack Development",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Yjs", "WebSockets", "Node.js"],
+    "popularity": 93,
+    "addedAt": "2026-11-23",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Naive last-write-wins document saving overwrites peer edits when multiple engineers draft architecture specs simultaneously.",
+    "proposedSolution": "Implement Conflict-Free Replicated Data Types (Yjs CRDT) over WebSockets with presence cursors, offline merge support, and live diagram rendering.",
+    "objectives": [
+      "Guarantee eventual consistency across concurrent offline and online edits.",
+      "Render live collaborator carets and selection highlights.",
+      "Snapshot version history cleanly to persistent storage."
+    ],
+    "coreFeatures": [
+      "Multi-cursor live Markdown editing",
+      "Side-by-side live preview & flowchart rendering",
+      "Offline edit buffering and seamless resync",
+      "Version snapshot timeline and restore"
+    ],
+    "modules": [
+      "Yjs CRDT State Synchronization Provider",
+      "WebSocket Room Relay Server",
+      "Snapshot Persistence Store",
+      "Split-Pane Editor & Preview UI"
+    ],
+    "methodology": "Leverages Yjs vector clocks and incremental binary updates over WebSockets with periodic compacted snapshots.",
+    "expectedOutcome": "Smooth, Google-Docs-grade real-time technical collaboration with zero merge conflicts.",
+    "futureEnhancements": [
+      "Inline comment threads anchored to text ranges",
+      "LaTeX and PDF academic export"
+    ]
+  },
+  {
+    "id": "mca-fs-003",
+    "title": "Telemedicine Appointment & E-Prescription Portal",
+    "shortDescription": "Full-stack healthcare consultation platform with doctor slot scheduling, WebRTC video rooms, and verifiable PDF prescriptions.",
+    "category": "Full Stack Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Node.js", "WebRTC", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 89,
+    "addedAt": "2026-10-26",
+    "problemStatement": "Rural and busy urban patients face long clinic queues for routine follow-ups and lose paper prescriptions easily.",
+    "proposedSolution": "Build an appointment booking and peer-to-peer WebRTC consultation platform producing structured, timestamped digital prescriptions.",
+    "objectives": [
+      "Prevent double-booked doctor slots via transactional slot locking.",
+      "Establish low-latency encrypted browser-to-browser video consultations.",
+      "Maintain longitudinal patient visit and prescription history."
+    ],
+    "coreFeatures": [
+      "Specialty & availability slot calendar",
+      "Peer-to-peer WebRTC video consultation room",
+      "Structured dosage prescription builder",
+      "Patient medical record timeline"
+    ],
+    "modules": [
+      "Doctor Schedule & Slot Locking Engine",
+      "WebRTC Signaling & Consultation Room",
+      "Digital Prescription PDF Generator",
+      "Patient & Physician Dashboards"
+    ],
+    "methodology": "Coordinates WebRTC ICE/SDP signaling over WebSockets while persisting clinical records behind strict role-scoped APIs.",
+    "expectedOutcome": "An accessible telehealth workflow demonstrating real-time media and transactional scheduling.",
+    "futureEnhancements": [
+      "Pharmacy prescription QR verification",
+      "Automated follow-up reminder notifications"
+    ]
+  },
+  {
+    "id": "mca-fs-004",
+    "title": "Hyperlocal Logistics & Last-Mile Dispatch System",
+    "shortDescription": "Real-time parcel dispatch hub optimizing courier route assignments, live map tracking, and proof-of-delivery signatures.",
+    "category": "Full Stack Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Socket.io"],
+    "popularity": 86,
+    "addedAt": "2026-10-13",
+    "problemStatement": "Local courier operators struggle with manual order dispatching, unoptimized rider routes, and frequent customer 'where is my parcel' calls.",
+    "proposedSolution": "Develop a dispatch command center with greedy nearest-rider assignment, live WebSocket location updates, and customer tracking links.",
+    "objectives": [
+      "Assign incoming orders efficiently based on rider proximity and capacity.",
+      "Stream live delivery progress to both dispatchers and customers.",
+      "Capture timestamped OTP/signature proof upon delivery."
+    ],
+    "coreFeatures": [
+      "Live fleet map and active order board",
+      "Automated rider assignment heuristic",
+      "Public tracking page with ETA timeline",
+      "Digital proof-of-delivery capture"
+    ],
+    "modules": [
+      "Order Intake & State Machine Service",
+      "Proximity Dispatch Assignment Engine",
+      "Live Telemetry Socket Broker",
+      "Dispatcher & Customer Tracking UI"
+    ],
+    "methodology": "Applies Haversine proximity scoring and finite-state order transitions streamed over Socket.io channels.",
+    "expectedOutcome": "A responsive logistics orchestration suite reducing idle rider mileage and support inquiries.",
+    "futureEnhancements": [
+      "Multi-stop Traveling Salesperson route optimizer",
+      "Dynamic surge pricing rules"
+    ]
+  },
+  {
+    "id": "mca-fs-005",
+    "title": "API Mock Studio & Contract Testing Sandbox",
+    "shortDescription": "Developer productivity web platform generating stateful mock REST endpoints from OpenAPI specs and validating response schemas.",
+    "category": "Full Stack Development",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Express", "SQLite", "Tailwind CSS"],
+    "popularity": 88,
+    "addedAt": "2026-10-20",
+    "problemStatement": "Frontend engineers are frequently blocked waiting for backend teams to deploy staging endpoints before integration testing can begin.",
+    "proposedSolution": "Build an interactive OpenAPI-driven mock server studio allowing instant route creation, latency simulation, and request inspection.",
+    "objectives": [
+      "Parse OpenAPI 3.0 YAML/JSON specs into live mock routes immediately.",
+      "Simulate configurable HTTP status codes, jitter latency, and error rates.",
+      "Inspect incoming headers, payloads, and schema validation errors."
+    ],
+    "coreFeatures": [
+      "OpenAPI spec importer and route builder",
+      "Live HTTP request inspector console",
+      "Chaos latency and 5xx error injector",
+      "Shareable project workspace collections"
+    ],
+    "modules": [
+      "OpenAPI Parser & Dynamic Router",
+      "Faker Payload Synthesis Engine",
+      "Request/Response Telemetry Logger",
+      "Interactive Studio Frontend"
+    ],
+    "methodology": "Dynamically compiles Express route matchers from JSON Schema ASTs with stateful in-memory/SQLite CRUD persistence.",
+    "expectedOutcome": "Parallelizes frontend and backend development lifecycles with deterministic contract testing.",
+    "futureEnhancements": [
+      "GraphQL schema mock endpoint support",
+      "Automated CI regression test script export"
+    ]
+  },
+  {
+    "id": "mca-sec-001",
+    "title": "AI-Based Phishing Detection",
+    "shortDescription": "Multi-layer phishing defense engine inspecting URL lexical obfuscation, homograph domains, SSL age, and HTML login-form mimicry.",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "XGBoost", "FastAPI", "React", "WHOIS/DNS"],
+    "popularity": 95,
+    "addedAt": "2026-11-24",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Zero-hour phishing campaigns evade static blocklists by spinning up fresh lookalike domains that mimic banking and university portals.",
+    "proposedSolution": "Analyze URL structure, punycode homographs, TLS certificate metadata, and DOM credential-harvesting patterns through an explainable ML classifier.",
+    "objectives": [
+      "Detect newly registered lookalike domains prior to blocklist updates.",
+      "Expose exact risk signals (e.g., Punycode mismatch, IP-host, brand typo).",
+      "Deliver sub-second verdict responses suitable for browser guards."
+    ],
+    "coreFeatures": [
+      "Instant URL & email header risk analyzer",
+      "Levenshtein brand-impersonation detector",
+      "Signal-by-signal threat breakdown card",
+      "Batch domain audit CSV uploader"
+    ],
+    "modules": [
+      "URL Lexical & Homograph Extractor",
+      "DNS & TLS Certificate Inspector",
+      "XGBoost Threat Scoring Engine",
+      "Security Analyst Investigation UI"
+    ],
+    "methodology": "Extracts 30+ lexical, entropy, and brand-edit-distance features classified via calibrated XGBoost without requiring external paid threat feeds.",
+    "expectedOutcome": "Accurate zero-day phishing triage explaining suspicious domain mechanics clearly to end users.",
+    "futureEnhancements": [
+      "Chrome/Firefox Manifest V3 warning extension",
+      "Screenshot perceptual logo similarity check"
+    ]
+  },
+  {
+    "id": "mca-sec-002",
+    "title": "Secure File Sharing System",
+    "shortDescription": "Zero-knowledge encrypted file exchange featuring client-side AES-GCM encryption, expiring burn-after-download links, and audit logs.",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Web Crypto API", "Node.js", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 91,
+    "addedAt": "2026-11-13",
+    "problemStatement": "Sharing sensitive transcripts, tax records, or credentials over email or public cloud drives exposes plaintext files to server breaches.",
+    "proposedSolution": "Encrypt files inside the browser using Web Crypto AES-256-GCM before upload, keeping decryption keys inside URL fragments never sent to the server.",
+    "objectives": [
+      "Ensure the storage server never sees plaintext files or encryption keys.",
+      "Enforce configurable download-count limits and strict TTL expiration.",
+      "Verify file integrity via SHA-256 authentication tags."
+    ],
+    "coreFeatures": [
+      "Zero-knowledge browser-side encryption",
+      "Optional passphrase key derivation (PBKDF2)",
+      "Burn-after-read and expiry controls",
+      "Sender access & download audit log"
+    ],
+    "modules": [
+      "Web Crypto AES-GCM Cipher Module",
+      "Chunked Encrypted Blob Storage API",
+      "TTL & Download Quota Enforcer",
+      "Secure Vault Sharing Interface"
+    ],
+    "methodology": "Uses browser-native Web Crypto AES-256-GCM with 256-bit random keys encoded in the client-only URL hash fragment.",
+    "expectedOutcome": "Verifiably confidential file transfer protecting sensitive student and institutional documents.",
+    "futureEnhancements": [
+      "Chunked streaming encryption for multi-GB archives",
+      "Recipient public-key asymmetric wrapping"
+    ]
+  },
+  {
+    "id": "mca-sec-003",
+    "title": "Password Security Analysis Platform",
+    "shortDescription": "Client-side credential hygiene workbench evaluating zxcvbn crack-time entropy, policy compliance, and k-anonymity breach exposure.",
+    "category": "Cybersecurity",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Web Crypto API", "Tailwind CSS", "Vite"],
+    "popularity": 87,
+    "addedAt": "2026-10-08",
+    "problemStatement": "Naive regex rules ('8 chars + 1 symbol') encourage predictable substitutions like 'Password@1' that crack in seconds.",
+    "proposedSolution": "Compute realistic dictionary, l33tspeak, and spatial-pattern entropy locally while demonstrating k-anonymity prefix hashing and passphrase generation.",
+    "objectives": [
+      "Never transmit raw passwords over the network during strength checks.",
+      "Visualize crack-time estimates across online vs. offline GPU rigs.",
+      "Generate high-entropy Diceware passphrases instantly."
+    ],
+    "coreFeatures": [
+      "Zero-transmission local password analyzer",
+      "Pattern weakness detector (dates, keyboard walks)",
+      "Cryptographic Diceware passphrase generator",
+      "Organization password policy simulator"
+    ],
+    "modules": [
+      "Pattern & Entropy Estimation Engine",
+      "K-Anonymity SHA-1 Prefix Checker",
+      "CSPRNG Passphrase Generator",
+      "Security Hygiene Dashboard"
+    ],
+    "methodology": "Evaluates Markov-chain pattern dictionaries and hardware-hash cost models locally using browser CSPRNG primitives.",
+    "expectedOutcome": "An educational security hygiene tool promoting strong, memorable passphrase adoption.",
+    "futureEnhancements": [
+      "Argon2id vs. bcrypt cost benchmark visualizer",
+      "FIDO2 WebAuthn passkey demo lab"
+    ]
+  },
+  {
+    "id": "mca-sec-004",
+    "title": "Intrusion Detection System",
+    "shortDescription": "ML-driven network IDS analyzing flow packets to detect DDoS floods, port scans, brute-force attempts, and lateral movement.",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "Scikit-learn", "Scapy", "FastAPI", "React"],
+    "popularity": 93,
+    "addedAt": "2026-11-18",
+    "trending": true,
+    "problemStatement": "Signature-only firewalls fail against novel port-knocking variants, slowloris attacks, and encrypted anomalous traffic patterns.",
+    "proposedSolution": "Combine flow-feature extraction with a two-stage Random Forest + Autoencoder anomaly detector trained on CICIDS-2017/UNSW-NB15.",
+    "objectives": [
+      "Classify known attack families alongside zero-day anomaly outliers.",
+      "Minimize false-positive alert fatigue via threshold tuning.",
+      "Present actionable source-IP and protocol triage cards."
+    ],
+    "coreFeatures": [
+      "PCAP / flow CSV replay & live monitor",
+      "Attack taxonomy breakdown (DoS, Probe, BruteForce)",
+      "Autoencoder reconstruction anomaly gauge",
+      "Firewall rule blocklist export (iptables)"
+    ],
+    "modules": [
+      "Flow Feature Extraction Pipeline",
+      "Supervised + Unsupervised Hybrid IDS",
+      "Alert Deduplication & Severity Scorer",
+      "SOC Triage Dashboard"
+    ],
+    "methodology": "Pairs supervised Random Forest attack classification with an unsupervised Autoencoder reconstruction-error gate for unseen flows.",
+    "expectedOutcome": "A responsive network intrusion detection prototype suitable for campus SOC labs.",
+    "futureEnhancements": [
+      "Suricata EVE JSON log correlation",
+      "Automated Slack/Webhook SOC alerting"
+    ]
+  },
+  {
+    "id": "mca-sec-005",
+    "title": "Network Vulnerability Assessment Dashboard",
+    "shortDescription": "Attack-surface inventory platform correlating open service banners, TLS cipher weaknesses, and CVSS severity scores.",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "FastAPI", "React", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 88,
+    "addedAt": "2026-10-23",
+    "problemStatement": "System administrators lack consolidated visibility across scattered port scan outputs, outdated TLS certificates, and prioritized CVEs.",
+    "proposedSolution": "Aggregate authorized scan outputs into a unified asset risk dashboard scoring hosts by CVSS severity and external exposure.",
+    "objectives": [
+      "Parse Nmap XML and TLS audit reports into normalized host inventories.",
+      "Prioritize remediation based on exploitability and service exposure.",
+      "Track vulnerability remediation trends across scan snapshots."
+    ],
+    "coreFeatures": [
+      "Authorized scan report parser & diff viewer",
+      "CVSS v3 severity breakdown & host heatmap",
+      "TLS protocol & certificate expiry tracker",
+      "Remediation checklist PDF export"
+    ],
+    "modules": [
+      "Scan Artifact Ingestion Parser",
+      "CPE-to-CVE Risk Correlation Engine",
+      "Snapshot Diff & Trend Tracker",
+      "Security Posture Dashboard"
+    ],
+    "methodology": "Normalizes service CPE fingerprints against local CVE severity matrices and computes host-level weighted exposure indices.",
+    "expectedOutcome": "Clear, prioritized vulnerability visibility accelerating defensive patching workflows.",
+    "futureEnhancements": [
+      "Docker image Trivy SBOM report ingestion",
+      "JIRA/GitHub issue auto-ticketing"
+    ]
+  },
+  {
+    "id": "mca-sec-006",
+    "title": "Secure Authentication Using JWT",
+    "shortDescription": "Reference-grade identity architecture implementing short-lived JWT access tokens, rotating refresh tokens, and reuse-detection revocation.",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Node.js", "TypeScript", "React", "Redis", "PostgreSQL"],
+    "popularity": 89,
+    "addedAt": "2026-10-14",
+    "problemStatement": "Naive JWT tutorials store long-lived tokens in localStorage without revocation, leaving applications vulnerable to XSS theft and replay.",
+    "proposedSolution": "Build an interactive security reference demonstrating HttpOnly cookie refresh rotation, token family revocation on replay, and TOTP MFA.",
+    "objectives": [
+      "Detect stolen refresh token replay and invalidate the entire token family.",
+      "Visualize live JWT lifecycle, claims, and signature verification.",
+      "Integrate optional TOTP 2FA and active session management."
+    ],
+    "coreFeatures": [
+      "Live token lifecycle & family tree visualizer",
+      "Simulated replay attack detection demo",
+      "TOTP authenticator QR enrollment",
+      "Active device sessions & one-click revoke"
+    ],
+    "modules": [
+      "Asymmetric RS256 Token Issuer",
+      "Refresh Rotation & Reuse Detector",
+      "TOTP Multi-Factor Verifier",
+      "Security Architecture Inspector UI"
+    ],
+    "methodology": "Tracks refresh token family trees in Redis/PostgreSQL so any reuse of an already-rotated token immediately revokes descendant sessions.",
+    "expectedOutcome": "A production-hardened authentication blueprint preventing common token hijacking pitfalls.",
+    "futureEnhancements": [
+      "WebAuthn hardware passkey login step",
+      "OAuth 2.1 PKCE authorization code lab"
+    ]
+  },
+  {
+    "id": "mca-sec-007",
+    "title": "Digital Forensics Investigation Toolkit",
+    "shortDescription": "Chain-of-custody forensic workbench extracting file magic signatures, EXIF GPS traces, string artifacts, and SHA-256 evidence manifests.",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "React", "TypeScript", "SQLite", "FastAPI"],
+    "popularity": 86,
+    "addedAt": "2026-10-17",
+    "problemStatement": "Incident responders examining suspicious artifacts need repeatable hash verification and metadata extraction without altering original evidence.",
+    "proposedSolution": "Provide a read-only forensic inspection workbench that hashes artifacts, detects extension spoofing via magic bytes, and builds timelines.",
+    "objectives": [
+      "Verify evidence integrity automatically with SHA-256/SHA-512 hashes.",
+      "Detect mismatched file extensions against binary magic headers.",
+      "Extract embedded ASCII/UTF-16 IOCs (IPs, URLs, emails) cleanly."
+    ],
+    "coreFeatures": [
+      "Read-only artifact uploader & hash vault",
+      "Magic-byte vs. extension spoof detector",
+      "EXIF, PDF & PE header metadata extractor",
+      "Chain-of-custody forensic case PDF report"
+    ],
+    "modules": [
+      "Evidence Hash & Custody Ledger",
+      "Binary Magic & Header Analyzer",
+      "IOC Regex & Entropy Scanner",
+      "Forensic Case Workbench UI"
+    ],
+    "methodology": "Performs non-destructive byte-stream inspection, Shannon entropy calculation for packed binaries, and immutable custody logging.",
+    "expectedOutcome": "An educational DFIR laboratory tool reinforcing sound forensic evidence handling practices.",
+    "futureEnhancements": [
+      "YARA custom rule scanner integration",
+      "Timeline super-timeline CSV viewer"
+    ]
+  },
+  {
+    "id": "mca-sec-008",
+    "title": "Malicious URL Detection System",
+    "shortDescription": "High-speed URL threat classifier distinguishing malware droppers, command-and-control links, and benign redirects via character CNNs.",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate",
+    "projectType": "AI/ML",
+    "techStack": ["Python", "PyTorch", "FastAPI", "React", "Tailwind CSS"],
+    "popularity": 87,
+    "addedAt": "2026-10-05",
+    "problemStatement": "Shortened links and obfuscated query parameters conceal malware distribution endpoints behind innocent-looking web links.",
+    "proposedSolution": "Train a character-level 1D CNN combined with domain-structure features to classify benign, defacement, phishing, and malware URLs.",
+    "objectives": [
+      "Classify URLs purely from lexical and structural signals in milliseconds.",
+      "Resolve multi-hop HTTP redirect chains safely in a sandboxed fetcher.",
+      "Visualize suspicious token n-grams driving threat classification."
+    ],
+    "coreFeatures": [
+      "Single and bulk URL threat scanner",
+      "Redirect chain hop inspector",
+      "Character-entropy & n-gram saliency view",
+      "API endpoint with latency telemetry"
+    ],
+    "modules": [
+      "URL Canonicalizer & Tokenizer",
+      "Char-CNN + Lexical Hybrid Classifier",
+      "Safe Headless Redirect Tracer",
+      "Threat Lookup Interface"
+    ],
+    "methodology": "Combines character-level 1D convolutions capturing obfuscation patterns with statistical path-length and digit-ratio features.",
+    "expectedOutcome": "Rapid, privacy-respecting URL triage capable of protecting campus networks and email gateways.",
+    "futureEnhancements": [
+      "DNS sinkhole blocklist exporter",
+      "QR-code URL decoder & pre-scan guard"
+    ]
+  },
+  {
+    "id": "mca-cry-001",
+    "title": "RSA Encryption and Decryption Platform",
+    "shortDescription": "Interactive number-theory cryptography workbench demonstrating prime generation, modular exponentiation, OAEP padding, and key export.",
+    "category": "Cryptography",
+    "difficulty": "Beginner",
+    "projectType": "Software",
+    "techStack": ["TypeScript", "React", "Web Crypto API", "Tailwind CSS", "Vite"],
+    "popularity": 85,
+    "addedAt": "2026-09-21",
+    "problemStatement": "Students often treat RSA as an opaque black box without understanding modular inverses, Euler's totient, or why OAEP padding matters.",
+    "proposedSolution": "Build a dual-mode cryptographic lab: an educational step-by-step BigInt visualizer alongside production-safe Web Crypto RSA-OAEP tools.",
+    "objectives": [
+      "Visualize Miller-Rabin primality testing and Extended Euclidean key derivation.",
+      "Demonstrate semantic security differences between textbook RSA and OAEP.",
+      "Export standards-compliant PEM public and private keys."
+    ],
+    "coreFeatures": [
+      "Step-by-step BigInt math walkthrough",
+      "Production RSA-OAEP 2048/4096 encryptor",
+      "PEM/JWK keypair inspector and exporter",
+      "Padding oracle concept explainer"
+    ],
+    "modules": [
+      "BigInt Number Theory Stepper",
+      "Web Crypto RSA-OAEP Engine",
+      "PEM / JWK Key Serializer",
+      "Interactive Crypto Lab UI"
+    ],
+    "methodology": "Pairs transparent BigInt modular arithmetic demonstrations with hardware-backed Web Crypto RSA-OAEP primitives.",
+    "expectedOutcome": "Deep conceptual clarity in public-key cryptography combined with practical key-handling skills.",
+    "futureEnhancements": [
+      "Wiener's small-exponent attack simulator",
+      "Elliptic Curve Diffie-Hellman visual companion"
+    ]
+  },
+  {
+    "id": "mca-cry-002",
+    "title": "Hybrid Encryption File Sharing",
+    "shortDescription": "Envelope-encryption toolkit combining fast AES-256-GCM symmetric file encryption with RSA-OAEP / ECDH per-recipient key wrapping.",
+    "category": "Cryptography",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["React", "TypeScript", "Web Crypto API", "Node.js", "Tailwind CSS"],
+    "popularity": 88,
+    "addedAt": "2026-10-18",
+    "problemStatement": "Asymmetric RSA cannot encrypt large files directly, while symmetric AES lacks a safe mechanism for distributing shared keys to multiple recipients.",
+    "proposedSolution": "Implement hybrid envelope encryption: generate a unique random DEK per file, encrypt the payload with AES-GCM, and wrap the DEK for each recipient.",
+    "objectives": [
+      "Encrypt multi-megabyte documents rapidly in-browser.",
+      "Support multi-recipient key-wrapping without re-encrypting the payload.",
+      "Bundle ciphertext and wrapped keys into a portable encrypted envelope."
+    ],
+    "coreFeatures": [
+      "Visual envelope encryption packet anatomy",
+      "Multi-recipient public-key selector",
+      "Authenticated decryption integrity verification",
+      "Portable .encbundle file download"
+    ],
+    "modules": [
+      "AES-256-GCM Payload Cipher",
+      "RSA-OAEP Key-Wrapping Engine",
+      "Binary Envelope Packager",
+      "Recipient Key Vault Interface"
+    ],
+    "methodology": "Follows NIST envelope encryption guidelines using random 256-bit Data Encryption Keys (DEKs) wrapped under recipient RSA-OAEP public keys.",
+    "expectedOutcome": "A practical, high-speed multi-recipient file confidentiality system suitable for research teams.",
+    "futureEnhancements": [
+      "X25519 key agreement support",
+      "Hardware YubiKey key-unwrapping integration"
+    ]
+  },
+  {
+    "id": "mca-cry-003",
+    "title": "Digital Signature Verification System",
+    "shortDescription": "Document authenticity platform signing PDFs and JSON manifests with ECDSA P-256 keys and verifying tamper-free provenance.",
+    "category": "Cryptography",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Web Crypto API", "Node.js", "PostgreSQL"],
+    "popularity": 87,
+    "addedAt": "2026-10-11",
+    "problemStatement": "Academic transcripts, offer letters, and software releases are easily forged when recipients cannot cryptographically verify issuer identity.",
+    "proposedSolution": "Create an ECDSA signing and verification portal embedding detached cryptographic signatures and QR verification manifests.",
+    "objectives": [
+      "Sign arbitrary documents locally using Web Crypto ECDSA P-256 keys.",
+      "Detect even a single-byte modification during recipient verification.",
+      "Publish a clean public-key registry for institutional verification."
+    ],
+    "coreFeatures": [
+      "One-click document signing with private key",
+      "Drag-and-drop tamper verification checker",
+      "QR verification badge generator",
+      "Key fingerprint & revocation registry"
+    ],
+    "modules": [
+      "ECDSA Key Management & Signing Engine",
+      "SHA-256 Canonical Digest Builder",
+      "Public Key Directory & Verifier",
+      "Issuer & Verifier Portals"
+    ],
+    "methodology": "Computes SHA-256 file digests signed via deterministic ECDSA P-256 and verified against registered issuer public keys.",
+    "expectedOutcome": "Reliable, zero-cost document non-repudiation protecting academic and administrative credentials.",
+    "futureEnhancements": [
+      "RFC 3161 trusted timestamping server demo",
+      "W3C Verifiable Credentials JSON-LD export"
+    ]
+  },
+  {
+    "id": "mca-cry-004",
+    "title": "Secure Communication Using AES",
+    "shortDescription": "End-to-end encrypted real-time messaging demonstrator pairing Diffie-Hellman session key exchange with AES-GCM forward secrecy.",
+    "category": "Cryptography",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "Web Crypto API", "Socket.io", "Node.js", "Tailwind CSS"],
+    "popularity": 89,
+    "addedAt": "2026-10-29",
+    "problemStatement": "Standard client-server chat apps expose user messages in plaintext at the relay server, creating surveillance and breach risks.",
+    "proposedSolution": "Establish ephemeral ECDH P-256 shared secrets between chat peers and encrypt every message payload with unique-IV AES-256-GCM.",
+    "objectives": [
+      "Ensure the WebSocket relay server sees only opaque ciphertext and IVs.",
+      "Display live ciphertext wire inspection alongside decrypted chat.",
+      "Rotate session keys cleanly with safety-number verification."
+    ],
+    "coreFeatures": [
+      "Real-time E2EE peer chat room",
+      "Live server wire-packet inspector panel",
+      "Safety number fingerprint comparison",
+      "Ephemeral session key rotation button"
+    ],
+    "modules": [
+      "ECDH Key Agreement & HKDF Deriver",
+      "AES-256-GCM Message Cipher",
+      "Blind WebSocket Relay Server",
+      "Dual-View Chat & Packet Inspector"
+    ],
+    "methodology": "Derives AES-GCM session keys via ECDH + HKDF-SHA256 with monotonic sequence-number nonces preventing replay.",
+    "expectedOutcome": "An illuminating E2EE communication platform proving confidentiality against honest-but-curious relay servers.",
+    "futureEnhancements": [
+      "Double Ratchet per-message forward secrecy",
+      "Encrypted voice note sharing"
+    ]
+  },
+  {
+    "id": "mca-cry-005",
+    "title": "Cryptographic Hash Integrity Checker",
+    "shortDescription": "Multi-algorithm file verification and Merkle-tree integrity auditor supporting SHA-256, SHA-512, BLAKE3, and HMAC validation.",
+    "category": "Cryptography",
+    "difficulty": "Beginner",
+    "projectType": "Software",
+    "techStack": ["TypeScript", "React", "Web Crypto API", "Tailwind CSS", "Vite"],
+    "popularity": 80,
+    "addedAt": "2026-09-08",
+    "problemStatement": "Users downloading software installers or archival datasets struggle to verify checksums and spot bit-rot across multi-file directories.",
+    "proposedSolution": "Build a fast client-side hashing and Merkle-root generator that compares directory manifests and highlights modified or missing files.",
+    "objectives": [
+      "Hash large local files cleanly using streaming chunked buffers.",
+      "Demonstrate avalanche effect visually on single-bit input edits.",
+      "Generate verifiable Merkle trees for multi-file dataset releases."
+    ],
+    "coreFeatures": [
+      "Drag-and-drop multi-hash calculator",
+      "Bit-flip avalanche effect visualizer",
+      "Folder Merkle-tree manifest diff checker",
+      "Checksum file (.sha256) exporter"
+    ],
+    "modules": [
+      "Streaming Hash Compute Engine",
+      "Merkle Tree Builder & Proof Verifier",
+      "Avalanche Bit-Diff Visualizer",
+      "Integrity Audit Workspace"
+    ],
+    "methodology": "Streams File API chunks through Web Crypto digests and constructs binary Merkle inclusion proofs for directory verification.",
+    "expectedOutcome": "A crisp utility and educational visualizer for data integrity and Merkle proof concepts.",
+    "futureEnhancements": [
+      "CLI companion tool for headless servers",
+      "HMAC secret-key authentication tab"
+    ]
+  },
+  {
+    "id": "mca-cry-006",
+    "title": "Blind Signature Demonstration System",
+    "shortDescription": "Privacy-preserving electronic voting and digital-token lab implementing Chaumian RSA blind signatures for unlinkable verification.",
+    "category": "Cryptography",
+    "difficulty": "Advanced",
+    "projectType": "Research",
+    "techStack": ["TypeScript", "React", "Node.js", "Tailwind CSS", "Vite"],
+    "popularity": 82,
+    "addedAt": "2026-10-01",
+    "problemStatement": "In digital elections and anonymous feedback systems, authorities must verify voter eligibility without linking the voter's identity to their cast ballot.",
+    "proposedSolution": "Implement Chaum's blind signature protocol so an authority signs a blinded ballot token without seeing its contents, enabling later unlinkable submission.",
+    "objectives": [
+      "Demonstrate blinding factor multiplication, signing, and unblinding step-by-step.",
+      "Verify mathematically that unblinded signatures remain valid against the authority key.",
+      "Prevent double-spending via a public nullifier registry."
+    ],
+    "coreFeatures": [
+      "Interactive 4-step Chaumian protocol lab",
+      "Voter eligibility vs. anonymous ballot box view",
+      "Double-vote nullifier rejection test",
+      "Live BigInt modular math inspector"
+    ],
+    "modules": [
+      "Blinding & Unblinding Math Engine",
+      "Authority Signer Service",
+      "Nullifier Double-Spend Ledger",
+      "Anonymous Voting Demo UI"
+    ],
+    "methodology": "Implements RSA blinding factors coprime to modulus n with modular inversion unblinding and SHA-256 full-domain hashing.",
+    "expectedOutcome": "A crystal-clear cryptographic demonstration of unlinkable authorization for e-voting and privacy tokens.",
+    "futureEnhancements": [
+      "Zero-knowledge range proof extension",
+      "Threshold multi-authority blind signing"
+    ]
+  },
+  {
+    "id": "mca-cry-007",
+    "title": "Blockchain-Based Document Verification",
+    "shortDescription": "Tamper-evident academic degree and certificate verification registry anchoring SHA-256 document hashes on an EVM ledger.",
+    "category": "Cryptography",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Solidity", "Ethers.js", "React", "Node.js", "Tailwind CSS"],
+    "popularity": 90,
+    "addedAt": "2026-11-04",
+    "problemStatement": "Employers spend weeks contacting university registrars manually to confirm whether candidate degree certificates are authentic.",
+    "proposedSolution": "Store cryptographic hashes and revocation flags of issued certificates in an immutable smart contract without exposing private PDFs on-chain.",
+    "objectives": [
+      "Preserve student privacy by storing only salted hashes on-chain.",
+      "Enable instant zero-cost verification by dragging any certificate PDF.",
+      "Support university revocation of compromised or mistaken credentials."
+    ],
+    "coreFeatures": [
+      "Registrar batch certificate issuer",
+      "Instant public drag-and-drop verifier",
+      "Revocation status & timestamp proof",
+      "QR verification link generator"
+    ],
+    "modules": [
+      "Solidity Credential Registry Contract",
+      "Client-Side Canonical Hasher",
+      "Ethers.js Verification Connector",
+      "Registrar & Employer Verification UI"
+    ],
+    "methodology": "Computes deterministic SHA-256 hashes of credential payloads anchored via Solidity mapping events on a local or testnet EVM chain.",
+    "expectedOutcome": "Instant, trustless academic credential verification eliminating counterfeit certificates.",
+    "futureEnhancements": [
+      "Merkle-batch minting to cut gas costs by 95%",
+      "IPFS encrypted backup pointer"
+    ]
+  },
+  {
+    "id": "mca-iot-001",
+    "title": "Smart Home Monitoring System",
+    "shortDescription": "MQTT-driven home automation hub monitoring room climate, motion triggers, and relay appliances with automated energy rules.",
+    "category": "Internet of Things",
+    "difficulty": "Beginner",
+    "projectType": "IoT/Hardware",
+    "techStack": ["ESP32", "MQTT", "React", "Node.js", "InfluxDB"],
+    "popularity": 88,
+    "addedAt": "2026-10-12",
+    "problemStatement": "Homeowners lack unified local visibility and rule-based automation across disparate temperature, lighting, and occupancy sensors.",
+    "proposedSolution": "Connect ESP32 sensor nodes over an MQTT broker to a responsive React control dashboard with threshold automation rules.",
+    "objectives": [
+      "Stream real-time telemetry with sub-second state toggles.",
+      "Execute local automation rules (e.g., idle AC shutoff) without cloud lock-in.",
+      "Store historical climate trends in time-series storage."
+    ],
+    "coreFeatures": [
+      "Room-by-room appliance relay switches",
+      "Live temperature & humidity charts",
+      "If-This-Then-That local rule builder",
+      "Built-in virtual ESP32 sensor simulator"
+    ],
+    "modules": [
+      "ESP32 Firmware & MQTT Publisher",
+      "Mosquitto Broker & Node Bridge",
+      "Automation Rule Evaluator",
+      "Smart Home Control Dashboard"
+    ],
+    "methodology": "Uses lightweight MQTT QoS-1 pub/sub topics paired with WebSocket telemetry forwarding and a built-in software sensor simulator.",
+    "expectedOutcome": "A responsive, local-first home automation platform testable both on hardware and in browser simulation.",
+    "futureEnhancements": [
+      "Voice command intent integration",
+      "Matter protocol device discovery"
+    ]
+  },
+  {
+    "id": "mca-iot-002",
+    "title": "IoT-Based Environmental Monitoring",
+    "shortDescription": "Distributed air-quality and microclimate station network tracking PM2.5, CO2, noise, and UV indices with AQI health advisories.",
+    "category": "Internet of Things",
+    "difficulty": "Intermediate",
+    "projectType": "IoT/Hardware",
+    "techStack": ["ESP32", "Python", "FastAPI", "React", "TimescaleDB"],
+    "popularity": 86,
+    "addedAt": "2026-10-03",
+    "problemStatement": "City-wide weather apps rely on sparse government stations that miss localized industrial smoke, indoor CO2 buildup, or campus dust spikes.",
+    "proposedSolution": "Deploy calibrated multi-sensor environmental nodes streaming to a spatial dashboard computing official EPA Air Quality Index scores.",
+    "objectives": [
+      "Compute rolling 24-hour and instant AQI breakpoints accurately.",
+      "Detect sensor drift and offline node heartbeats automatically.",
+      "Alert campus facilities when indoor CO2 exceeds ventilation thresholds."
+    ],
+    "coreFeatures": [
+      "Campus microclimate station map",
+      "PM2.5, PM10, and CO2 trend timelines",
+      "EPA AQI health advisory indicator",
+      "Open environmental CSV data exporter"
+    ],
+    "modules": [
+      "Sensor Calibration & Ingestion API",
+      "EPA AQI Breakpoint Calculator",
+      "Node Health Heartbeat Monitor",
+      "Environmental Explorer UI"
+    ],
+    "methodology": "Applies moving-median outlier filtering on particulate readings and TimescaleDB continuous aggregates for multi-week comparisons.",
+    "expectedOutcome": "Granular campus air-quality visibility guiding ventilation and outdoor activity decisions.",
+    "futureEnhancements": [
+      "LoRaWAN long-range low-power node support",
+      "Short-term PM2.5 dispersion forecasting"
+    ]
+  },
+  {
+    "id": "mca-iot-003",
+    "title": "Smart Agriculture Monitoring",
+    "shortDescription": "Automated precision-irrigation system combining soil moisture probes, evapotranspiration models, and solar valve actuation.",
+    "category": "Internet of Things",
+    "difficulty": "Intermediate",
+    "projectType": "IoT/Hardware",
+    "techStack": ["Arduino/ESP32", "MQTT", "Python", "React", "PostgreSQL"],
+    "popularity": 87,
+    "addedAt": "2026-10-16",
+    "problemStatement": "Fixed-timer flood irrigation wastes massive groundwater reserves and causes root rot during humid or rainy weeks.",
+    "proposedSolution": "Use capacitive soil moisture zones and local weather forecasts to trigger drip-irrigation valves only when crop root zones approach wilting thresholds.",
+    "objectives": [
+      "Prevent over-watering via soil-specific moisture hysteresis bands.",
+      "Pause scheduled irrigation automatically when rain is forecasted.",
+      "Log total water volume saved per crop plot."
+    ],
+    "coreFeatures": [
+      "Multi-zone soil moisture & temperature grid",
+      "Automated vs. manual pump valve override",
+      "Water savings analytics chart",
+      "Crop moisture threshold presets"
+    ],
+    "modules": [
+      "Field Telemetry & Valve Controller",
+      "Hysteresis Irrigation Decision Engine",
+      "Water Usage Ledger",
+      "Agronomy Field Console"
+    ],
+    "methodology": "Implements hysteresis state thresholds with safety max-runtime watchdogs to prevent pump dry-runs or flooding.",
+    "expectedOutcome": "Up to 35% simulated water conservation alongside healthier crop moisture consistency.",
+    "futureEnhancements": [
+      "NPK electrochemical sensor telemetry",
+      "Solar battery voltage health telemetry"
+    ]
+  },
+  {
+    "id": "mca-iot-004",
+    "title": "IoT Device Security Dashboard",
+    "shortDescription": "Edge-fleet security posture console tracking firmware CVE status, TLS certificate rotation, abnormal outbound traffic, and device quarantine.",
+    "category": "Internet of Things",
+    "difficulty": "Advanced",
+    "projectType": "IoT/Hardware",
+    "techStack": ["Python", "MQTT", "React", "TypeScript", "PostgreSQL"],
+    "popularity": 89,
+    "addedAt": "2026-11-05",
+    "problemStatement": "Unpatched IoT cameras and sensors frequently act as silent botnet entry points inside university and enterprise networks.",
+    "proposedSolution": "Build an IoT fleet registry monitoring device behavioral baselines, default-credential risks, and automated network quarantine workflows.",
+    "objectives": [
+      "Baseline expected destination IPs and packet rates per device class.",
+      "Flag anomalous Mirai-like scanning or unknown port connections.",
+      "Manage mTLS certificate expiry and OTA firmware rollouts."
+    ],
+    "coreFeatures": [
+      "Fleet inventory with risk posture score",
+      "Outbound traffic anomaly alerts",
+      "One-click VLAN quarantine toggle",
+      "OTA firmware signature verifier"
+    ],
+    "modules": [
+      "Device Fingerprint & Asset Registry",
+      "Behavioral Traffic Baseline Monitor",
+      "mTLS Certificate Lifecycle Tracker",
+      "IoT SOC Command Dashboard"
+    ],
+    "methodology": "Applies per-device behavioral allowlisting and signed Ed25519 firmware manifest verification.",
+    "expectedOutcome": "Proactive visibility and containment controls securing vulnerable embedded hardware fleets.",
+    "futureEnhancements": [
+      "MUD (Manufacturer Usage Description) profile parser",
+      "Automated Honeypot decoy alert integration"
+    ]
+  },
+  {
+    "id": "mca-iot-005",
+    "title": "Intelligent Energy Monitoring System",
+    "shortDescription": "Non-intrusive smart meter analytics platform tracking appliance power factor, harmonic spikes, and peak-tariff cost optimization.",
+    "category": "Internet of Things",
+    "difficulty": "Intermediate",
+    "projectType": "IoT/Hardware",
+    "techStack": ["ESP32", "PZEM-004T", "React", "Node.js", "InfluxDB"],
+    "popularity": 85,
+    "addedAt": "2026-09-26",
+    "problemStatement": "Monthly electricity bills hide which lab equipment or HVAC units drive phantom standby loads and peak-hour demand penalties.",
+    "proposedSolution": "Monitor real-time voltage, current, and power factor across circuits, disaggregating high-wattage loads and estimating daily tariff costs.",
+    "objectives": [
+      "Track real-time kW, kWh, and power factor across campus lab circuits.",
+      "Detect vampire standby consumption during off-hours.",
+      "Forecast monthly utility bills based on active tariff slabs."
+    ],
+    "coreFeatures": [
+      "Live circuit wattage and power-factor gauges",
+      "Off-hours phantom load detector",
+      "Tariff slab cost projection calculator",
+      "Circuit breaker overload alert feed"
+    ],
+    "modules": [
+      "CT Clamp Telemetry Aggregator",
+      "Tariff & Cost Projection Engine",
+      "Anomaly & Overload Detector",
+      "Energy Efficiency Dashboard"
+    ],
+    "methodology": "Samples RMS current/voltage telemetry into 1-minute energy buckets paired with slab-based billing simulation.",
+    "expectedOutcome": "Actionable visibility into electrical waste enabling measurable campus and household energy savings.",
+    "futureEnhancements": [
+      "NILM deep-learning appliance disaggregation",
+      "Solar net-metering ROI tracker"
+    ]
+  },
+  {
+    "id": "mca-iot-006",
+    "title": "Smart Water Management System",
+    "shortDescription": "Ultrasonic reservoir level and pipeline leak telemetry suite automating campus overhead tank balancing and anomaly shutoffs.",
+    "category": "Internet of Things",
+    "difficulty": "Beginner",
+    "projectType": "IoT/Hardware",
+    "techStack": ["ESP32", "MQTT", "React", "FastAPI", "SQLite"],
+    "popularity": 83,
+    "addedAt": "2026-09-17",
+    "problemStatement": "Campus hostels and municipal buildings lose thousands of liters daily to undetected overhead tank overflows and midnight pipe leaks.",
+    "proposedSolution": "Combine ultrasonic tank-depth telemetry with inline flow-rate sensors to automate pump cutoffs and flag abnormal night-time flow.",
+    "objectives": [
+      "Eliminate manual pump switching and overflow wastage.",
+      "Detect continuous low-volume leaks during zero-occupancy hours.",
+      "Visualize tank reserve autonomy in hours."
+    ],
+    "coreFeatures": [
+      "Live animated tank volume indicators",
+      "Automated pump schedule & dry-run guard",
+      "Midnight leak anomaly alert log",
+      "Daily water consumption analytics"
+    ],
+    "modules": [
+      "Ultrasonic & Flow Telemetry Receiver",
+      "Pump Automation Controller",
+      "Night-Flow Leak Detector",
+      "Facility Water Dashboard"
+    ],
+    "methodology": "Compares expected nocturnal baseline flow against rolling 15-minute flow derivatives to trigger early leak notifications.",
+    "expectedOutcome": "Reliable water conservation and automated overhead storage balancing for campuses and apartments.",
+    "futureEnhancements": [
+      "Turbidity and TDS water quality probes",
+      "Predictive tank refill scheduling"
+    ]
+  },
+  {
+    "id": "mca-cld-001",
+    "title": "Kubernetes Pod Autoscaler & FinOps Cost Observatory",
+    "shortDescription": "Cloud-native cluster telemetry platform visualizing pod CPU/memory slack, HPA scaling decisions, and idle namespace waste.",
+    "category": "Cloud Computing",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Go", "Kubernetes", "Prometheus", "React", "TypeScript"],
+    "popularity": 91,
+    "addedAt": "2026-11-16",
+    "featured": true,
+    "problemStatement": "Engineering teams routinely over-provision Kubernetes CPU and memory requests, driving massive silent cloud bill inflation.",
+    "proposedSolution": "Aggregate Prometheus container metrics to right-size pod resource requests automatically and simulate cost savings per deployment.",
+    "objectives": [
+      "Calculate p95 actual usage vs. requested capacity across namespaces.",
+      "Simulate Horizontal Pod Autoscaler scaling curves under load spikes.",
+      "Generate copy-ready YAML right-sizing patches."
+    ],
+    "coreFeatures": [
+      "Namespace cost & slack efficiency treemap",
+      "Pod CPU/memory request vs. p95 chart",
+      "Interactive HPA load-spike simulator",
+      "YAML resource patch generator"
+    ],
+    "modules": [
+      "Prometheus Metric Collector",
+      "Right-Sizing Recommendation Engine",
+      "HPA Simulation Sandbox",
+      "FinOps Cluster Console"
+    ],
+    "methodology": "Computes 14-day p95/p99 resource utilization quantiles with safety headroom buffers to recommend optimal YAML limits.",
+    "expectedOutcome": "Immediate cloud infrastructure visibility demonstrating 25–40% potential cluster cost reduction.",
+    "futureEnhancements": [
+      "Spot-instance interruption resilience scorer",
+      "Carbon footprint gCO2eq cluster estimator"
+    ]
+  },
+  {
+    "id": "mca-cld-002",
+    "title": "Serverless Cold-Start Profiler & Function Router",
+    "shortDescription": "FaaS benchmarking workbench comparing container vs. WASM cold-start latencies and pre-warming strategies across traffic bursts.",
+    "category": "Cloud Computing",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Node.js", "Docker", "Python", "React", "TypeScript"],
+    "popularity": 85,
+    "addedAt": "2026-10-14",
+    "problemStatement": "Serverless APIs suffer unpredictable tail-latency spikes when burst traffic triggers cold container initialization.",
+    "proposedSolution": "Build a local FaaS runner and Poisson traffic simulator comparing cold-start mitigation strategies such as predictive pre-warming.",
+    "objectives": [
+      "Measure init vs. execution duration across Node, Python, and WASM runtimes.",
+      "Demonstrate p99 tail-latency reduction via adaptive keep-warm pools.",
+      "Visualize cost vs. latency Pareto curves."
+    ],
+    "coreFeatures": [
+      "Multi-runtime latency histogram comparator",
+      "Burst traffic pattern simulator",
+      "Pre-warm pool cost-latency trade-off slider",
+      "Benchmark report JSON/CSV export"
+    ],
+    "modules": [
+      "Container & Isolate Runner Harness",
+      "Poisson Burst Load Generator",
+      "Adaptive Pre-Warm Scheduler",
+      "Performance Analytics Frontend"
+    ],
+    "methodology": "Runs controlled concurrent invocations under bursty arrival distributions while logging exact init, queue, and handler timings.",
+    "expectedOutcome": "Empirical clarity on serverless cold-start behavior and practical mitigation engineering.",
+    "futureEnhancements": [
+      "AWS Lambda / Cloud Run trace importer",
+      "SnapStart memory snapshot comparison"
+    ]
+  },
+  {
+    "id": "mca-cld-003",
+    "title": "Multi-Region Object Storage & Replication Simulator",
+    "shortDescription": "Distributed cloud storage simulator modeling erasure coding, quorum reads/writes, and cross-region failover recovery.",
+    "category": "Cloud Computing",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Go", "React", "TypeScript", "Docker", "Tailwind CSS"],
+    "popularity": 84,
+    "addedAt": "2026-10-02",
+    "problemStatement": "Understanding CAP theorem trade-offs, Reed-Solomon erasure coding, and split-brain recovery in cloud storage is difficult without hands-on failure injection.",
+    "proposedSolution": "Build an interactive multi-region storage cluster simulator supporting configurable R/W/N quorums and live node-kill chaos testing.",
+    "objectives": [
+      "Demonstrate strong vs. eventual consistency under network partitions.",
+      "Compare 3x replication storage overhead against k+m erasure coding.",
+      "Visualize hinted handoff and anti-entropy Merkle sync repair."
+    ],
+    "coreFeatures": [
+      "Interactive cluster topology & node kill switch",
+      "Quorum R + W > N consistency verifier",
+      "Erasure-coded shard reconstruction demo",
+      "Latency and durability SLA calculator"
+    ],
+    "modules": [
+      "Consistent Hashing Ring Engine",
+      "Quorum Coordinator & Partition Injector",
+      "Erasure Coding Shard Simulator",
+      "Distributed Storage Visualizer UI"
+    ],
+    "methodology": "Models consistent hash rings with configurable quorum rules and deterministic network latency/partition injection.",
+    "expectedOutcome": "Deep intuitive mastery of cloud-scale storage durability and availability trade-offs.",
+    "futureEnhancements": [
+      "S3-compatible REST API gateway wrapper",
+      "Geo-DNS latency routing map"
+    ]
+  },
+  {
+    "id": "mca-cld-004",
+    "title": "CI/CD Pipeline Security & Ephemeral Preview Orchestrator",
+    "shortDescription": "Git-triggered build orchestrator spinning up isolated preview environments per pull request with automated container scanning.",
+    "category": "Cloud Computing",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Node.js", "Docker", "React", "TypeScript", "PostgreSQL"],
+    "popularity": 87,
+    "addedAt": "2026-10-22",
+    "problemStatement": "Shared staging servers become deployment bottlenecks when multiple feature branches conflict during QA testing.",
+    "proposedSolution": "Orchestrate per-PR ephemeral Docker preview environments with live build logs, vulnerability gates, and auto-teardown on merge.",
+    "objectives": [
+      "Provision isolated branch previews dynamically via reverse proxy routing.",
+      "Stream real-time build and test logs cleanly in the browser.",
+      "Reclaim idle container resources automatically after branch closure."
+    ],
+    "coreFeatures": [
+      "Live pipeline DAG stage visualizer",
+      "Streaming terminal build-log viewer",
+      "Ephemeral preview URL manager",
+      "Auto-cleanup TTL scheduler"
+    ],
+    "modules": [
+      "Webhook Trigger & Job Queue",
+      "Docker Compose Sandbox Orchestrator",
+      "SSE Log Streamer",
+      "Deployment Pipeline Dashboard"
+    ],
+    "methodology": "Executes isolated build containers via Docker Engine API with dynamic subdomain routing and SSE log streaming.",
+    "expectedOutcome": "Streamlined DevOps preview workflows preventing staging bottlenecks for engineering teams.",
+    "futureEnhancements": [
+      "Terraform IaC drift checker stage",
+      "Canary traffic split percentage slider"
+    ]
+  },
+  {
+    "id": "mca-cld-005",
+    "title": "Cloud Disaster Recovery & Chaos Testing Console",
+    "shortDescription": "Resilience engineering dashboard injecting controlled latency, DNS failures, and DB failover drills to verify SLA readiness.",
+    "category": "Cloud Computing",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Python", "Docker", "FastAPI", "React", "TypeScript"],
+    "popularity": 82,
+    "addedAt": "2026-09-20",
+    "problemStatement": "Disaster recovery playbooks rarely get tested before real outages, leaving Recovery Time Objectives (RTO) unverified.",
+    "proposedSolution": "Create a safe chaos-experiment runner executing bounded fault injections with automatic blast-radius abort switches.",
+    "objectives": [
+      "Measure actual RTO and RPO across simulated dependency failures.",
+      "Enforce strict steady-state abort hypotheses to protect workloads.",
+      "Generate executive resilience scorecards per microservice."
+    ],
+    "coreFeatures": [
+      "Experiment catalog (Latency, Packet Drop, CPU Spike)",
+      "Live steady-state SLA monitor with auto-abort",
+      "RTO / RPO drill scorecard",
+      "Game-day runbook PDF exporter"
+    ],
+    "modules": [
+      "Fault Injection Proxy Engine",
+      "Steady-State Health Probe",
+      "Experiment Rollback Guard",
+      "Resilience Game-Day Console"
+    ],
+    "methodology": "Implements steady-state hypothesis verification before and during fault injection with immediate circuit-breaker rollback.",
+    "expectedOutcome": "Measurable confidence in microservice fault tolerance and automated failover behavior.",
+    "futureEnhancements": [
+      "Kubernetes Chaos Mesh manifest exporter",
+      "Scheduled off-peak automated game days"
+    ]
+  },
+  {
+    "id": "mca-blk-001",
+    "title": "Decentralized Academic Transcript & Micro-Credential Vault",
+    "shortDescription": "W3C Verifiable Credential wallet and university issuance portal enabling instant zero-friction employer degree checks.",
+    "category": "Blockchain",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Solidity", "Ethers.js", "React", "TypeScript", "IPFS"],
+    "popularity": 89,
+    "addedAt": "2026-11-01",
+    "problemStatement": "Graduates applying internationally face slow notarization delays and transcript tampering concerns.",
+    "proposedSolution": "Issue selective-disclosure verifiable credentials anchored to an institutional DID registry so graduates share only required proof claims.",
+    "objectives": [
+      "Allow students to share GPA threshold proofs without revealing full transcripts.",
+      "Verify university issuer DID signatures off-chain in milliseconds.",
+      "Support credential revocation registries cleanly."
+    ],
+    "coreFeatures": [
+      "Student credential wallet & QR share card",
+      "Selective-disclosure claim toggle",
+      "Employer instant verification scanner",
+      "Issuer revocation status ledger"
+    ],
+    "modules": [
+      "DID & Revocation Smart Contract",
+      "Verifiable Credential Signer",
+      "Selective Disclosure Proof Builder",
+      "Wallet & Verifier Web App"
+    ],
+    "methodology": "Combines EIP-712 typed structured signatures with IPFS schema pointers and on-chain revocation bitmaps.",
+    "expectedOutcome": "Portable, tamper-proof academic credentials controlled directly by students.",
+    "futureEnhancements": [
+      "Zero-knowledge age/GPA threshold circuits",
+      "OpenBadges 3.0 interoperability"
+    ]
+  },
+  {
+    "id": "mca-blk-002",
+    "title": "Pharmaceutical Supply Chain Provenance Tracker",
+    "shortDescription": "Batch-level anti-counterfeiting ledger tracking cold-chain temperature breaches and custody handoffs from manufacturer to pharmacy.",
+    "category": "Blockchain",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Solidity", "Hardhat", "React", "Node.js", "Ethers.js"],
+    "popularity": 87,
+    "addedAt": "2026-10-15",
+    "problemStatement": "Counterfeit drugs and unrecorded cold-chain temperature excursions jeopardize patient safety across fragmented distribution tiers.",
+    "proposedSolution": "Record custody transfers and IoT thermal attestations on an immutable supply-chain ledger accessible via patient QR scan.",
+    "objectives": [
+      "Prevent unauthorized minting or duplicate serial cloning.",
+      "Flag cold-chain excursion alerts automatically at handoff checkpoints.",
+      "Enable end-patient authenticity verification in one scan."
+    ],
+    "coreFeatures": [
+      "Batch custody timeline explorer",
+      "Cold-chain temperature breach flagger",
+      "Role-restricted handoff signer (Factory/Distributor/Pharmacy)",
+      "Patient QR authenticity checker"
+    ],
+    "modules": [
+      "Supply Chain Custody Smart Contract",
+      "Cold-Chain Telemetry Attestor",
+      "QR Serial Verification API",
+      "Stakeholder Supply Console"
+    ],
+    "methodology": "Models finite-state custody transitions in Solidity with role-gated signatures and automated thermal threshold events.",
+    "expectedOutcome": "End-to-end pharmaceutical batch traceability deterring counterfeit infiltration.",
+    "futureEnhancements": [
+      "GS1 barcode standard compliance",
+      "Automated recall broadcast alerts"
+    ]
+  },
+  {
+    "id": "mca-blk-003",
+    "title": "Quadratic Funding & Transparent Campus Grant Allocator",
+    "shortDescription": "Decentralized club and research grant voting platform using quadratic funding math to prevent whale dominance.",
+    "category": "Blockchain",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["Solidity", "React", "TypeScript", "Ethers.js", "Tailwind CSS"],
+    "popularity": 84,
+    "addedAt": "2026-10-06",
+    "problemStatement": "Traditional grant allocation favors loudest committees while simple token voting lets wealthy participants dominate outcomes.",
+    "proposedSolution": "Implement quadratic funding matching pools where broad grassroots support amplifies matching funds over single large pledges.",
+    "objectives": [
+      "Demonstrate quadratic matching math transparently in real time.",
+      "Guard against Sybil duplicate accounts via verified campus identities.",
+      "Publish auditable fund disbursement trails."
+    ],
+    "coreFeatures": [
+      "Live quadratic matching estimator per pledge",
+      "Student project grant proposal showcase",
+      "Sybil-resistant identity verification flow",
+      "Transparent round payout breakdown"
+    ],
+    "modules": [
+      "Quadratic Matching Smart Contract",
+      "Identity Allowlist Registry",
+      "Real-Time Matching Estimator",
+      "Grant Round Voting Portal"
+    ],
+    "methodology": "Computes pairwise-bounded quadratic matching weights verified on-chain at grant round finalization.",
+    "expectedOutcome": "Fair, mathematically grounded community funding favoring broadly valued student initiatives.",
+    "futureEnhancements": [
+      "MACI anti-collusion receipt-free voting",
+      "Milestone-gated tranche payouts"
+    ]
+  },
+  {
+    "id": "mca-blk-004",
+    "title": "Smart-Contract Escrow & Milestone Freelance Marketplace",
+    "shortDescription": "Trustless freelance contract manager locking milestone funds in audited escrow with multi-sig dispute arbitration.",
+    "category": "Blockchain",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Solidity", "Ethers.js", "React", "Node.js", "Tailwind CSS"],
+    "popularity": 85,
+    "addedAt": "2026-09-25",
+    "problemStatement": "Independent developers and clients face payment default or non-delivery disputes with opaque centralized platform fees.",
+    "proposedSolution": "Deploy a milestone-driven escrow contract releasing funds upon client sign-off or decentralized arbitrator consensus.",
+    "objectives": [
+      "Enforce clear milestone deliverables and inspection deadlines.",
+      "Eliminate unilateral fund seizure during disputes.",
+      "Record immutable deliverable hash proofs on-chain."
+    ],
+    "coreFeatures": [
+      "Milestone contract builder & estimator",
+      "Escrow lock & deliverable hash uploader",
+      "2-of-3 arbitrator dispute resolution flow",
+      "Transparent contract state timeline"
+    ],
+    "modules": [
+      "Milestone Escrow Smart Contract",
+      "Deliverable Hash & IPFS Linker",
+      "Arbitration Voting Interface",
+      "Client & Developer Workspace"
+    ],
+    "methodology": "Implements pull-over-push withdrawal patterns and reentrancy guards across finite-state escrow milestones.",
+    "expectedOutcome": "Low-fee, transparent milestone payments protecting both freelance students and clients.",
+    "futureEnhancements": [
+      "ERC-20 stablecoin payment support",
+      "Reputation SBT badges on completion"
+    ]
+  },
+  {
+    "id": "mca-blk-005",
+    "title": "Decentralized Carbon Credit & Microgrid Energy Ledger",
+    "shortDescription": "Peer-to-peer campus rooftop solar credit trading ledger preventing double-counting of renewable energy offsets.",
+    "category": "Blockchain",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["Solidity", "React", "TypeScript", "Ethers.js", "Chart.js"],
+    "popularity": 81,
+    "addedAt": "2026-09-12",
+    "problemStatement": "Voluntary carbon and renewable energy credits suffer from opaque registries and double-claimed offset certificates.",
+    "proposedSolution": "Tokenize verified smart-meter kWh surplus into retired-once offset certificates with public retirement proofs.",
+    "objectives": [
+      "Enforce permanent burn/retirement of claimed carbon credits.",
+      "Simulate peer-to-peer microgrid surplus auctions.",
+      "Provide public offset retirement certificates."
+    ],
+    "coreFeatures": [
+      "Solar generation minting simulator",
+      "Offset marketplace & instant retirement",
+      "Public retired-certificate lookup",
+      "Campus net-zero progress tracker"
+    ],
+    "modules": [
+      "ERC-1155 Energy Credit Contract",
+      "Smart Meter Oracle Bridge",
+      "Retirement Certificate Generator",
+      "Microgrid Trading Dashboard"
+    ],
+    "methodology": "Uses vintage-tagged ERC-1155 tokens with immutable burn-on-claim retirement logs.",
+    "expectedOutcome": "Transparent, auditable renewable credit accounting preventing double-counting.",
+    "futureEnhancements": [
+      "Dynamic automated market maker pricing",
+      "IoT inverter cryptographic signing"
+    ]
+  },
+  {
+    "id": "mca-mob-001",
+    "title": "Offline-First Campus Companion & Timetable PWA",
+    "shortDescription": "Cross-platform mobile app syncing class schedules, exam halls, mess menus, and assignment deadlines reliably without cellular signal.",
+    "category": "Mobile Application Development",
+    "difficulty": "Beginner",
+    "projectType": "Mobile",
+    "techStack": ["Flutter", "SQLite", "Dart", "Firebase/REST", "Material 3"],
+    "popularity": 88,
+    "addedAt": "2026-10-18",
+    "problemStatement": "Students inside concrete lecture halls and basement labs lose access to online-only timetable portals.",
+    "proposedSolution": "Build an offline-first mobile companion backed by local SQLite storage and background delta synchronization.",
+    "objectives": [
+      "Open timetable and exam seat allocations instantly offline.",
+      "Trigger local smart reminders 15 minutes before lab sessions.",
+      "Sync faculty schedule changes seamlessly upon reconnection."
+    ],
+    "coreFeatures": [
+      "Live 'Next Class' countdown widget",
+      "Offline assignment checklist & GPA tracker",
+      "Campus building map & lab directory",
+      "Dark/AMOLED battery-friendly UI"
+    ],
+    "modules": [
+      "Local SQLite Drift Storage Layer",
+      "Delta Sync & Conflict Resolver",
+      "Local Notification Scheduler",
+      "Material 3 Adaptive Mobile UI"
+    ],
+    "methodology": "Applies optimistic local persistence with version-stamped delta sync queues and zero-network boot rendering.",
+    "expectedOutcome": "A fast, reliable everyday student utility designed specifically for campus connectivity realities.",
+    "futureEnhancements": [
+      "Home-screen Android/iOS widget",
+      "NFC student ID tap sharing"
+    ]
+  },
+  {
+    "id": "mca-mob-002",
+    "title": "On-Device Fall Detection & Emergency SOS App",
+    "shortDescription": "Privacy-focused mobile safety app analyzing accelerometer and gyroscope bursts locally to trigger automated SOS alerts.",
+    "category": "Mobile Application Development",
+    "difficulty": "Intermediate",
+    "projectType": "Mobile",
+    "techStack": ["React Native", "TypeScript", "TensorFlow Lite", "SQLite", "GPS"],
+    "popularity": 89,
+    "addedAt": "2026-10-28",
+    "problemStatement": "Elderly individuals and solo commuters may be incapacitated during falls or accidents and unable to dial emergency contacts manually.",
+    "proposedSolution": "Process 50Hz IMU sensor windows locally via a lightweight TFLite model to detect free-fall + impact spikes with a 15-second cancel countdown.",
+    "objectives": [
+      "Run sensor classification strictly on-device with minimal battery drain.",
+      "Minimize false alarms from dropping the phone onto a bed or desk.",
+      "Transmit GPS coordinates and medical ID automatically if uncancelled."
+    ],
+    "coreFeatures": [
+      "Real-time 3-axis IMU waveform monitor",
+      "15-second false-alarm cancel siren",
+      "Emergency contact SMS/location dispatch",
+      "Lockscreen medical allergy card"
+    ],
+    "modules": [
+      "50Hz IMU Sliding Window Buffer",
+      "TFLite Fall Pattern Classifier",
+      "Countdown & SOS Dispatch Service",
+      "Safety & Medical Profile UI"
+    ],
+    "methodology": "Combines peak-acceleration threshold gating with a compact 1D-CNN TFLite classifier trained on SisFall sensor traces.",
+    "expectedOutcome": "Low-latency, privacy-preserving personal safety automation running entirely on commodity smartphones.",
+    "futureEnhancements": [
+      "WearOS / Apple Watch heart-rate fusion",
+      "Offline SMS fallback without mobile data"
+    ]
+  },
+  {
+    "id": "mca-mob-003",
+    "title": "Split-Expense & Group Trip Ledger Mobile App",
+    "shortDescription": "Smart expense splitter featuring OCR receipt scanning, multi-currency conversion, and minimum-transfer debt simplification.",
+    "category": "Mobile Application Development",
+    "difficulty": "Beginner",
+    "projectType": "Mobile",
+    "techStack": ["Flutter", "Dart", "ML Kit OCR", "SQLite", "REST API"],
+    "popularity": 86,
+    "addedAt": "2026-10-04",
+    "problemStatement": "Hostel mates and group travelers waste time reconciling messy bills and executing redundant back-and-forth bank transfers.",
+    "proposedSolution": "Implement min-cash-flow graph simplification paired with on-device receipt line-item OCR scanning.",
+    "objectives": [
+      "Reduce N*(N-1)/2 pairwise debts into the minimum number of settlements.",
+      "Extract itemized totals cleanly from thermal paper receipts.",
+      "Work offline during remote trips with automatic sync later."
+    ],
+    "coreFeatures": [
+      "Camera receipt line-item splitter",
+      "Min-cash-flow debt simplifier",
+      "Unequal share & percentage split modes",
+      "UPI / payment link settlement tracker"
+    ],
+    "modules": [
+      "On-Device Receipt OCR Parser",
+      "Greedy Min-Cash-Flow Graph Solver",
+      "Offline-First Expense Sync Engine",
+      "Group Ledger Mobile UI"
+    ],
+    "methodology": "Applies net-balance heap matching to minimize settlement edges while supporting itemized tax/tip proportional splitting.",
+    "expectedOutcome": "Effortless group expense clarity eliminating awkward post-trip accounting.",
+    "futureEnhancements": [
+      "Recurring hostel rent & utility splits",
+      "Export group ledger to Excel/PDF"
+    ]
+  },
+  {
+    "id": "mca-mob-004",
+    "title": "Accessible Voice-Guided Navigation & Object Reader",
+    "shortDescription": "Assistive mobile utility combining live OCR text-to-speech, currency denomination recognition, and haptic obstacle cues.",
+    "category": "Mobile Application Development",
+    "difficulty": "Advanced",
+    "projectType": "Mobile",
+    "techStack": ["Flutter", "TensorFlow Lite", "ML Kit", "TTS", "Dart"],
+    "popularity": 90,
+    "addedAt": "2026-11-08",
+    "featured": true,
+    "problemStatement": "Visually impaired users need fast, offline-capable tools to read printed notices, identify currency notes, and locate doorways independently.",
+    "proposedSolution": "Integrate quantized on-device OCR, banknote classification, and semantic scene narration behind a gesture-first TalkBack-compatible interface.",
+    "objectives": [
+      "Deliver sub-second spoken feedback completely offline.",
+      "Design zero-visual-dependency swipe and double-tap controls.",
+      "Prioritize clarity and concise spatial audio phrasing."
+    ],
+    "coreFeatures": [
+      "Instant document & label read-aloud mode",
+      "Offline currency note identifier",
+      "Haptic proximity & doorway finder",
+      "High-contrast TalkBack-optimized UI"
+    ],
+    "modules": [
+      "On-Device Text Recognition Pipeline",
+      "Quantized Currency & Object Detector",
+      "Priority Audio Queue & TTS Engine",
+      "Gesture-Driven Accessibility Shell"
+    ],
+    "methodology": "Executes INT8-quantized MobileNetV3 TFLite models on mobile NPUs with debounced speech synthesis to prevent audio overlap.",
+    "expectedOutcome": "High-impact assistive technology demonstrating thoughtful inclusive mobile engineering.",
+    "futureEnhancements": [
+      "Regional language TTS voice packs",
+      "Color & clothing pattern matcher"
+    ]
+  },
+  {
+    "id": "mca-mob-005",
+    "title": "Smart Habit & Deep-Work Pomodoro Analytics App",
+    "shortDescription": "Behavioral productivity tracker pairing customizable Pomodoro timers, distraction tagging, and weekly focus heatmaps.",
+    "category": "Mobile Application Development",
+    "difficulty": "Beginner",
+    "projectType": "Mobile",
+    "techStack": ["React Native", "TypeScript", "Expo", "SQLite", "Reanimated"],
+    "popularity": 84,
+    "addedAt": "2026-09-23",
+    "problemStatement": "Generic timers track minutes ticked without helping students identify when their deep-focus capacity peaks or what interrupts them.",
+    "proposedSolution": "Build a distraction-aware focus timer capturing session quality ratings, interruption triggers, and streak resilience.",
+    "objectives": [
+      "Deliver fluid 60fps spring-animated timer controls.",
+      "Visualize peak productivity hours across a 7-day heatmap.",
+      "Support flexible streak freezes to avoid burnout guilt."
+    ],
+    "coreFeatures": [
+      "Custom work/break cadence presets",
+      "Interruption reason quick-tagger",
+      "GitHub-style annual focus heatmap",
+      "Ambient brown/white noise synthesizer"
+    ],
+    "modules": [
+      "Background-Safe Interval Timer",
+      "SQLite Session & Habit Store",
+      "Peak-Hour Analytics Aggregator",
+      "Reanimated Gestural UI"
+    ],
+    "methodology": "Uses timestamp-delta background timers immune to OS sleep throttling and local SQLite window aggregations.",
+    "expectedOutcome": "A refined mobile wellness and study companion backed by actionable self-analytics.",
+    "futureEnhancements": [
+      "Focus room accountability with study peers",
+      "CSV export for personal quantified-self logs"
+    ]
+  },
+  {
+    "id": "mca-se-001",
+    "title": "Software Bug Tracking Platform",
+    "shortDescription": "Engineering issue triage suite featuring severity workflows, duplicate bug similarity matching, SLA timers, and release burndowns.",
+    "category": "Software Engineering",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 89,
+    "addedAt": "2026-10-25",
+    "problemStatement": "Student and startup dev teams lose track of reproducible bug steps, duplicate reports, and regression status across chat messages.",
+    "proposedSolution": "Build a structured defect lifecycle tracker with automatic stack-trace fingerprinting, Kanban triage, and sprint burndown charts.",
+    "objectives": [
+      "Enforce reproducible bug templates (Steps, Expected, Actual, Env).",
+      "Detect potential duplicate issues using TF-IDF title/trace similarity.",
+      "Track Mean Time to Resolution (MTTR) across release cycles."
+    ],
+    "coreFeatures": [
+      "Kanban & compact table issue views",
+      "Duplicate issue suggestion on creation",
+      "Stack-trace formatter and severity SLA",
+      "Release burndown & MTTR analytics"
+    ],
+    "modules": [
+      "Issue State Machine & Workflow Engine",
+      "TF-IDF Duplicate Similarity Matcher",
+      "Sprint & Release Metrics Aggregator",
+      "Engineering Triage Workspace"
+    ],
+    "methodology": "Implements configurable finite-state transitions with optimistic UI updates and TF-IDF cosine duplicate warnings.",
+    "expectedOutcome": "Disciplined software quality engineering enabling faster, measurable defect resolution.",
+    "futureEnhancements": [
+      "GitHub commit auto-close keywords",
+      "Browser screenshot & console-log reporter widget"
+    ]
+  },
+  {
+    "id": "mca-se-002",
+    "title": "Automated Test Case Management",
+    "shortDescription": "QA engineering hub mapping requirements to test suites, tracking execution runs, flakiness rates, and coverage matrices.",
+    "category": "Software Engineering",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["React", "TypeScript", "Python", "FastAPI", "PostgreSQL"],
+    "popularity": 85,
+    "addedAt": "2026-10-09",
+    "problemStatement": "QA teams relying on sprawling Excel sheets struggle to trace which software requirements lack automated regression coverage.",
+    "proposedSolution": "Build a centralized Test Case Management platform ingesting JUnit/PyTest XML reports and highlighting flaky tests automatically.",
+    "objectives": [
+      "Link every test case directly to requirement IDs in a traceability matrix.",
+      "Ingest CI JUnit XML artifacts to auto-update pass/fail histories.",
+      "Flag intermittently failing flaky tests using sliding flip-rate scores."
+    ],
+    "coreFeatures": [
+      "Requirement-to-Test traceability matrix",
+      "JUnit / PyTest XML report importer",
+      "Flaky test flip-rate leaderboard",
+      "Release sign-off readiness scorecard"
+    ],
+    "modules": [
+      "Test Case & Suite Repository",
+      "JUnit XML Ingestion & Diff Parser",
+      "Flakiness Entropy Calculator",
+      "QA Release Readiness Dashboard"
+    ],
+    "methodology": "Computes historical pass-fail transition entropy across CI runs to isolate flaky tests separately from real regressions.",
+    "expectedOutcome": "Traceable, audit-ready software QA workflows bridging manual test plans and CI automation.",
+    "futureEnhancements": [
+      "Playwright trace attachment viewer",
+      "Parameterized data-driven test tables"
+    ]
+  },
+  {
+    "id": "mca-se-003",
+    "title": "Developer Productivity Analytics",
+    "shortDescription": "DORA-metrics engineering intelligence console measuring deployment frequency, PR review bottlenecks, and lead time for changes.",
+    "category": "Software Engineering",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "D3.js"],
+    "popularity": 87,
+    "addedAt": "2026-10-17",
+    "problemStatement": "Engineering managers lack objective workflow metrics to spot slow code-review queues without resorting to invasive surveillance.",
+    "proposedSolution": "Analyze repository PR and deployment events to surface team-level DORA metrics (Lead Time, Deployment Frequency, Change Failure Rate).",
+    "objectives": [
+      "Focus strictly on system workflow bottlenecks rather than individual line-count vanity metrics.",
+      "Break down PR cycle time into Coding, Pickup Wait, and Review phases.",
+      "Benchmark team metrics against DORA Elite/High/Medium tiers."
+    ],
+    "coreFeatures": [
+      "4 Core DORA metrics scorecard",
+      "PR review pickup-time bottleneck chart",
+      "Change failure rate & MTTR trends",
+      "Repository sprint retrospective exporter"
+    ],
+    "modules": [
+      "Git & PR Event Ingestion Pipeline",
+      "Cycle-Time Phase Decomposer",
+      "DORA Benchmark Evaluator",
+      "Engineering Flow Dashboard"
+    ],
+    "methodology": "Aggregates PR open, first-review, merge, and release timestamps into median and p90 flow-efficiency percentiles.",
+    "expectedOutcome": "Healthy, actionable software delivery diagnostics improving team review responsiveness.",
+    "futureEnhancements": [
+      "Code-churn vs. rework hotspot map",
+      "Slack morning PR queue digest"
+    ]
+  },
+  {
+    "id": "mca-se-004",
+    "title": "Code Quality Assessment Tool",
+    "shortDescription": "Static AST analyzer computing cyclomatic complexity, Halstead effort, cognitive complexity, and dead-code refactoring hints.",
+    "category": "Software Engineering",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["TypeScript", "Python", "Tree-sitter", "React", "FastAPI"],
+    "popularity": 88,
+    "addedAt": "2026-10-27",
+    "problemStatement": "High cyclomatic complexity and deeply nested conditionals silently accumulate technical debt until modules become unmaintainable.",
+    "proposedSolution": "Parse multi-language source files with Tree-sitter to compute objective maintainability indices and pinpoint high-risk functions.",
+    "objectives": [
+      "Compute McCabe Cyclomatic Complexity and Sonar-style Cognitive Complexity.",
+      "Detect unused imports, oversized functions, and deep nesting.",
+      "Visualize module technical-debt hotspots via a treemap."
+    ],
+    "coreFeatures": [
+      "Multi-file repo or snippet complexity grader",
+      "Interactive codebase debt treemap",
+      "Function-by-function refactoring hints",
+      "Maintainability index trend comparison"
+    ],
+    "modules": [
+      "Tree-sitter AST Traverser",
+      "Complexity & Halstead Metric Engine",
+      "Code Smell Rule Evaluator",
+      "Quality Explorer Frontend"
+    ],
+    "methodology": "Traverses concrete syntax trees counting branching predicates, nesting depth penalties, and token operator/operand effort.",
+    "expectedOutcome": "Clear, objective code health feedback empowering students to write cleaner modular software.",
+    "futureEnhancements": [
+      "Copy-paste clone detection via Rabin-Karp",
+      "Git pre-commit CLI threshold checker"
+    ]
+  },
+  {
+    "id": "mca-se-005",
+    "title": "Software Requirement Management System",
+    "shortDescription": "IEEE-830 SRS authoring and impact-analysis platform linking functional requirements, user stories, and change-impact graphs.",
+    "category": "Software Engineering",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS"],
+    "popularity": 81,
+    "addedAt": "2026-09-16",
+    "problemStatement": "Academic and enterprise projects suffer scope creep when requirement revisions fail to propagate to dependent design and test artifacts.",
+    "proposedSolution": "Provide a structured SRS editor maintaining bidirectional dependency links and generating clean IEEE-style specification documents.",
+    "objectives": [
+      "Enforce unambiguous requirement IDs, priorities, and acceptance criteria.",
+      "Visualize downstream blast radius before approving a requirement change.",
+      "Export formatted SRS documents cleanly."
+    ],
+    "coreFeatures": [
+      "Structured Functional/Non-Functional editor",
+      "Change-impact dependency graph",
+      "Version diff history per requirement",
+      "IEEE-830 SRS PDF/Markdown export"
+    ],
+    "modules": [
+      "Requirement Schema & Versioning Store",
+      "Dependency Graph Impact Analyzer",
+      "Approval Workflow Engine",
+      "SRS Document Studio UI"
+    ],
+    "methodology": "Maintains directed requirement dependency DAGs and immutable revision logs for complete lifecycle auditability.",
+    "expectedOutcome": "Rigorous requirements engineering discipline tailored for MCA capstone documentation and agile teams.",
+    "futureEnhancements": [
+      "Ambiguity detector flagging vague words ('fast', 'etc.')",
+      "Jira / GitHub Issues two-way sync"
+    ]
+  },
+  {
+    "id": "mca-se-006",
+    "title": "Version Control Visualization Tool",
+    "shortDescription": "Interactive Git DAG explorer illustrating branching strategies, rebase vs. merge commits, cherry-picking, and conflict resolution.",
+    "category": "Software Engineering",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "D3.js", "Tailwind CSS", "Vite"],
+    "popularity": 90,
+    "addedAt": "2026-11-01",
+    "problemStatement": "Students learning Git struggle to conceptualize detached HEAD states, fast-forward merges, and interactive rebases from terminal text alone.",
+    "proposedSolution": "Build an interactive SVG commit-graph sandbox where typing real Git commands animates pointers, branches, and DAG nodes live.",
+    "objectives": [
+      "Simulate commit, branch, checkout, merge, rebase, and reset commands safely.",
+      "Compare GitFlow vs. Trunk-Based workflows visually.",
+      "Include guided challenge levels for mastering complex recoveries."
+    ],
+    "coreFeatures": [
+      "Interactive Git CLI sandbox terminal",
+      "Live animated SVG commit DAG & HEAD pointer",
+      "Guided puzzle levels (rebase, reflog rescue)",
+      "Side-by-side Merge vs. Rebase comparator"
+    ],
+    "modules": [
+      "In-Memory Git DAG State Engine",
+      "Command Parser & Sandbox Interpreter",
+      "D3 Force/Layered DAG Renderer",
+      "Interactive Learning Challenges UI"
+    ],
+    "methodology": "Models Git commits as immutable content-addressed parent-pointer nodes rendered via topological SVG layering.",
+    "expectedOutcome": "An engaging visual learning platform turning complex version control mechanics into intuitive intuition.",
+    "futureEnhancements": [
+      "Local .git repository log visualizer import",
+      "Collaborative conflict-resolution simulator"
+    ]
+  },
+  {
+    "id": "mca-net-001",
+    "title": "SDN Traffic Engineering & Load Balancer Simulator",
+    "shortDescription": "Software-Defined Networking controller visualizer routing Mininet/simulated OpenFlow traffic around congested links dynamically.",
+    "category": "Networking",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "Ryu/OpenFlow", "NetworkX", "React", "FastAPI"],
+    "popularity": 85,
+    "addedAt": "2026-10-19",
+    "problemStatement": "Static shortest-path routing (OSPF) saturates primary links while secondary parallel paths sit completely idle.",
+    "proposedSolution": "Implement an SDN controller logic monitoring link utilization and dynamically installing OpenFlow alternate paths for elephant flows.",
+    "objectives": [
+      "Detect elephant flows vs. latency-sensitive mice flows.",
+      "Reroute traffic around simulated link failures in under 50ms.",
+      "Visualize live switch flow tables and link saturation heatmaps."
+    ],
+    "coreFeatures": [
+      "Interactive network topology editor",
+      "Link failure & congestion injector",
+      "Live OpenFlow rule inspector per switch",
+      "Throughput vs. latency comparison charts"
+    ],
+    "modules": [
+      "Topology & Link Telemetry Simulator",
+      "Dijkstra / ECMP Flow Routing Controller",
+      "OpenFlow Rule Table Store",
+      "Network Topology Visualizer UI"
+    ],
+    "methodology": "Computes constrained widest-shortest-path routes over live link-capacity graphs and emits OpenFlow-style match/action entries.",
+    "expectedOutcome": "Clear practical demonstration of centralized SDN programmability and congestion avoidance.",
+    "futureEnhancements": [
+      "Mininet live Python controller export",
+      "QoS priority queuing for VoIP flows"
+    ]
+  },
+  {
+    "id": "mca-net-002",
+    "title": "Packet Inspection & Protocol Dissector Dashboard",
+    "shortDescription": "Browser-based PCAP analyzer dissecting TCP handshakes, DNS queries, TLS SNI metadata, and retransmission bottlenecks.",
+    "category": "Networking",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Python", "Scapy", "FastAPI", "React", "TypeScript"],
+    "popularity": 88,
+    "addedAt": "2026-10-28",
+    "problemStatement": "Beginners find raw packet captures overwhelming when diagnosing TCP retransmissions, slow DNS lookups, or TLS handshake stalls.",
+    "proposedSolution": "Parse PCAP files server-side into human-friendly waterfall timelines, protocol breakdowns, and TCP stream conversations.",
+    "objectives": [
+      "Summarize top talkers, protocol ratios, and failed DNS NXDOMAINs.",
+      "Highlight TCP zero-window, duplicate ACK, and RST anomalies.",
+      "Render interactive packet ladder diagrams for selected flows."
+    ],
+    "coreFeatures": [
+      "PCAP file drag-and-drop analyzer",
+      "TCP handshake & RTT waterfall chart",
+      "Protocol distribution & top-talker tables",
+      "Display filter query bar"
+    ],
+    "modules": [
+      "Scapy PCAP Streaming Dissector",
+      "TCP Flow & Retransmission Analyzer",
+      "Protocol Filter Evaluator",
+      "Packet Explorer Frontend"
+    ],
+    "methodology": "Groups packets by 5-tuple TCP/UDP flows, tracking sequence-number gaps to surface retransmission and RTT hotspots.",
+    "expectedOutcome": "An approachable network troubleshooting studio accelerating protocol mastery for CS/MCA students.",
+    "futureEnhancements": [
+      "HTTP/2 & QUIC frame breakdown view",
+      "GeoIP endpoint map visualization"
+    ]
+  },
+  {
+    "id": "mca-net-003",
+    "title": "DNS Security & Tunneling Anomaly Monitor",
+    "shortDescription": "DNS resolver telemetry analyzer flagging DGA botnet domains, DNS data-exfiltration tunneling, and DNSSEC validation failures.",
+    "category": "Networking",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "FastAPI", "React", "Scikit-learn", "SQLite"],
+    "popularity": 84,
+    "addedAt": "2026-10-05",
+    "problemStatement": "Attackers routinely bypass HTTP firewalls by exfiltrating stolen data inside base64-encoded DNS TXT/A subdomain queries.",
+    "proposedSolution": "Inspect DNS query lengths, Shannon entropy, NXDOMAIN ratios, and query intervals to isolate algorithmic DGA and tunneling traffic.",
+    "objectives": [
+      "Identify high-entropy encoded subdomain payloads immediately.",
+      "Detect Domain Generation Algorithm (DGA) bursts from compromised hosts.",
+      "Provide one-click RPZ sinkhole blocklist exports."
+    ],
+    "coreFeatures": [
+      "Subdomain entropy & length scatter plot",
+      "DGA probability scorer per queried domain",
+      "Client host NXDOMAIN spike leaderboard",
+      "Pi-hole / Unbound blocklist exporter"
+    ],
+    "modules": [
+      "DNS Log & Entropy Feature Extractor",
+      "DGA Random Forest Classifier",
+      "Tunneling Burst Heuristic Engine",
+      "DNS Threat Monitor UI"
+    ],
+    "methodology": "Combines character Shannon entropy, vowel-consonant ratios, and n-gram Markov probabilities to flag non-human domains.",
+    "expectedOutcome": "High-accuracy detection of covert DNS command-and-control and exfiltration channels.",
+    "futureEnhancements": [
+      "DoH (DNS over HTTPS) metadata correlation",
+      "Live CoreDNS plugin telemetry stream"
+    ]
+  },
+  {
+    "id": "mca-net-004",
+    "title": "Zero-Trust WireGuard Mesh VPN Orchestrator",
+    "shortDescription": "Control-plane manager generating peer WireGuard keypairs, ACL subnet policies, and interactive mesh topology maps.",
+    "category": "Networking",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Go", "React", "TypeScript", "SQLite", "Tailwind CSS"],
+    "popularity": 86,
+    "addedAt": "2026-10-15",
+    "problemStatement": "Traditional hub-and-spoke VPNs create hairpin latency bottlenecks and grant overly broad lateral network access once authenticated.",
+    "proposedSolution": "Automate WireGuard peer config generation with role-based AllowedIPs policies and crisp QR onboarding for mobile devices.",
+    "objectives": [
+      "Enforce least-privilege peer-to-peer ACL policies cleanly.",
+      "Generate ready-to-import `.conf` files and QR codes securely.",
+      "Visualize active mesh reachability and peer handshake freshness."
+    ],
+    "coreFeatures": [
+      "Interactive peer ACL policy matrix",
+      "Instant WireGuard `.conf` & QR generator",
+      "Mesh connectivity graph visualizer",
+      "Key rotation & peer revocation controls"
+    ],
+    "modules": [
+      "Curve25519 Keypair Provisioner",
+      "ACL Subnet & Firewall Compiler",
+      "Mesh Topology Graph Builder",
+      "Zero-Trust Network Console"
+    ],
+    "methodology": "Compiles declarative group-to-group access rules into strict WireGuard AllowedIPs and nftables firewall snippets.",
+    "expectedOutcome": "Simplified, auditable zero-trust overlay networking for labs and distributed engineering teams.",
+    "futureEnhancements": [
+      "NAT traversal STUN coordination server",
+      "Ephemeral contractor access expiry"
+    ]
+  },
+  {
+    "id": "mca-net-005",
+    "title": "Distributed Rate Limiter & API Gateway Simulator",
+    "shortDescription": "Visual traffic-shaping simulator comparing Token Bucket, Leaky Bucket, and Sliding Window Log algorithms under burst loads.",
+    "category": "Networking",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["TypeScript", "React", "Redis", "Node.js", "Tailwind CSS"],
+    "popularity": 83,
+    "addedAt": "2026-09-21",
+    "problemStatement": "API gateways fail under thundering-herd spikes when engineers misunderstand boundary bursts in fixed-window counters.",
+    "proposedSolution": "Provide an interactive side-by-side simulator and Redis Lua reference implementation comparing 4 rate-limiting algorithms.",
+    "objectives": [
+      "Demonstrate the fixed-window double-burst edge flaw visually.",
+      "Compare Redis atomic Lua execution against naive race conditions.",
+      "Inspect standard `RateLimit-*` HTTP response headers live."
+    ],
+    "coreFeatures": [
+      "Interactive burst traffic gun & slider",
+      "4-algorithm side-by-side allow/429 visualizer",
+      "Redis Lua script reference viewer",
+      "Throughput & rejection percentile stats"
+    ],
+    "modules": [
+      "Token/Leaky/Sliding Window Engines",
+      "Concurrent Request Burst Simulator",
+      "HTTP Header & Retry-After Inspector",
+      "Interactive Gateway Lab UI"
+    ],
+    "methodology": "Executes deterministic sub-millisecond virtual clock ticks across four rate-limiting state machines.",
+    "expectedOutcome": "Crystal-clear mastery of resilient API protection and traffic-shaping patterns.",
+    "futureEnhancements": [
+      "Adaptive concurrency limiter (Little's Law)",
+      "Distributed multi-node Redis sync latency mode"
+    ]
+  },
+  {
+    "id": "mca-db-001",
+    "title": "SQL Query Execution Plan & Index Advisor Studio",
+    "shortDescription": "Visual PostgreSQL EXPLAIN ANALYZE explorer highlighting sequential scan bottlenecks, join costs, and composite index recommendations.",
+    "category": "Database Management",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["React", "TypeScript", "PostgreSQL", "Node.js", "D3.js"],
+    "popularity": 91,
+    "addedAt": "2026-11-10",
+    "featured": true,
+    "problemStatement": "Developers frequently ship slow ORM queries because raw text EXPLAIN outputs are hard to read and index column ordering is poorly understood.",
+    "proposedSolution": "Render JSON EXPLAIN trees into interactive flame/node graphs, flagging cardinality misestimates and recommending covering indexes.",
+    "objectives": [
+      "Visualize Nested Loop, Hash Join, and Seq Scan cost shares clearly.",
+      "Detect high row-filter discard ratios indicating missing indexes.",
+      "Recommend exact `CREATE INDEX` statements using equality-before-range heuristics."
+    ],
+    "coreFeatures": [
+      "EXPLAIN (FORMAT JSON) tree visualizer",
+      "Bottleneck node cost highlighter",
+      "Composite B-Tree index column-order advisor",
+      "Before vs. After query speedup comparator"
+    ],
+    "modules": [
+      "EXPLAIN JSON Plan Parser",
+      "Cost & Cardinality Anomaly Detector",
+      "B-Tree Index Heuristic Advisor",
+      "Interactive Plan Tree UI"
+    ],
+    "methodology": "Parses PostgreSQL execution plan trees computing exclusive node execution times and selectivity discard ratios.",
+    "expectedOutcome": "Faster database query tuning and deep intuition for relational query optimizer internals.",
+    "futureEnhancements": [
+      "GIN / GiST JSONB index recommendations",
+      "PgBouncer connection pool saturation advisor"
+    ]
+  },
+  {
+    "id": "mca-db-002",
+    "title": "Interactive B+ Tree & LSM-Tree Storage Engine Visualizer",
+    "shortDescription": "Database internals simulator comparing B+ Tree page splits against LSM-Tree memtables, SSTables, and compaction amplification.",
+    "category": "Database Management",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["TypeScript", "React", "D3.js", "Tailwind CSS", "Vite"],
+    "popularity": 88,
+    "addedAt": "2026-10-20",
+    "problemStatement": "CS/MCA students learn B+ Trees and LSM-Trees on whiteboards without observing how write amplification and read I/O diverge under workloads.",
+    "proposedSolution": "Implement real working in-browser B+ Tree and LSM-Tree engines that animate splits, Bloom filter probes, and leveled compaction live.",
+    "objectives": [
+      "Animate key insertions, range scans, and node splits step-by-step.",
+      "Measure simulated disk page reads/writes across read-heavy vs. write-heavy mixes.",
+      "Demonstrate how Bloom filters eliminate unnecessary SSTable disk seeks."
+    ],
+    "coreFeatures": [
+      "Side-by-side B+ Tree & LSM-Tree engines",
+      "Workload mix slider (90% Write vs. 90% Read)",
+      "Bloom filter false-positive probe visualizer",
+      "Write & Read amplification metric counters"
+    ],
+    "modules": [
+      "In-Memory B+ Tree Page Engine",
+      "LSM Memtable & SSTable Compactor",
+      "Workload & I/O Cost Counter",
+      "Database Internals Interactive UI"
+    ],
+    "methodology": "Simulates fixed-fanout page nodes and tiered SSTable levels with deterministic disk-page I/O instrumentation.",
+    "expectedOutcome": "Hands-on systems intuition bridging database theory and modern storage engine engineering.",
+    "futureEnhancements": [
+      "Write-Ahead Log (WAL) crash recovery lab",
+      "MVCC snapshot isolation timeline"
+    ]
+  },
+  {
+    "id": "mca-db-003",
+    "title": "Zero-Downtime Schema Migration Auditor",
+    "shortDescription": "Database DevOps linter inspecting SQL DDL migrations for table-lock hazards, unsafe defaults, and backward-incompatible renames.",
+    "category": "Database Management",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Python", "SQLGlot", "PostgreSQL", "React", "FastAPI"],
+    "popularity": 83,
+    "addedAt": "2026-09-29",
+    "problemStatement": "Innocent-looking `ALTER TABLE` migrations frequently acquire exclusive AccessExclusiveLocks that freeze production traffic for minutes.",
+    "proposedSolution": "Parse migration SQL ASTs to catch locking DDL operations and output safe expand-and-contract migration rewrites.",
+    "objectives": [
+      "Flag non-concurrent index builds and blocking foreign-key validations.",
+      "Generate safe two-phase expand/contract SQL alternatives.",
+      "Integrate cleanly into Git pull-request checks."
+    ],
+    "coreFeatures": [
+      "Migration SQL linter & lock-risk badge",
+      "Automated safe-rewrite diff generator",
+      "PostgreSQL lock-level explainer",
+      "CI exit-code CLI configuration"
+    ],
+    "modules": [
+      "DDL AST Safety Analyzer",
+      "Lock-Hazard Rule Registry",
+      "Expand-Contract Rewrite Generator",
+      "Migration Review Workbench"
+    ],
+    "methodology": "Inspects SQLGlot DDL AST nodes against PostgreSQL lock-acquisition matrices to classify blocking risk.",
+    "expectedOutcome": "Eliminates avoidable database downtime during continuous deployment schema updates.",
+    "futureEnhancements": [
+      "MySQL 8 online-DDL algorithm analyzer",
+      "Prisma / Alembic migration folder scanner"
+    ]
+  },
+  {
+    "id": "mca-db-004",
+    "title": "ER Diagram Studio & 3NF Normalization Assistant",
+    "shortDescription": "Interactive relational schema designer verifying functional dependencies, detecting BCNF/3NF violations, and emitting DDL scripts.",
+    "category": "Database Management",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Tailwind CSS", "Vite", "SVG"],
+    "popularity": 86,
+    "addedAt": "2026-09-18",
+    "problemStatement": "Students designing capstone databases frequently introduce transitive dependencies and update anomalies without realizing it.",
+    "proposedSolution": "Combine a visual crow's-foot ER canvas with an automated functional-dependency normalizer producing clean PostgreSQL/MySQL DDL.",
+    "objectives": [
+      "Compute attribute closures and candidate keys automatically.",
+      "Identify 2NF, 3NF, and BCNF violations with decomposition steps.",
+      "Export clean, foreign-key-indexed SQL schema files."
+    ],
+    "coreFeatures": [
+      "Drag-and-drop ER table & relation canvas",
+      "Automated candidate key & 3NF checker",
+      "One-click PostgreSQL / MySQL / SQLite DDL export",
+      "Sample academic & e-commerce schema templates"
+    ],
+    "modules": [
+      "Interactive SVG ER Canvas",
+      "Armstrong Axiom & Closure Solver",
+      "Lossless 3NF Decomposition Engine",
+      "SQL DDL Code Generator"
+    ],
+    "methodology": "Applies Bernstein's 3NF synthesis algorithm over user-defined functional dependencies alongside visual crow's-foot relationship editing.",
+    "expectedOutcome": "Well-normalized, anomaly-free student database schemas generated in minutes.",
+    "futureEnhancements": [
+      "Reverse-engineer existing SQL DDL into ER graphs",
+      "Synthetic seed data SQL generator"
+    ]
+  },
+  {
+    "id": "mca-db-005",
+    "title": "Time-Series Compression & Downsampling Benchmark",
+    "shortDescription": "Storage benchmark evaluating Gorilla XOR, Delta-of-Delta, and Parquet Zstd compression ratios across IoT and financial feeds.",
+    "category": "Database Management",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "NumPy", "FastAPI", "React", "TypeScript"],
+    "popularity": 80,
+    "addedAt": "2026-09-10",
+    "problemStatement": "Storing raw high-frequency sensor floats in standard rows wastes 10x disk capacity and slows historical chart rendering.",
+    "proposedSolution": "Implement and benchmark Delta-of-Delta timestamp encoding, Gorilla float XOR compression, and Largest-Triangle-Three-Buckets (LTTB) downsampling.",
+    "objectives": [
+      "Quantify compression ratios across smooth vs. volatile sensor streams.",
+      "Demonstrate visually faithful chart rendering using LTTB downsampling.",
+      "Compare decompression throughput in MB/s."
+    ],
+    "coreFeatures": [
+      "Upload CSV time-series for instant compression stats",
+      "Gorilla XOR vs. Zstd bit-savings chart",
+      "LTTB visual fidelity slider (500 vs. 50k points)",
+      "Bit-level encoding inspector"
+    ],
+    "modules": [
+      "Delta-of-Delta & Gorilla Codec",
+      "LTTB Visual Downsampler",
+      "Throughput & Ratio Benchmark Runner",
+      "Storage Efficiency Studio UI"
+    ],
+    "methodology": "Implements Facebook Gorilla bit-packing and LTTB triangle-area decimation benchmarked against raw IEEE-754 float arrays.",
+    "expectedOutcome": "Practical engineering insight into specialized time-series storage and high-density charting.",
+    "futureEnhancements": [
+      "WebAssembly browser-side Gorilla decoder",
+      "TimescaleDB chunk compression comparator"
+    ]
+  },
+  {
+    "id": "mca-py-001",
+    "title": "FastAPI Async Task Queue & Cron Orchestrator",
+    "shortDescription": "Lightweight Python workflow engine supporting DAG task dependencies, exponential backoff retries, and dead-letter inspection.",
+    "category": "Python-Based Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Python", "FastAPI", "Redis", "SQLite", "React"],
+    "popularity": 88,
+    "addedAt": "2026-10-21",
+    "problemStatement": "Heavyweight enterprise orchestrators are overkill for small Python backends needing reliable background retries and job visibility.",
+    "proposedSolution": "Build an async Python worker pool with Redis-backed priority queues, DAG parent-child triggering, and a clean web monitor.",
+    "objectives": [
+      "Prevent duplicate job execution via worker heartbeats and leasing.",
+      "Support exponential jitter retries and manual dead-letter replay.",
+      "Visualize live task DAGs and execution duration percentiles."
+    ],
+    "coreFeatures": [
+      "Live job queue & worker health dashboard",
+      "DAG workflow dependency graph viewer",
+      "Dead-letter payload inspector & one-click retry",
+      "Cron expression humanizer & next-run preview"
+    ],
+    "modules": [
+      "Asyncio Worker Pool & Lease Manager",
+      "DAG Dependency Resolver",
+      "Retry & Dead-Letter Store",
+      "Orchestrator Telemetry UI"
+    ],
+    "methodology": "Uses asyncio semaphores, Redis atomic Lua pop-with-lease scripts, and jittered exponential backoff scheduling.",
+    "expectedOutcome": "A clean, production-inspired Python background job engine suitable for SaaS and ML pipelines.",
+    "futureEnhancements": [
+      "Prometheus `/metrics` exporter endpoint",
+      "Worker autoscaling hook"
+    ]
+  },
+  {
+    "id": "mca-py-002",
+    "title": "Automated Python Code Refactoring & Type-Hint Migrator",
+    "shortDescription": "CST-preserving static analysis tool adding PEP 484 type annotations and modernizing legacy Python idioms safely.",
+    "category": "Python-Based Projects",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Python", "LibCST", "mypy", "React", "FastAPI"],
+    "popularity": 84,
+    "addedAt": "2026-10-08",
+    "problemStatement": "Large legacy Python codebases lack type hints and rely on deprecated string-formatting or old stdlib patterns.",
+    "proposedSolution": "Use Concrete Syntax Trees (LibCST) to infer return/parameter types from literals and usage patterns while preserving formatting and comments.",
+    "objectives": [
+      "Preserve developer comments, blank lines, and formatting 100%.",
+      "Validate every suggested diff against `mypy` type checking.",
+      "Present side-by-side interactive codemod diffs before applying."
+    ],
+    "coreFeatures": [
+      "Upload Python module or repo archive",
+      "Side-by-side LibCST diff viewer",
+      "PEP 484 & f-string modernization rules",
+      "Mypy verification status badge"
+    ],
+    "modules": [
+      "LibCST Codemod Transformer",
+      "Static Type Inference Heuristic",
+      "Mypy Verification Runner",
+      "Interactive Codemod Review UI"
+    ],
+    "methodology": "Applies lossless Concrete Syntax Tree visitors in LibCST rather than regex text replacements.",
+    "expectedOutcome": "Safe, automated Python codebase modernization eliminating manual boilerplate edits.",
+    "futureEnhancements": [
+      "PyTest runtime trace type inference",
+      "GitHub Action auto-PR bot"
+    ]
+  },
+  {
+    "id": "mca-py-003",
+    "title": "Intelligent Web Scraper & Structured Dataset Builder",
+    "shortDescription": "Respectful robots.txt-compliant extraction studio converting messy web tables and listings into clean typed JSON/CSV datasets.",
+    "category": "Python-Based Projects",
+    "difficulty": "Beginner",
+    "projectType": "Software",
+    "techStack": ["Python", "Playwright", "BeautifulSoup", "Pydantic", "React"],
+    "popularity": 85,
+    "addedAt": "2026-09-28",
+    "problemStatement": "Data science students spend excessive time writing brittle selectors for research datasets without rate-limiting or schema validation.",
+    "proposedSolution": "Combine CSS/XPath visual selector helpers with Pydantic schema validation and polite per-domain rate limiting.",
+    "objectives": [
+      "Enforce `robots.txt` rules and configurable crawl delays automatically.",
+      "Validate extracted rows against user-defined Pydantic types.",
+      "Deduplicate and export clean CSV, Parquet, or JSONL files."
+    ],
+    "coreFeatures": [
+      "Robots.txt compliance pre-flight check",
+      "Visual CSS selector & preview table",
+      "Pydantic schema cleaner & null handler",
+      "One-click CSV / JSONL dataset export"
+    ],
+    "modules": [
+      "Polite Async Fetcher & Rate Limiter",
+      "DOM Extractor & Selector Tester",
+      "Pydantic Row Validator & Cleaner",
+      "Dataset Studio Frontend"
+    ],
+    "methodology": "Uses token-bucket per-host politeness throttling and Pydantic v2 validation models to guarantee clean tabular outputs.",
+    "expectedOutcome": "Ethically engineered Python data collection accelerating academic data science projects.",
+    "futureEnhancements": [
+      "Pagination link auto-discovery",
+      "Scheduled diff change alerts"
+    ]
+  },
+  {
+    "id": "mca-py-004",
+    "title": "Scientific Equation Solver & Symbolic Calculus Notebook",
+    "shortDescription": "Interactive Python SymPy computation workspace solving ODEs, matrix eigenvalues, and step-by-step symbolic integrals.",
+    "category": "Python-Based Projects",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["Python", "SymPy", "NumPy", "FastAPI", "React"],
+    "popularity": 82,
+    "addedAt": "2026-09-14",
+    "problemStatement": "Engineering and CS students need transparent symbolic derivations and interactive plots without expensive proprietary algebra suites.",
+    "proposedSolution": "Wrap SymPy symbolic algebra and SciPy numerical solvers in a browser notebook rendering clean math typography and 2D function plots.",
+    "objectives": [
+      "Solve derivatives, integrals, limits, and linear systems symbolically.",
+      "Render crisp mathematical expressions and interactive parameter sliders.",
+      "Export derivation steps to LaTeX or Markdown."
+    ],
+    "coreFeatures": [
+      "Symbolic calculus & linear algebra evaluator",
+      "Interactive parameter-slider function plotter",
+      "LaTeX snippet one-click copy",
+      "Saved calculation sheet history"
+    ],
+    "modules": [
+      "SymPy Safe Expression Parser",
+      "Numerical Plot Point Sampler",
+      "LaTeX Expression Formatter",
+      "Math Notebook Frontend"
+    ],
+    "methodology": "Parses constrained mathematical expressions safely into SymPy ASTs without `eval()` arbitrary code execution risks.",
+    "expectedOutcome": "An accessible open-source computational notebook for STEM coursework.",
+    "futureEnhancements": [
+      "3D surface plotting with WebGL",
+      "Step-by-step integration rule breakdown"
+    ]
+  },
+  {
+    "id": "mca-py-005",
+    "title": "Automated File Organizer & Duplicate Media Deduplicator",
+    "shortDescription": "Cross-platform Python desktop/web utility clustering messy download folders by MIME type, perceptual image similarity, and checksums.",
+    "category": "Python-Based Projects",
+    "difficulty": "Beginner",
+    "projectType": "Software",
+    "techStack": ["Python", "FastAPI", "ImageHash", "React", "SQLite"],
+    "popularity": 83,
+    "addedAt": "2026-09-11",
+    "problemStatement": "Students accumulate gigabytes of duplicate PDFs, resized screenshots, and uncategorized downloads across academic semesters.",
+    "proposedSolution": "Scan directories safely in dry-run preview mode using SHA-256 exact hashing and perceptual image hashing before executing reversible moves.",
+    "objectives": [
+      "Guarantee zero accidental data loss via dry-run plans and undo logs.",
+      "Detect both byte-identical files and visually duplicate photos.",
+      "Quantify disk space reclaimed prior to cleanup."
+    ],
+    "coreFeatures": [
+      "Dry-run move & reclaimable space preview",
+      "Exact SHA-256 and visual pHash duplicate groups",
+      "One-click undo transaction rollback",
+      "Custom rule builder by extension/date"
+    ],
+    "modules": [
+      "Directory Walker & Fast Size-Bucket Hasher",
+      "Perceptual Image Similarity Grouper",
+      "Transactional Move & Undo Log",
+      "Storage Cleanup Interface"
+    ],
+    "methodology": "Filters candidates by file size before computing partial-chunk and full SHA-256 hashes, minimizing disk I/O overhead.",
+    "expectedOutcome": "Fast, reversible local file hygiene saving gigabytes of student laptop storage.",
+    "futureEnhancements": [
+      "PDF content-based auto-renaming",
+      "Scheduled background folder watcher"
+    ]
+  },
+  {
+    "id": "mca-jav-001",
+    "title": "Enterprise Banking Core & Ledger Microservices",
+    "shortDescription": "Double-entry accounting and fund-transfer engine in Java Spring Boot guaranteeing ACID idempotency and saga rollbacks.",
+    "category": "Java-Based Projects",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Java 21", "Spring Boot", "PostgreSQL", "Kafka", "React"],
+    "popularity": 91,
+    "addedAt": "2026-11-11",
+    "featured": true,
+    "problemStatement": "Naive balance-column updates suffer race conditions, lost updates, and un-auditable ledger discrepancies under concurrent transfers.",
+    "proposedSolution": "Implement an immutable double-entry ledger in Spring Boot with pessimistic/optimistic locking, idempotency keys, and outbox events.",
+    "objectives": [
+      "Enforce zero-sum double-entry debit/credit invariants on every transaction.",
+      "Prevent duplicate transfers on client network retries via idempotency keys.",
+      "Audit full account balance history directly from ledger rows."
+    ],
+    "coreFeatures": [
+      "Idempotent peer-to-peer transfer API",
+      "Immutable double-entry ledger explorer",
+      "Concurrency stress-test simulator",
+      "Monthly PDF account statement generator"
+    ],
+    "modules": [
+      "Double-Entry Ledger Domain Core",
+      "Idempotency & Concurrency Guard",
+      "Transactional Outbox Event Publisher",
+      "Banking Operations Dashboard"
+    ],
+    "methodology": "Uses SERIALIZABLE/optimistic locking in Spring Data JPA alongside the transactional outbox pattern for reliable event emission.",
+    "expectedOutcome": "Financial-grade transactional correctness showcasing enterprise Java backend mastery.",
+    "futureEnhancements": [
+      "Multi-currency FX conversion ledger",
+      "Scheduled standing-order transfers"
+    ]
+  },
+  {
+    "id": "mca-jav-002",
+    "title": "High-Concurrency Ticket Booking & Seat-Lock Engine",
+    "shortDescription": "Spring Boot + Redis distributed locking reservation system handling flash-sale concert and exam-seat bursts without overselling.",
+    "category": "Java-Based Projects",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["Java 21", "Spring Boot", "Redis", "PostgreSQL", "React"],
+    "popularity": 90,
+    "addedAt": "2026-11-02",
+    "problemStatement": "Simultaneous seat selection during popular events or university hostel allotments frequently causes double-booking race conditions.",
+    "proposedSolution": "Combine Redis distributed TTL seat holds with PostgreSQL conditional updates and virtual threads to sustain high concurrent load.",
+    "objectives": [
+      "Guarantee zero double-bookings under 500+ concurrent virtual users.",
+      "Auto-release abandoned cart holds after a 5-minute TTL.",
+      "Display live seat-map availability updates cleanly."
+    ],
+    "coreFeatures": [
+      "Interactive stadium / auditorium seat picker",
+      "5-minute countdown hold reservation",
+      "Built-in concurrent stress-test runner",
+      "Booking confirmation & QR ticket pass"
+    ],
+    "modules": [
+      "Redis Atomic Seat-Hold Manager",
+      "Java 21 Virtual-Thread Booking Service",
+      "PostgreSQL Finalization Ledger",
+      "Live Seat Map Frontend"
+    ],
+    "methodology": "Leverages Java 21 virtual threads, Redis Lua atomic hold acquisition, and optimistic version checks at checkout.",
+    "expectedOutcome": "Bulletproof high-concurrency booking reliability ready for enterprise interviews and demos.",
+    "futureEnhancements": [
+      "Dynamic waitlist auto-promotion",
+      "Server-Sent Events live seat map push"
+    ]
+  },
+  {
+    "id": "mca-jav-003",
+    "title": "Hospital Electronic Health Record (EHR) Suite",
+    "shortDescription": "Spring Security RBAC clinical platform managing inpatient wards, lab diagnostics, pharmacy inventory, and HL7/FHIR summaries.",
+    "category": "Java-Based Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "React"],
+    "popularity": 86,
+    "addedAt": "2026-10-12",
+    "problemStatement": "Small clinics struggle with fragmented patient charts, manual pharmacy stock counts, and un-audited access to sensitive medical records.",
+    "proposedSolution": "Deliver a unified clinical suite enforcing strict role permissions across doctors, nurses, lab techs, and pharmacists with full audit logs.",
+    "objectives": [
+      "Log every patient chart read and edit for compliance accountability.",
+      "Alert pharmacists automatically on low-stock or near-expiry medicines.",
+      "Generate clean discharge summaries and lab test PDFs."
+    ],
+    "coreFeatures": [
+      "Patient OPD/IPD timeline & vitals chart",
+      "Lab order & diagnostic result uploader",
+      "Pharmacy batch expiry & stock alerts",
+      "Immutable HIPAA-style access audit log"
+    ],
+    "modules": [
+      "Spring Security RBAC & Audit Interceptor",
+      "Clinical Chart & Vitals Service",
+      "Lab & Pharmacy Inventory Module",
+      "Hospital Operations Portal"
+    ],
+    "methodology": "Uses Spring AOP method-level audit logging and normalized JPA clinical entities with optimistic inventory locking.",
+    "expectedOutcome": "An organized, auditable healthcare management system reflecting real-world hospital workflows.",
+    "futureEnhancements": [
+      "FHIR R4 JSON patient bundle exporter",
+      "Barcode wristband patient verification"
+    ]
+  },
+  {
+    "id": "mca-jav-004",
+    "title": "Distributed Search & Inverted Index Engine in Java",
+    "shortDescription": "From-scratch Lucene-inspired full-text search engine implementing tokenization, skip-list postings, BM25 ranking, and fuzzy edit distance.",
+    "category": "Java-Based Projects",
+    "difficulty": "Advanced",
+    "projectType": "Software",
+    "techStack": ["Java 21", "Spring Boot", "React", "TypeScript", "Tailwind CSS"],
+    "popularity": 84,
+    "addedAt": "2026-10-01",
+    "problemStatement": "Developers rely on search engines daily without understanding inverted indexes, TF-IDF/BM25 scoring, or Levenshtein typo tolerance.",
+    "proposedSolution": "Build an educational yet fast Java inverted-index engine exposing live index internals, BM25 score breakdowns, and prefix autocomplete.",
+    "objectives": [
+      "Index 50,000+ documents with sub-20ms BM25 retrieval.",
+      "Support phrase queries, boolean AND/OR, and Levenshtein fuzzy matching.",
+      "Visualize inverted posting lists and BM25 score math per result."
+    ],
+    "coreFeatures": [
+      "Live search with BM25 formula inspector",
+      "Trie-based prefix autocomplete",
+      "Posting-list intersection visualizer",
+      "Custom corpus upload & benchmark tab"
+    ],
+    "modules": [
+      "Porter Stemmer & Tokenizer Pipeline",
+      "Inverted Index & Skip-List Store",
+      "BM25 & BK-Tree Fuzzy Scorer",
+      "Search Internals Explorer UI"
+    ],
+    "methodology": "Implements variable-byte posting compression, BK-trees for fuzzy typo matching, and Okapi BM25 term-saturation scoring.",
+    "expectedOutcome": "Deep mastery of information retrieval algorithms paired with high-performance Java data structures.",
+    "futureEnhancements": [
+      "Disk-backed memory-mapped segment merging",
+      "Faceted bitset aggregation filters"
+    ]
+  },
+  {
+    "id": "mca-jav-005",
+    "title": "Fleet Logistics & Cold-Chain Warehouse ERP",
+    "shortDescription": "Java enterprise inventory platform tracking SKU batch FIFO/FEFO allocation, warehouse bin mapping, and vendor purchase orders.",
+    "category": "Java-Based Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Software",
+    "techStack": ["Java", "Spring Boot", "MySQL", "React", "Tailwind CSS"],
+    "popularity": 82,
+    "addedAt": "2026-09-22",
+    "problemStatement": "Perishable inventory warehouses lose revenue to expired stock when picking workflows ignore First-Expired-First-Out (FEFO) batch ordering.",
+    "proposedSolution": "Automate warehouse bin assignments and FEFO pick-lists alongside automated vendor reorder thresholds.",
+    "objectives": [
+      "Enforce FEFO batch picking to minimize spoilage.",
+      "Track bin-level stock movements with barcode scan workflows.",
+      "Generate automated Purchase Orders when safety stock dips."
+    ],
+    "coreFeatures": [
+      "Warehouse aisle/bin occupancy map",
+      "FEFO pick-list generator",
+      "Automated reorder point alerts",
+      "Vendor lead-time performance scorecard"
+    ],
+    "modules": [
+      "Batch & Expiry Inventory Engine",
+      "Bin Allocation & Pick-List Service",
+      "Procurement & Vendor Ledger",
+      "Warehouse Operations Console"
+    ],
+    "methodology": "Maintains immutable stock-ledger movement entries preventing negative inventory balances via database constraints.",
+    "expectedOutcome": "Accurate warehouse stock control reducing perishable spoilage and stockout disruptions.",
+    "futureEnhancements": [
+      "Demand-weighted safety stock calculator",
+      "GS1 shipping label PDF generator"
+    ]
+  },
+  {
+    "id": "mca-mern-001",
+    "title": "Real-Time Auction & Live Bidding Marketplace",
+    "shortDescription": "MERN + Socket.io auction platform featuring anti-sniping timer extensions, proxy max-bid automation, and live bid histories.",
+    "category": "MERN Stack Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["MongoDB", "Express", "React", "Node.js", "Socket.io"],
+    "popularity": 90,
+    "addedAt": "2026-11-06",
+    "problemStatement": "Polling-based auction websites suffer stale prices, last-second sniping unfairness, and race conditions during simultaneous bids.",
+    "proposedSolution": "Broadcast atomic MongoDB conditional bid updates over Socket.io rooms with automatic 30-second soft-close anti-sniping extensions.",
+    "objectives": [
+      "Guarantee strictly monotonic bid validation under concurrent clicks.",
+      "Support automated proxy bidding up to a user's sealed maximum.",
+      "Eliminate last-second sniping via soft-close countdown extensions."
+    ],
+    "coreFeatures": [
+      "Live WebSocket bid ticker & countdown",
+      "Sealed proxy auto-bidding agent",
+      "Soft-close anti-sniping timer extension",
+      "Seller listing & escrow checkout flow"
+    ],
+    "modules": [
+      "Atomic Bid Validation Service",
+      "Proxy Bid & Soft-Close Engine",
+      "Socket.io Auction Room Broker",
+      "Live Bidding Marketplace UI"
+    ],
+    "methodology": "Uses MongoDB `findOneAndUpdate` atomic highest-bid predicates paired with server-authoritative countdown synchronization.",
+    "expectedOutcome": "Fair, lag-free live bidding experiences demonstrating full-stack WebSocket mastery.",
+    "futureEnhancements": [
+      "Escrow payment integration",
+      "Outbid push notification alerts"
+    ]
+  },
+  {
+    "id": "mca-mern-002",
+    "title": "Community Knowledge Base & Technical Q&A Forum",
+    "shortDescription": "MERN developer Q&A platform featuring Markdown code blocks, accepted-answer reputation, full-text search, and moderation queues.",
+    "category": "MERN Stack Projects",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["MongoDB", "Express", "React", "Node.js", "Tailwind CSS"],
+    "popularity": 86,
+    "addedAt": "2026-10-03",
+    "problemStatement": "Campus coding queries buried inside group chats are impossible to search later, forcing seniors to answer identical questions repeatedly.",
+    "proposedSolution": "Build an indexed campus Q&A forum with tag subscriptions, duplicate question linking, and peer-validated accepted solutions.",
+    "objectives": [
+      "Support clean syntax-highlighted code snippets in questions and answers.",
+      "Prevent duplicate clutter via live title-similarity search suggestions.",
+      "Reward helpful peers through transparent reputation milestones."
+    ],
+    "coreFeatures": [
+      "Markdown + code snippet composer",
+      "Upvote, bookmark, and accepted-answer flow",
+      "Tag-based feed and unanswered queue",
+      "Moderation flag & duplicate-link workflow"
+    ],
+    "modules": [
+      "MongoDB Text-Indexed Q&A Store",
+      "Voting & Reputation Transaction Engine",
+      "Tag & Duplicate Suggestion Service",
+      "Accessible Forum Reader UI"
+    ],
+    "methodology": "Uses MongoDB compound text indexes and atomic `$inc` reputation counters with anti-self-vote guards.",
+    "expectedOutcome": "A searchable institutional developer knowledge base preserving campus problem-solving wisdom.",
+    "futureEnhancements": [
+      "Bounty points for tough debugging questions",
+      "Weekly top-contributors digest"
+    ]
+  },
+  {
+    "id": "mca-mern-003",
+    "title": "Multi-Vendor Local Artisan & Campus Storefront",
+    "shortDescription": "MERN e-commerce marketplace empowering independent campus creators and local artisans with split cart checkout and order tracking.",
+    "category": "MERN Stack Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["MongoDB", "Express", "React", "Node.js", "Redux Toolkit"],
+    "popularity": 87,
+    "addedAt": "2026-10-14",
+    "problemStatement": "Small student creators and local craft businesses struggle with high commission fees and poor inventory visibility on generic platforms.",
+    "proposedSolution": "Create a multi-vendor storefront supporting independent seller dashboards, stock reservation at checkout, and per-vendor sub-order tracking.",
+    "objectives": [
+      "Split mixed multi-vendor carts cleanly into independent fulfillment orders.",
+      "Prevent overselling limited handmade stock via atomic inventory decrements.",
+      "Provide sellers with revenue, conversion, and review analytics."
+    ],
+    "coreFeatures": [
+      "Faceted product discovery & wishlist",
+      "Multi-vendor split order checkout",
+      "Seller inventory & fulfillment console",
+      "Verified-buyer review & rating system"
+    ],
+    "modules": [
+      "Catalog & Faceted Search API",
+      "Atomic Inventory & Order Splitter",
+      "Vendor Analytics Aggregator",
+      "Responsive Storefront UI"
+    ],
+    "methodology": "Uses MongoDB aggregation pipelines for multi-facet filtering and atomic stock decrements inside checkout transactions.",
+    "expectedOutcome": "A complete multi-seller commerce architecture with clean buyer and vendor experiences.",
+    "futureEnhancements": [
+      "Coupon & seasonal bundle builder",
+      "Automated PDF shipping packing slips"
+    ]
+  },
+  {
+    "id": "mca-mern-004",
+    "title": "Alumni Mentorship & Mock-Review Network",
+    "shortDescription": "MERN institutional network connecting final-year MCA students with alumni mentors for portfolio critiques and career Q&A.",
+    "category": "MERN Stack Projects",
+    "difficulty": "Beginner",
+    "projectType": "Web",
+    "techStack": ["MongoDB", "Express", "React", "Node.js", "Tailwind CSS"],
+    "popularity": 85,
+    "addedAt": "2026-09-27",
+    "problemStatement": "Colleges rarely maintain structured, active mentorship channels between working software alumni and current final-year students.",
+    "proposedSolution": "Build a verified alumni directory featuring office-hour slot booking, async resume review threads, and domain-specific mentor filters.",
+    "objectives": [
+      "Match students with alumni by company domain and target tech stack.",
+      "Protect alumni inboxes via structured office-hour slot caps.",
+      "Publish anonymized mentorship takeaways for the broader cohort."
+    ],
+    "coreFeatures": [
+      "Domain & stack mentor discovery directory",
+      "Timezone-aware office-hour slot booking",
+      "Async resume & GitHub review threads",
+      "Alumni spotlight & AMA archive"
+    ],
+    "modules": [
+      "Mentor Directory & Availability Store",
+      "Slot Booking & Cap Enforcer",
+      "Critique Thread & Feedback Module",
+      "Mentorship Portal Frontend"
+    ],
+    "methodology": "Implements weekly mentor quota enforcement and structured critique templates ensuring high-signal student interactions.",
+    "expectedOutcome": "Stronger college-to-industry mentorship loops improving student readiness and placement confidence.",
+    "futureEnhancements": [
+      "LinkedIn verification badge flow",
+      "Integrated WebRTC 1:1 mentoring call"
+    ]
+  },
+  {
+    "id": "mca-mern-005",
+    "title": "Fitness & Macro Nutrition Coaching Platform",
+    "shortDescription": "MERN health workspace pairing progressive-overload workout logging, macro calorie tracking, and coach check-in graphs.",
+    "category": "MERN Stack Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["MongoDB", "Express", "React", "Node.js", "Recharts"],
+    "popularity": 84,
+    "addedAt": "2026-09-19",
+    "problemStatement": "Fitness enthusiasts juggle separate apps for workout progressive overload, macro targets, and coach feedback.",
+    "proposedSolution": "Unify strength volume progression, adaptive TDEE macro targets, and weekly check-in charts inside one responsive MERN web app.",
+    "objectives": [
+      "Compute estimated 1RM and weekly muscle-group set volume automatically.",
+      "Adjust calorie targets dynamically based on rolling 7-day weight trends.",
+      "Enable coaches to assign tailored workout splits cleanly."
+    ],
+    "coreFeatures": [
+      "Workout set/rep logger with 1RM estimator",
+      "Daily macro ring & meal template saver",
+      "7-day moving-average weight trend chart",
+      "Coach client-roster review panel"
+    ],
+    "modules": [
+      "Exercise Volume & 1RM Analytics Engine",
+      "Adaptive TDEE & Macro Calculator",
+      "Coach-Client Assignment Store",
+      "Responsive Fitness Dashboard"
+    ],
+    "methodology": "Applies Epley 1RM estimation and exponentially smoothed body-weight trend analytics to avoid daily water-weight noise.",
+    "expectedOutcome": "A cohesive, data-driven fitness tracking platform demonstrating clean MERN state and chart architecture.",
+    "futureEnhancements": [
+      "Barcode nutrition lookup integration",
+      "Rest-timer PWA notifications"
+    ]
+  },
+  {
+    "id": "mca-rct-001",
+    "title": "Visual Node-Based Workflow & Pipeline Builder",
+    "shortDescription": "Interactive React canvas editor allowing users to wire data-processing nodes, validate DAG cycles, and inspect execution payloads.",
+    "category": "React.js Projects",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "SVG/Canvas", "Zustand", "Tailwind CSS"],
+    "popularity": 93,
+    "addedAt": "2026-11-19",
+    "featured": true,
+    "trending": true,
+    "problemStatement": "Configuring multi-step ETL or automation pipelines via nested JSON files is error-prone and opaque for non-programmers.",
+    "proposedSolution": "Engineer a pan-and-zoom node graph studio with bezier port wiring, topological cycle prevention, and live step-by-step execution playback.",
+    "objectives": [
+      "Prevent invalid circular dependencies via real-time cycle detection.",
+      "Support undo/redo command history, snap-to-grid, and keyboard shortcuts.",
+      "Execute dry-run JSON data flow across connected nodes in-browser."
+    ],
+    "coreFeatures": [
+      "Pan/zoom node canvas with bezier connectors",
+      "Typed input/output port validation",
+      "Step-by-step payload debugger panel",
+      "JSON workflow import/export & presets"
+    ],
+    "modules": [
+      "Graph Viewport & Coordinate Transform",
+      "Topological Cycle & Port Validator",
+      "In-Browser DAG Execution Runner",
+      "Inspector & Node Palette UI"
+    ],
+    "methodology": "Maintains normalized node/edge stores with Kahn's topological sort execution and pure SVG bezier path rendering.",
+    "expectedOutcome": "Studio-grade visual programming UX showcasing advanced React state, pointer events, and graph algorithms.",
+    "futureEnhancements": [
+      "Sub-flow node grouping & collapse",
+      "Multi-select marquee box dragging"
+    ]
+  },
+  {
+    "id": "mca-rct-002",
+    "title": "Algorithm & Data Structure Interactive Visualizer",
+    "shortDescription": "Step-by-step React learning lab animating Dijkstra, A*, AVL rotations, QuickSort, and Dynamic Programming tables live.",
+    "category": "React.js Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Framer Motion", "Tailwind CSS", "Vite"],
+    "popularity": 94,
+    "addedAt": "2026-11-14",
+    "trending": true,
+    "problemStatement": "Static textbook pseudocode makes pointer swaps, priority-queue relaxations, and DP state transitions hard to internalize.",
+    "proposedSolution": "Build an interactive generator-driven visualizer supporting Play/Pause, Step Backward/Forward, speed control, and synchronized pseudocode line highlights.",
+    "objectives": [
+      "Allow backward and forward stepping through deterministic execution snapshots.",
+      "Highlight active pseudocode lines alongside array/graph mutations.",
+      "Support custom user-drawn weighted graphs and obstacles."
+    ],
+    "coreFeatures": [
+      "Pathfinding grid (A*, Dijkstra, BFS, DFS)",
+      "Sorting race comparator (Merge, Quick, Heap)",
+      "Synchronized pseudocode & call-stack viewer",
+      "Interactive step-back timeline scrubber"
+    ],
+    "modules": [
+      "Snapshot-Recording Algorithm Generators",
+      "Interactive Grid & Tree Canvas",
+      "Pseudocode Line Synchronizer",
+      "Playback Transport Controller"
+    ],
+    "methodology": "Records immutable state frames from pure TypeScript algorithm generators so users can scrub backward and forward deterministically.",
+    "expectedOutcome": "An unforgettable CS interview and exam preparation studio for students.",
+    "futureEnhancements": [
+      "Red-Black Tree & Trie insertion labs",
+      "Time/comparison complexity empirical plotter"
+    ]
+  },
+  {
+    "id": "mca-rct-003",
+    "title": "Accessible Design System & Component Token Playground",
+    "shortDescription": "Interactive WCAG-audited UI engineering workbench generating live semantic color tokens, contrast matrices, and React code snippets.",
+    "category": "React.js Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Tailwind CSS", "Aria-Kit", "Vite"],
+    "popularity": 87,
+    "addedAt": "2026-10-16",
+    "problemStatement": "Frontend teams frequently ship inaccessible modals, low-contrast buttons, and inconsistent spacing tokens across products.",
+    "proposedSolution": "Create a live design-token studio verifying WCAG AA/AAA contrast ratios in real time and testing keyboard/focus-trap accessibility.",
+    "objectives": [
+      "Compute exact relative luminance and WCAG contrast scores live.",
+      "Audit keyboard tab-order and focus-ring visibility across components.",
+      "Export ready-to-use CSS variables and Tailwind v4 `@theme` configs."
+    ],
+    "coreFeatures": [
+      "Live palette & WCAG AA/AAA contrast grid",
+      "Color-blindness simulation filter toggles",
+      "Keyboard-only accessibility audit preview",
+      "One-click Tailwind CSS & JSON token export"
+    ],
+    "modules": [
+      "WCAG Relative Luminance Calculator",
+      "Color-Vision Deficiency Matrix Filter",
+      "Interactive Component Specimen Grid",
+      "CSS / Tailwind Token Exporter"
+    ],
+    "methodology": "Applies W3C WCAG 2.2 relative luminance equations and Brettel color-blindness transformation matrices dynamically.",
+    "expectedOutcome": "Raises frontend craftsmanship and accessibility literacy across student and engineering teams.",
+    "futureEnhancements": [
+      "Figma Variables JSON importer",
+      "Typography fluid `clamp()` scale calculator"
+    ]
+  },
+  {
+    "id": "mca-rct-004",
+    "title": "Browser-Based Audio Waveform & Podcast Trimmer",
+    "shortDescription": "Client-side Web Audio API multitrack editor supporting waveform scrubbing, silence trimming, fade curves, and WAV export.",
+    "category": "React.js Projects",
+    "difficulty": "Advanced",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Web Audio API", "HTML5 Canvas", "Tailwind CSS"],
+    "popularity": 85,
+    "addedAt": "2026-10-07",
+    "problemStatement": "Trimming lecture recordings or student podcast clips shouldn't require uploading gigabytes of raw audio to slow cloud servers.",
+    "proposedSolution": "Decode and process audio completely inside the browser using Web Audio API `AudioBuffer` slicing, Canvas peak rendering, and RIFF WAV encoding.",
+    "objectives": [
+      "Render crisp 60fps zoomable audio peak waveforms on HTML5 Canvas.",
+      "Support non-destructive trim regions, normalization, and fade-in/out.",
+      "Export lossless processed WAV files locally with zero server upload."
+    ],
+    "coreFeatures": [
+      "Zoomable Canvas waveform & playhead",
+      "Range selection trim, cut, and fade handles",
+      "Auto-silence threshold marker",
+      "Instant local WAV file download"
+    ],
+    "modules": [
+      "Web Audio Buffer Decoder & DSP",
+      "Canvas Peak Waveform Renderer",
+      "Non-Destructive Edit Timeline Store",
+      "RIFF WAV Binary Encoder"
+    ],
+    "methodology": "Uses `OfflineAudioContext` for sample-accurate gain envelopes and renders downsampled min/max peak buckets onto high-DPI Canvas.",
+    "expectedOutcome": "Zero-latency, privacy-preserving browser audio editing demonstrating deep Web API engineering.",
+    "futureEnhancements": [
+      "Noise-gate & 3-band EQ filter nodes",
+      "Multitrack voice + background music mixer"
+    ]
+  },
+  {
+    "id": "mca-rct-005",
+    "title": "Interactive CSV & JSON Data Explorer Workbench",
+    "shortDescription": "Client-side analytical spreadsheet handling 100k+ rows via virtualized scrolling, regex filters, pivot summaries, and instant charts.",
+    "category": "React.js Projects",
+    "difficulty": "Intermediate",
+    "projectType": "Web",
+    "techStack": ["React", "TypeScript", "Web Workers", "HTML5", "Tailwind CSS"],
+    "popularity": 89,
+    "addedAt": "2026-10-30",
+    "problemStatement": "Opening large CSV exports crashes browser tabs when naive React apps render tens of thousands of DOM table rows simultaneously.",
+    "proposedSolution": "Parse and filter datasets inside a background Web Worker while rendering visible rows through virtualized window scrolling.",
+    "objectives": [
+      "Maintain 60fps scrolling over 100,000+ tabular records.",
+      "Compute column histograms, null counts, and summary quartiles off the main thread.",
+      "Generate instant bar/scatter charts from any two columns."
+    ],
+    "coreFeatures": [
+      "Drag-and-drop large CSV/JSON parser",
+      "Virtualized 100k-row data grid",
+      "Per-column profiling & null-rate cards",
+      "Filtered subset CSV & chart SVG export"
+    ],
+    "modules": [
+      "Web Worker Streaming CSV Parser",
+      "Column Statistics & Profiling Engine",
+      "Virtual Window Table Renderer",
+      "Quick Chart Builder Panel"
+    ],
+    "methodology": "Offloads tokenization, sorting, and quantile math to dedicated Web Workers so UI animations remain responsive.",
+    "expectedOutcome": "A sleek, zero-backend browser data tool demonstrating React performance and virtualization mastery.",
+    "futureEnhancements": [
+      "Regex find-and-replace column transformer",
+      "DuckDB-Wasm SQL query tab"
+    ]
+  }
+]
